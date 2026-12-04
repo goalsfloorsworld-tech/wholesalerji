@@ -60,10 +60,19 @@ const SLAT_PANEL_CODES = [
   'GF-407', // Pos 10 (index 9) - Golden Amber Onyx Translucent
 ];
 
-// The 6 Ranges with authentic installed room scenes & exact specifications
+// The 7 Ranges with authentic installed room scenes & exact specifications
 const RANGES_DATA = [
   {
     no: '01',
+    name: 'Contour Curved CPC Panels',
+    designsCount: '6 finishes · 3 widths',
+    specs: 'CT-01 – CT-06 · 25mm Curved CL/CM/CS',
+    link: '/wall-panels/contour',
+    installedImage:
+      '/images/dcezlxt8r/f_auto,q_auto/v1796216562/contour-windsor-oak-installed.jpg',
+  },
+  {
+    no: '02',
     name: 'Primo PVC Wall Panels',
     designsCount: '24 designs',
     specs: 'GF-301 – GF-324 · 2950 × 300 mm',
@@ -72,7 +81,7 @@ const RANGES_DATA = [
       '/images/def2qsxjg/f_auto,q_auto/v1790874187/GF-302_Premium_Pvc_Panel_Primo_Series_in_living_room.jpg',
   },
   {
-    no: '02',
+    no: '03',
     name: 'Elite UV Wall Panels',
     designsCount: '12 designs',
     specs: 'GF-401 – GF-412 · High-gloss marble',
@@ -81,7 +90,7 @@ const RANGES_DATA = [
       '/images/def2qsxjg/f_auto,q_auto/v1790401394/GF-401_Premium_Pvc_Panel_In_Gurgaon_installed_image.jpg',
   },
   {
-    no: '03',
+    no: '04',
     name: 'Primo Fluted Panels',
     designsCount: '13 designs',
     specs: 'FP-701 – FP-713 · Wood louvers',
@@ -90,7 +99,7 @@ const RANGES_DATA = [
       '/images/def2qsxjg/f_auto,q_auto/v1790929796/FP-701_installed_image_in_reception_area.jpg',
   },
   {
-    no: '04',
+    no: '05',
     name: 'Elite Fluted Panels',
     designsCount: '9 designs',
     specs: 'FP-714 – FP-722 · Premium texture',
@@ -99,7 +108,7 @@ const RANGES_DATA = [
       '/images/def2qsxjg/f_auto,q_auto/v1793531236/FP-714_Modern_Reception_Lobby_with_Vertical_Wood_Panelling.jpg',
   },
   {
-    no: '05',
+    no: '06',
     name: 'SPC Flooring',
     designsCount: '15 shades',
     specs: '100% waterproof click-lock planks',
@@ -108,7 +117,7 @@ const RANGES_DATA = [
       '/images/def2qsxjg/f_auto,q_auto/v1792831101/spc-flooring-295-natural-warm-oak-installed-wholesalerji-gurgaon.jpg',
   },
   {
-    no: '06',
+    no: '07',
     name: 'Artificial Grass',
     designsCount: '8 options',
     specs: 'Landscape & designer patterns',
@@ -521,13 +530,15 @@ export default function HomepageHeroToBulk() {
       {/* ───────────────────────────────────────────────────────────── */}
       {/* 1 — HERO: 100% Clear Panels (No Dark Overlay), Left-Aligned   */}
       {/* ───────────────────────────────────────────────────────────── */}
-      <section className="relative flex min-h-[85vh] sm:min-h-screen w-full items-center justify-start overflow-hidden pt-20 pb-10 sm:pt-24 sm:pb-10">
-        {/* 10 Architectural Slat Panels (Zero Dark Overlay, 100% Clear & Natural) */}
+      <section className="relative flex min-h-[100svh] sm:min-h-screen w-full items-center justify-start overflow-hidden pt-20 pb-10 sm:pt-24 sm:pb-10">
+        {/* Architectural Slat Panels (5 wide panels on phone, all 10 on desktop) */}
         <div className="absolute inset-0 flex" aria-hidden="true">
           {heroSlats.map((src, i) => (
             <div
               key={i}
-              className="relative h-full flex-1 overflow-hidden border-r border-black/10 dark:border-white/10 bg-stone-200 dark:bg-stone-900"
+              className={`relative h-full flex-1 overflow-hidden border-r border-black/10 dark:border-white/10 bg-stone-200 dark:bg-stone-900 ${
+                i >= 5 ? 'hidden sm:block' : ''
+              }`}
             >
               {src && (
                 <div
@@ -539,21 +550,21 @@ export default function HomepageHeroToBulk() {
           ))}
         </div>
 
-        {/* Subtle left scrim ensuring text has pristine contrast over lighter panels without tinting right side */}
-        <div className="absolute inset-0 bg-gradient-to-r from-stone-950/75 via-stone-950/25 to-transparent pointer-events-none" />
+        {/* Desktop-only subtle left scrim (hidden on phone so panels stay 100% even & clear) */}
+        <div className="hidden sm:block absolute inset-0 bg-gradient-to-r from-stone-950/75 via-stone-950/25 to-transparent pointer-events-none" />
 
         {/* Content Container Aligned Strictly to the LEFT */}
-        <div className="relative z-10 w-full max-w-3xl lg:max-w-4xl px-4 sm:px-8 lg:px-16 flex flex-col items-start text-left">
+        <div className="relative z-10 w-full max-w-3xl lg:max-w-4xl px-5 sm:px-8 lg:px-16 flex flex-col items-start text-left">
           {/* Typographic Kicker */}
           <p
-            className="text-xs sm:text-sm font-bold uppercase tracking-[0.25em] mb-3 sm:mb-4 transition-colors drop-shadow-sm"
+            className="text-[10px] sm:text-sm font-bold uppercase tracking-[0.14em] sm:tracking-[0.25em] mb-3 sm:mb-4 transition-colors drop-shadow-[0_1px_6px_rgba(0,0,0,0.85)]"
             style={{ color: accentColor }}
           >
             Factory-Direct Wholesale • Pan-India Delivery
           </p>
 
           {/* Main H1 Headline */}
-          <h1 className="text-3xl sm:text-5xl lg:text-7xl font-black text-white leading-[1.08] tracking-tight drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)]">
+          <h1 className="text-[32px] sm:text-5xl lg:text-7xl font-black text-white leading-[1.08] tracking-tight drop-shadow-[0_2px_14px_rgba(0,0,0,0.85)]">
             Wholesale Wall Panels for{' '}
             <span
               className="transition-colors"
@@ -565,7 +576,7 @@ export default function HomepageHeroToBulk() {
           </h1>
 
           {/* Subline */}
-          <p className="mt-4 sm:mt-5 max-w-xl text-sm sm:text-lg lg:text-xl text-stone-100 font-semibold leading-relaxed drop-shadow-sm">
+          <p className="mt-4 sm:mt-5 max-w-xl text-sm sm:text-lg lg:text-xl text-stone-100 font-semibold leading-relaxed drop-shadow-[0_1px_8px_rgba(0,0,0,0.85)]">
             One mill. No middlemen.
           </p>
 
@@ -596,7 +607,7 @@ export default function HomepageHeroToBulk() {
             </a>
             <a
               href="#catalog"
-              className="rounded-full border border-stone-300 dark:border-white/50 hover:border-stone-900 dark:hover:border-white bg-white/70 dark:bg-black/50 hover:bg-white dark:hover:bg-black/70 backdrop-blur-md px-7 sm:px-8 py-3.5 sm:py-4 text-sm sm:text-base font-bold text-stone-900 dark:text-white transition-all duration-300 shadow-lg text-center cursor-pointer"
+              className="rounded-full border border-stone-300 dark:border-white/50 hover:border-stone-900 dark:hover:border-white bg-white/95 dark:bg-black/70 hover:bg-white dark:hover:bg-black/80 backdrop-blur-md px-7 sm:px-8 py-3.5 sm:py-4 text-sm sm:text-base font-bold text-stone-900 dark:text-white transition-all duration-300 shadow-lg text-center cursor-pointer"
             >
               See our work
             </a>
@@ -608,7 +619,7 @@ export default function HomepageHeroToBulk() {
       {/* 2 — RANGES: Smooth Center-Expanding & Closing Circle Reveal   */}
       {/* ───────────────────────────────────────────────────────────── */}
       <section className="w-full bg-white dark:bg-[#070D18] py-10 text-stone-900 dark:text-white transition-colors border-y border-stone-200 dark:border-white/10">
-        <div className="w-full px-4 sm:px-8 lg:px-20 mb-8 sm:mb-10">
+        <div className="w-full px-4 sm:px-8 lg:px-20 mb-5 sm:mb-10">
           <p
             className="text-xs sm:text-sm font-bold uppercase tracking-[0.25em] mb-2 sm:mb-3 transition-colors"
             style={{ color: accentColor }}
@@ -618,7 +629,7 @@ export default function HomepageHeroToBulk() {
           <h2
             className="text-2xl sm:text-4xl lg:text-[42px] font-bold text-stone-900 dark:text-white tracking-tight leading-tight"
           >
-            Six ranges. Eighty-one designs.
+            Seven ranges. Eighty-seven designs.
           </h2>
         </div>
 
@@ -633,7 +644,7 @@ export default function HomepageHeroToBulk() {
                 href={r.link}
                 onMouseEnter={() => setHoveredRange(idx)}
                 onMouseLeave={() => setHoveredRange(null)}
-                className={`group relative flex w-full flex-col sm:flex-row sm:items-center justify-between px-4 sm:px-8 lg:px-20 py-5 sm:py-7 lg:py-8 text-left transition-colors overflow-hidden ${
+                className={`group relative flex w-full flex-row items-center justify-between gap-3 px-4 sm:px-8 lg:px-20 py-4 sm:py-7 lg:py-8 text-left transition-colors overflow-hidden ${
                   isLast ? '' : 'border-b border-stone-200 dark:border-white/10'
                 } hover:bg-stone-50/80 dark:hover:bg-white/[0.02] active:bg-stone-100 dark:active:bg-white/5`}
               >
@@ -662,9 +673,9 @@ export default function HomepageHeroToBulk() {
                 </div>
 
                 {/* Left: Number + Range Name in Bold Modern Sans */}
-                <div className="relative z-10 flex items-baseline gap-3 sm:gap-6 lg:gap-8 transition-transform duration-500 group-hover:-translate-x-1">
+                <div className="relative z-10 flex items-baseline gap-2.5 sm:gap-6 lg:gap-8 min-w-0 transition-transform duration-500 group-hover:-translate-x-1">
                   <span
-                    className="font-black text-base sm:text-2xl transition-colors shrink-0 tracking-wide"
+                    className="font-black text-sm sm:text-2xl transition-colors shrink-0 tracking-wide"
                     style={{
                       color: accentColor,
                     }}
@@ -672,15 +683,15 @@ export default function HomepageHeroToBulk() {
                     {r.no}
                   </span>
                   <h3
-                    className="font-bold text-lg sm:text-3xl lg:text-4xl text-stone-900 dark:text-white group-hover:text-white transition-colors tracking-tight"
+                    className="font-bold text-[15px] sm:text-3xl lg:text-4xl text-stone-900 dark:text-white group-hover:text-white transition-colors tracking-tight truncate sm:whitespace-normal"
                   >
                     {r.name}
                   </h3>
                 </div>
 
-                {/* Right: Design count + specs + arrow */}
-                <div className="relative z-10 flex items-center justify-between sm:justify-end gap-4 sm:gap-8 lg:gap-10 mt-2 sm:mt-0 transition-transform duration-500 group-hover:translate-x-1">
-                  <div className="text-left sm:text-right">
+                {/* Right: Design count + specs (hidden on phone for clean single-row layout) + arrow */}
+                <div className="relative z-10 flex items-center justify-end gap-4 sm:gap-8 lg:gap-10 shrink-0 transition-transform duration-500 group-hover:translate-x-1">
+                  <div className="hidden sm:block text-right">
                     <span className="block text-xs sm:text-base font-bold text-stone-900 dark:text-white/95 group-hover:text-white transition-colors">
                       {r.designsCount}
                     </span>
@@ -689,7 +700,7 @@ export default function HomepageHeroToBulk() {
                     </span>
                   </div>
                   <span
-                    className="text-lg sm:text-2xl transition-all duration-300 transform group-hover:translate-x-1.5"
+                    className="text-base sm:text-2xl transition-all duration-300 transform group-hover:translate-x-1.5"
                     style={{ color: accentColor }}
                   >
                     →
@@ -832,9 +843,9 @@ export default function HomepageHeroToBulk() {
         className="w-full bg-white dark:bg-[#070D18] py-10 text-stone-900 dark:text-white transition-colors border-t border-stone-200 dark:border-white/10"
       >
         <div className="w-full px-4 sm:px-8 lg:px-20">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center w-full">
-            {/* Left Column: Typography + Lot Selector + Detail Box + WhatsApp */}
-            <div className="lg:col-span-7 flex flex-col items-start text-left">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-x-14 lg:gap-y-6 items-center w-full">
+            {/* Heading + Paragraph (Mobile: 1st, Desktop: Left Top) */}
+            <div className="order-1 lg:order-none lg:col-span-7 lg:col-start-1 lg:row-start-1 flex flex-col items-start text-left">
               <p
                 className="text-xs sm:text-sm font-bold uppercase tracking-[0.25em] mb-2 sm:mb-3 transition-colors"
                 style={{ color: accentColor }}
@@ -849,9 +860,12 @@ export default function HomepageHeroToBulk() {
               <p className="mt-3 sm:mt-4 max-w-xl text-sm sm:text-base text-stone-600 dark:text-stone-300 leading-relaxed font-normal">
                 Choose your lot size — designs can be mixed inside one consignment, so a dealer can stock a full range and a builder can cover a full site in a single dispatch. Rates for every design are listed on its product page.
               </p>
+            </div>
 
+            {/* Lot Selector + Detail Box + WhatsApp (Mobile: 3rd after image, Desktop: Left Bottom) */}
+            <div className="order-3 lg:order-none lg:col-span-7 lg:col-start-1 lg:row-start-2 flex flex-col items-start text-left">
               {/* 3 Quantity Selector Cards */}
-              <div className="mt-6 sm:mt-8 grid grid-cols-3 gap-2.5 sm:gap-4 w-full max-w-xl">
+              <div className="grid grid-cols-3 gap-2.5 sm:gap-4 w-full max-w-xl">
                 {BULK_CASES.map((c) => {
                   const isSelected = bulkQty.qty === c.qty;
                   return (
@@ -910,8 +924,8 @@ export default function HomepageHeroToBulk() {
               </div>
             </div>
 
-            {/* Right Column: High-Res Image & Crisp Floating Badge */}
-            <div className="lg:col-span-5 flex items-center justify-center lg:justify-end w-full">
+            {/* Right Column: High-Res Image & Crisp Floating Badge (Mobile: 2nd below paragraph, Desktop: Right) */}
+            <div className="order-2 lg:order-none lg:col-span-5 lg:col-start-8 lg:row-start-1 lg:row-span-2 flex items-center justify-center lg:justify-end w-full">
               <div className="relative w-full max-w-[640px] rounded-2xl sm:rounded-3xl border border-stone-200 dark:border-white/20 overflow-hidden shadow-2xl bg-stone-100 dark:bg-[#0a1122] transition-transform duration-500 hover:scale-[1.01]">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
@@ -1236,7 +1250,7 @@ export default function HomepageHeroToBulk() {
                       <h3 className="text-base sm:text-xl lg:text-2xl font-bold text-white leading-tight">
                         {activeItem.siteTitle}
                       </h3>
-                      <p className="text-[11px] sm:text-sm text-stone-200 mt-0.5 sm:mt-1">
+                      <p className="hidden sm:block text-[11px] sm:text-sm text-stone-200 mt-0.5 sm:mt-1">
                         {activeItem.location} • {activeItem.siteStats}
                       </p>
                     </div>

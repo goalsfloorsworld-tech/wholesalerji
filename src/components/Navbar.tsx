@@ -63,7 +63,9 @@ export default function Navbar({ currentPath = '/' }: NavbarProps) {
 
   const isPanelsActive =
     currentPath.startsWith('/wall-panels') ||
-    currentPath.startsWith('/wall-panels/primo') || currentPath.startsWith('/wall-panels/elite');
+    currentPath.startsWith('/wall-panels/primo') ||
+    currentPath.startsWith('/wall-panels/elite') ||
+    currentPath.startsWith('/wall-panels/contour');
   const isGrassActive = currentPath.startsWith('/artificial-grass');
   const isSpcActive = currentPath.startsWith('/spc-flooring');
 
@@ -193,6 +195,18 @@ export default function Navbar({ currentPath = '/' }: NavbarProps) {
                   >
                     <span className="word-wipe-hover text-sm font-semibold text-stone-900 dark:text-stone-100">
                       Elite Fluted Panels
+                    </span>
+                    <span className="text-xs opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300 text-amber-500">
+                      →
+                    </span>
+                  </Link>
+
+                  <Link
+                    href="/wall-panels/contour"
+                    className="flex items-center justify-between px-3.5 py-2.5 rounded-lg group transition-all"
+                  >
+                    <span className="word-wipe-hover text-sm font-semibold text-stone-900 dark:text-stone-100">
+                      Contour Panels
                     </span>
                     <span className="text-xs opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300 text-amber-500">
                       →
@@ -351,6 +365,15 @@ export default function Navbar({ currentPath = '/' }: NavbarProps) {
                 >
                   <span className="text-amber-500 text-xs group-hover:translate-x-1 transition-transform">▸</span>
                   <span className="font-semibold text-sm">Elite Fluted</span>
+                </Link>
+
+                <Link
+                  href="/wall-panels/contour"
+                  onClick={() => setIsMobileMenuOpen(false)}
+                  className="flex items-center gap-2 text-stone-800 dark:text-stone-200 hover:text-amber-500 py-1 group"
+                >
+                  <span className="text-amber-500 text-xs group-hover:translate-x-1 transition-transform">▸</span>
+                  <span className="font-semibold text-sm">Contour Panels</span>
                 </Link>
               </div>
             </div>

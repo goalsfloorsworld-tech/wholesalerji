@@ -9,10 +9,11 @@ import { PRIMO_WALL_PANELS, PRIMO_ROOM_SCENES } from '@/data/primoPanelsData';
 import { ELITE_WALL_PANELS, ELITE_ROOM_SCENES } from '@/data/elitePanelsData';
 import { PRIMO_FLUTED_WALL_PANELS, PRIMO_FLUTED_ROOM_SCENES } from '@/data/primoFlutedPanelsData';
 import { ELITE_FLUTED_WALL_PANELS, ELITE_FLUTED_ROOM_SCENES } from '@/data/eliteFlutedPanelsData';
+import { CONTOUR_WALL_PANELS, CONTOUR_ROOM_SCENES } from '@/data/contourPanelsData';
 import { toBrandedImageUrl } from '@/lib/imageUtils';
 import GetQuoteModal from './GetQuoteModal';
 
-export type ProductSeriesKey = 'primo' | 'elite' | 'primo-fluted' | 'elite-fluted';
+export type ProductSeriesKey = 'primo' | 'elite' | 'primo-fluted' | 'elite-fluted' | 'contour';
 
 export interface ProductShowcaseProps {
   series?: ProductSeriesKey;
@@ -79,6 +80,16 @@ const SERIES_DEFAULTS: Record<
     mrp: 1290,
     seriesLabel: 'Elite Fluted Panels',
   },
+  contour: {
+    shades: CONTOUR_WALL_PANELS,
+    roomScenes: CONTOUR_ROOM_SCENES,
+    title: 'Contour Curved Showcase',
+    subtitle: '6 Luxury CPC Curved Finishes',
+    description:
+      '25mm Calcium Polymer Composite (CPC) curved panels in 3 interlocking widths (CL 253mm, CM 152mm, CS 72mm).',
+    mrp: 1200,
+    seriesLabel: 'Contour 25mm Curved CPC Panels',
+  },
 };
 
 export default function ProductShowcase({
@@ -98,6 +109,7 @@ export default function ProductShowcase({
     if (explicitSeries) return explicitSeries;
     if (pathname) {
       const lower = pathname.toLowerCase();
+      if (lower.includes('contour')) return 'contour';
       if (lower.includes('elite-fluted')) return 'elite-fluted';
       if (lower.includes('primo-fluted') || lower.includes('fluted')) return 'primo-fluted';
       if (lower.includes('elite')) return 'elite';
@@ -107,6 +119,7 @@ export default function ProductShowcase({
   }, [explicitSeries, pathname]);
 
   const isEliteFluted = series === 'elite-fluted';
+  const isContour = series === 'contour';
 
   const config = SERIES_DEFAULTS[series] || SERIES_DEFAULTS.primo;
   const shades = allShades && allShades.length > 0 ? allShades : config.shades;
@@ -521,12 +534,14 @@ export default function ProductShowcase({
                 </div>
               </div>
 
-              {/* Close-Up Texture Slab — floats right */}
+              {/* Close-Up Texture Slab — floats right (bottom-right for contour so room image stays visible) */}
               <div
-                className={`absolute z-20 top-1/2 -translate-y-1/2 right-4 w-32 sm:w-40 rounded-2xl overflow-hidden border border-white/60 dark:border-amber-400/50 shadow-xl bg-white/90 dark:bg-stone-950/90 backdrop-blur-md p-1.5 flex flex-col justify-between hover:scale-[1.02] transition-transform duration-300 ${
-                  isEliteFluted
-                    ? 'h-[280px] sm:h-[340px]'
-                    : 'h-[438px] sm:h-[425px]'
+                className={`absolute z-20 right-4 rounded-2xl overflow-hidden border border-white/60 dark:border-amber-400/50 shadow-xl bg-white/90 dark:bg-stone-950/90 backdrop-blur-md p-1.5 flex flex-col justify-between hover:scale-[1.02] transition-transform duration-300 ${
+                  isContour
+                    ? 'bottom-4 w-36 sm:w-44 h-[160px] sm:h-[195px]'
+                    : isEliteFluted
+                    ? 'top-1/2 -translate-y-1/2 w-32 sm:w-40 h-[280px] sm:h-[340px]'
+                    : 'top-1/2 -translate-y-1/2 w-32 sm:w-40 h-[438px] sm:h-[425px]'
                 }`}
               >
                 <div
@@ -571,7 +586,7 @@ export default function ProductShowcase({
             <div className="mb-5 pb-5 border-b border-stone-200 dark:border-stone-800">
               <div className="flex items-center gap-3 flex-wrap">
                 <span className="text-3xl sm:text-4xl font-black text-stone-900 dark:text-white tracking-tight">
-                  ₹{activePanel.pricePerPiece}
+                  {isContour ? `₹${activePanel.pricePerPiece} – ₹1,800` : `₹${activePanel.pricePerPiece}`}
                 </span>
                 <span className="text-xl line-through text-stone-400 dark:text-stone-500 font-medium">
                   ₹{effectiveMrp}
@@ -580,9 +595,14 @@ export default function ProductShowcase({
                   {discountPct}% OFF
                 </span>
                 <span className="px-2.5 py-1 rounded-md text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-800 dark:bg-amber-950/70 dark:text-amber-300 border border-amber-300 dark:border-amber-800">
-                  Limited
+                  {isContour ? 'CS · CM · CL' : 'Limited'}
                 </span>
               </div>
+              {isContour && (
+                <p className="text-xs text-stone-500 dark:text-stone-400 mt-2 font-medium">
+                  CS (72mm): ₹600 · CM (152mm): ₹1,200 · CL (253mm): ₹1,800 per PC
+                </p>
+              )}
             </div>
 
             {/* Description */}

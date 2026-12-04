@@ -270,7 +270,8 @@ export default function WallPanelsExperience({ initialCollection = 'all' }: Wall
               { name: 'Primo Series', href: '/wall-panels/primo', desc: 'Classic Wood & Warm Neutrals', img: '/images/def2qsxjg/f_auto,q_auto/v1790874187/GF-302_Premium_Pvc_Panel_Primo_Series_in_living_room.jpg' },
               { name: 'Elite Series', href: '/wall-panels/elite', desc: 'UV High-Gloss Marble', img: '/images/def2qsxjg/f_auto,q_auto/v1790908763/GF-401_installed_image_in_hall.png' },
               { name: 'Primo Fluted', href: '/wall-panels/primo-fluted', desc: 'WPC Architectural Louvers', img: '/images/def2qsxjg/f_auto,q_auto/v1790929841/FP-702_installed_image_in_room.jpg' },
-              { name: 'Elite Fluted', href: '/wall-panels/elite-fluted', desc: 'Premium WPC Texture', img: '/images/def2qsxjg/f_auto,q_auto/v1791125624/charcoal_fluted_office_insitu.jpg' }
+              { name: 'Elite Fluted', href: '/wall-panels/elite-fluted', desc: 'Premium WPC Texture', img: '/images/def2qsxjg/f_auto,q_auto/v1791125624/charcoal_fluted_office_insitu.jpg' },
+              { name: 'Contour Series', href: '/wall-panels/contour', desc: '25mm Curved CPC Panels', img: '/images/dcezlxt8r/f_auto,q_auto/v1796216562/contour-windsor-oak-installed.jpg' }
             ].map((col) => (
               <a 
                 key={col.href} 
@@ -303,6 +304,7 @@ export default function WallPanelsExperience({ initialCollection = 'all' }: Wall
             <h2 className="text-xs text-stone-500 dark:text-stone-400 uppercase tracking-[0.3em] mb-10 font-bold text-center">Core Materials</h2>
             <div className="border-t-2 border-stone-300 dark:border-stone-800/80">
               {[
+                { name: 'CPC Contour Panels', href: '/wall-panels/contour', tag: '25mm Curved Architectural' },
                 { name: 'WPC Louvers', href: '/wall-panels/primo-fluted', tag: 'Exterior/Interior Grade' },
                 { name: 'PVC Marble', href: '/wall-panels/elite', tag: 'High-Gloss Finish' },
                 { name: 'Primo Panels', href: '/wall-panels/primo', tag: 'Architectural Wood Finishes' }

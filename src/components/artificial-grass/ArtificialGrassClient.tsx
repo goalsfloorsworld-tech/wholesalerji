@@ -101,7 +101,7 @@ export default function ArtificialGrassClient() {
             </span>
           </div>
 
-          <div className="flex flex-1 items-center py-8 sm:py-0">
+          <div className="flex flex-col sm:flex-row flex-1 justify-center sm:justify-start items-start sm:items-center gap-5 sm:gap-0 py-6 sm:py-0">
             <div className="w-full max-w-3xl space-y-4 sm:space-y-6 lg:max-w-4xl xl:max-w-5xl">
 
               {/* Visual H1: User sees bold 'Artificial Grass', Google gets full SEO phrase */}
@@ -235,9 +235,6 @@ export default function ArtificialGrassClient() {
             <h2 className="text-2xl sm:text-4xl font-black text-stone-900 dark:text-white tracking-tight">
               Frequently Asked Questions About Artificial Grass
             </h2>
-            <p className="text-sm text-stone-600 dark:text-stone-400 mt-3 leading-relaxed">
-              Transparent answers regarding wholesale rates across India, Indian climate performance, UV heat stability, roll sizing, and maintenance.
-            </p>
           </div>
 
           <div className="divide-y divide-stone-200 dark:divide-stone-800 border-t border-b border-stone-200 dark:border-stone-800">

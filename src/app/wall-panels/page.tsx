@@ -96,6 +96,12 @@ export default async function WallPanelsPage({ searchParams }: WallPanelsPagePro
           position: 4,
           url: 'https://wholesalerji.com/wall-panels/elite-fluted',
           name: 'Elite Fluted Wall Panels'
+        },
+        {
+          '@type': 'ListItem',
+          position: 5,
+          url: 'https://wholesalerji.com/wall-panels/contour',
+          name: 'Contour 25mm Curved CPC Wall Panels'
         }
       ]
     }

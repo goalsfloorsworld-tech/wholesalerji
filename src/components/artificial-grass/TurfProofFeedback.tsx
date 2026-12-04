@@ -298,15 +298,15 @@ export default function TurfProofFeedback() {
             </div>
 
             {/* Bottom Metadata Overlay */}
-            <div className="relative z-10 p-5 sm:p-7 flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+            <div className="relative z-10 p-4 sm:p-7 flex flex-col sm:flex-row sm:items-end justify-between gap-3">
               <div>
-                <span className="text-xs font-mono font-bold text-emerald-400 uppercase tracking-wider block mb-1">
+                <span className="hidden sm:block text-xs font-mono font-bold text-emerald-400 uppercase tracking-wider mb-1">
                   {activeItem.material}
                 </span>
-                <h3 className="text-lg sm:text-xl font-bold text-white leading-tight">
+                <h3 className="text-base sm:text-xl font-bold text-white leading-tight">
                   {activeItem.siteTitle}
                 </h3>
-                <p className="text-xs text-stone-300 mt-1 font-mono">
+                <p className="hidden sm:block text-xs text-stone-300 mt-1 font-mono">
                   {activeItem.location} • {activeItem.siteStats}
                 </p>
               </div>

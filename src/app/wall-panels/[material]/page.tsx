@@ -6,11 +6,13 @@ import PrimoSeriesTemplate from '@/components/templates/PrimoSeriesTemplate';
 import EliteSeriesTemplate from '@/components/templates/EliteSeriesTemplate';
 import PrimoFlutedSeriesTemplate from '@/components/templates/PrimoFlutedSeriesTemplate';
 import EliteFlutedSeriesTemplate from '@/components/templates/EliteFlutedSeriesTemplate';
+import ContourSeriesTemplate from '@/components/templates/ContourSeriesTemplate';
 
 import { PRIMO_WALL_PANELS } from '@/data/primoPanelsData';
 import { ELITE_WALL_PANELS } from '@/data/elitePanelsData';
 import { PRIMO_FLUTED_WALL_PANELS } from '@/data/primoFlutedPanelsData';
 import { ELITE_FLUTED_WALL_PANELS, ELITE_FLUTED_FAQS } from '@/data/eliteFlutedPanelsData';
+import { CONTOUR_WALL_PANELS, CONTOUR_FAQS } from '@/data/contourPanelsData';
 
 
 
@@ -29,7 +31,7 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { material: materialSlug } = await params;
-  const validSlugs = ['primo', 'elite', 'primo-fluted', 'elite-fluted'];
+  const validSlugs = ['primo', 'elite', 'primo-fluted', 'elite-fluted', 'contour'];
   if (!validSlugs.includes(materialSlug)) {
     return {
       title: 'Material Not Found | WholesalerJi',
@@ -171,6 +173,60 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     };
   }
 
+  if (materialSlug === 'contour') {
+    const ogImage = 'https://wholesalerji.com/images/dcezlxt8r/f_auto,q_auto/v1796216562/contour-windsor-oak-installed.jpg';
+    return {
+      title: 'Contour Wall Panels India | 25mm Curved CPC Panels Price & Wholesale | WholesalerJi',
+      description: 'Buy Contour Wall Panels (25mm Curved CPC) across India at factory wholesale rates (CS ₹600, CM ₹1,200, CL ₹1,800). Ideal for TV units, living rooms, ceilings & hotel lobbies. 6 finishes, 100% waterproof, 15-year warranty.',
+      keywords: [
+        'contour panel',
+        'contour wall panels',
+        'contour panels price in india',
+        'contour curved wall panels',
+        '3d curved wall panels india',
+        '25mm cpc wall panels',
+        'calcium polymer composite wall panel',
+        'contour panel for tv unit',
+        'contour wall panel for living room',
+        'contour ceiling panels',
+        'contour panel wholesale supplier india',
+        'contour bronze jute',
+        'contour windsor oak',
+        'contour antique gold',
+        'contour silver jute',
+        'contour antique copper',
+        'contour tuscan brown',
+      ],
+      alternates: {
+        canonical: 'https://wholesalerji.com/wall-panels/contour',
+      },
+      robots: {
+        index: true,
+        follow: true,
+        googleBot: {
+          index: true,
+          follow: true,
+          'max-video-preview': -1,
+          'max-image-preview': 'large',
+          'max-snippet': -1,
+        },
+      },
+      openGraph: {
+        title: 'Contour Wall Panels India | 25mm Curved CPC Panels Wholesale | WholesalerJi',
+        description: 'Next-gen 25mm Calcium Polymer Composite (CPC) curved architectural wall & ceiling panels in CL (253mm), CM (152mm), and CS (72mm). Pan-India wholesale dispatch.',
+        images: [{ url: ogImage, width: 1200, height: 630, alt: 'Contour 25mm Curved CPC Wall Panels Collection India' }],
+        type: 'website',
+        url: 'https://wholesalerji.com/wall-panels/contour',
+      },
+      twitter: {
+        card: 'summary_large_image',
+        title: 'Contour Wall Panels India | 25mm Curved CPC Panels | WholesalerJi',
+        description: '25mm Curved CPC architectural wall panels in 6 finishes. CL, CM, CS interlocking widths with 15-year warranty. Pan-India supply.',
+        images: [ogImage],
+      },
+    };
+  }
+
   return {
     title: `${material.seoTitle} | WholesalerJi B2B`,
     description: material.seoDescription,
@@ -188,7 +244,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function MaterialPillarPage({ params }: Props) {
   const { material: materialSlug } = await params;
-  const validSlugs = ['primo', 'elite', 'primo-fluted', 'elite-fluted'];
+  const validSlugs = ['primo', 'elite', 'primo-fluted', 'elite-fluted', 'contour'];
   if (!validSlugs.includes(materialSlug)) {
     notFound();
   }
@@ -694,6 +750,117 @@ export default async function MaterialPillarPage({ params }: Props) {
         <Navbar currentPath={`/wall-panels/${materialSlug}`} />
         <main className="flex-1">
           <EliteFlutedSeriesTemplate initialData={ELITE_FLUTED_WALL_PANELS[0]} allShades={ELITE_FLUTED_WALL_PANELS} />
+        </main>
+      </div>
+    );
+  }
+
+  if (materialSlug === 'contour') {
+    const contourSchemas = [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://wholesalerji.com' },
+          { '@type': 'ListItem', position: 2, name: 'Wall Panels', item: 'https://wholesalerji.com/wall-panels' },
+          { '@type': 'ListItem', position: 3, name: 'Contour Wall Panels', item: 'https://wholesalerji.com/wall-panels/contour' },
+        ],
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Product',
+        name: 'Contour Wall Panels — 25mm Curved CPC Architectural Panels',
+        description:
+          '25mm thick Calcium Polymer Composite (CPC) curved architectural wall & ceiling panels in 2900mm length and 3 interlocking widths (CL 253mm, CM 152mm, CS 72mm). 100% waterproof, termite-proof, 15-year warranty. Factory wholesale supply across India.',
+        image: 'https://wholesalerji.com/images/dcezlxt8r/f_auto,q_auto/v1796215348/contour-bronze-jute.jpg',
+        sku: 'GF-CONTOUR-SERIES',
+        mpn: 'CONTOUR-25MM-CPC',
+        brand: { '@type': 'Brand', name: 'WholesalerJi' },
+        material: 'Calcium Polymer Composite (CPC)',
+        offers: {
+          '@type': 'AggregateOffer',
+          lowPrice: '600',
+          highPrice: '1800',
+          priceCurrency: 'INR',
+          priceValidUntil: '2027-12-31',
+          offerCount: 3,
+          availability: 'https://schema.org/InStock',
+          url: 'https://wholesalerji.com/wall-panels/contour',
+          seller: {
+            '@type': 'Organization',
+            name: 'WholesalerJi',
+          },
+        },
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'ItemList',
+        name: 'Contour 25mm Curved CPC Wall Panels Collection',
+        numberOfItems: CONTOUR_WALL_PANELS.length,
+        itemListElement: CONTOUR_WALL_PANELS.map((p, idx) => ({
+          '@type': 'ListItem',
+          position: idx + 1,
+          item: {
+            '@type': 'Product',
+            name: p.name,
+            image: `https://wholesalerji.com${p.imageUrl}`,
+            description: p.description,
+            sku: p.code,
+            offers: {
+              '@type': 'AggregateOffer',
+              lowPrice: '600',
+              highPrice: '1800',
+              priceCurrency: 'INR',
+              availability: 'https://schema.org/InStock',
+              url: 'https://wholesalerji.com/wall-panels/contour',
+            },
+          },
+        })),
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'HomeGoodsStore',
+        name: 'WholesalerJi — Contour Wall Panels Wholesale Depot India',
+        image: 'https://wholesalerji.com/images/dcezlxt8r/f_auto,q_auto/v1796216562/contour-windsor-oak-installed.jpg',
+        telephone: '+919217400163',
+        url: 'https://wholesalerji.com/wall-panels/contour',
+        priceRange: '₹₹',
+        address: {
+          '@type': 'PostalAddress',
+          streetAddress: 'Sector 34',
+          addressLocality: 'Gurugram',
+          addressRegion: 'Haryana',
+          postalCode: '122001',
+          addressCountry: 'IN',
+        },
+        areaServed: {
+          '@type': 'Country',
+          name: 'India',
+        },
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: CONTOUR_FAQS.map((faq) => ({
+          '@type': 'Question',
+          name: faq.question,
+          acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+        })),
+      },
+    ];
+
+    return (
+      <div className="min-h-screen bg-stone-50 dark:bg-stone-950 text-stone-900 dark:text-stone-100 flex flex-col selection:bg-amber-500 selection:text-stone-950 transition-colors">
+        {contourSchemas.map((schema, idx) => (
+          <script
+            key={idx}
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+          />
+        ))}
+        <Navbar currentPath={`/wall-panels/${materialSlug}`} />
+        <main className="flex-1">
+          <ContourSeriesTemplate allShades={CONTOUR_WALL_PANELS} />
         </main>
       </div>
     );

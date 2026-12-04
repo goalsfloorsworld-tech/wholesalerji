@@ -4,6 +4,7 @@ import { PRIMO_FAQS } from '@/data/primoPanelsData';
 import { ELITE_FAQS } from '@/data/elitePanelsData';
 import { PRIMO_FLUTED_FAQS } from '@/data/primoFlutedPanelsData';
 import { ELITE_FLUTED_FAQS } from '@/data/eliteFlutedPanelsData';
+import { CONTOUR_FAQS } from '@/data/contourPanelsData';
 
 
 // Curated B2B mock dataset for instant rendering and SSG fallback
@@ -51,6 +52,18 @@ export const MOCK_MATERIALS: MaterialCategory[] = [
     heroImage: '/images/dcezlxt8r/f_auto,q_auto/Fluted_Panel_FP_-_714.png',
     sortOrder: 4,
     faq: ELITE_FLUTED_FAQS,
+  },
+  {
+    _id: 'mat-contour',
+    name: 'Contour Panels',
+    slug: 'contour',
+    fullName: 'Contour Panels | 25mm Curved CPC Architectural Wall Panels',
+    seoTitle: 'Contour Wall Panels India | 25mm Curved CPC Panels Wholesale | WholesalerJi',
+    seoDescription:
+      'Buy Contour 25mm Curved CPC Wall Panels across India in 6 luxury finishes (Bronze Jute, Windsor Oak, Antique Gold, Silver Jute, Antique Copper, Tuscan Brown). 3 interlocking widths (CL, CM, CS), 100% waterproof, 15-year warranty.',
+    heroImage: '/images/dcezlxt8r/f_auto,q_auto/v1796215348/contour-bronze-jute.jpg',
+    sortOrder: 5,
+    faq: CONTOUR_FAQS,
   },
 ];
 

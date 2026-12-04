@@ -115,6 +115,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       `${baseUrl}/images/def2qsxjg/f_auto,q_auto/v1793530969/Fluted_Panel_FP_-_715.jpg`,
       `${baseUrl}/images/def2qsxjg/f_auto,q_auto/v1793531239/FP-716_Warm_Modern_Entrance_with_Fluted_Panels.jpg`,
     ],
+    '/wall-panels/contour': [
+      `${baseUrl}/images/dcezlxt8r/f_auto,q_auto/v1796215348/contour-bronze-jute.jpg`,
+      `${baseUrl}/images/dcezlxt8r/f_auto,q_auto/v1796216562/contour-windsor-oak-installed.jpg`,
+      `${baseUrl}/images/dcezlxt8r/f_auto,q_auto/v1796216566/contour-antique-gold-installed.jpg`,
+      `${baseUrl}/images/dcezlxt8r/f_auto,q_auto/v1796216564/contour-bronze-jute-installed.jpg`,
+    ],
     '/wall-panels-gallery': [
       `${baseUrl}/images/def2qsxjg/f_auto,q_auto/v1790874178/Primo_GF-301_Pvc_Panel_Goals_Floors_installed_image_in_waiting_area.jpg`,
       `${baseUrl}/images/def2qsxjg/f_auto,q_auto/v1790908763/GF-401_installed_image_in_hall.png`,
@@ -148,6 +154,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     '/wall-panels/elite',
     '/wall-panels/primo-fluted',
     '/wall-panels/elite-fluted',
+    '/wall-panels/contour',
   ];
 
   const staticEntries: MetadataRoute.Sitemap = staticRoutes.map((route) => ({
