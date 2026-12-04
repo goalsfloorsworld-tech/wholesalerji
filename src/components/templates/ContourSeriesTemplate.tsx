@@ -118,18 +118,19 @@ export default function ContourSeriesTemplate({
         '-=0.4'
       );
 
-      // 3. 'T' leans left until its top-left corner rests right against 'N's right border
+      // 3. 'T' leans left until its top-left corner rests right against 'N's right border (responsive so it never overlaps N on small phones)
       if (tLetter) {
+        const isSmallScreen = typeof window !== 'undefined' && window.innerWidth < 640;
         tl.to(tLetter, {
-          rotation: -14,
-          x: -2,
+          rotation: isSmallScreen ? -7 : -14,
+          x: isSmallScreen ? 2 : -2,
           y: 0,
           transformOrigin: 'bottom center',
           duration: 0.36,
           ease: 'power2.in',
         }).to(tLetter, {
-          rotation: -12,
-          x: -1,
+          rotation: isSmallScreen ? -5 : -12,
+          x: isSmallScreen ? 2 : -1,
           y: 0,
           duration: 0.22,
           ease: 'power2.out',
@@ -297,8 +298,8 @@ export default function ContourSeriesTemplate({
 
           {/* Visible, UI-Clean Semantic H1 for Google & Accessibility */}
           <div ref={subtitleRef} className="mt-4 sm:mt-6 space-y-1.5 opacity-0">
-            <h1 className="text-xs sm:text-base font-semibold tracking-[0.22em] uppercase text-white/90 drop-shadow-sm">
-              Contour Wall Panels <span className="mx-1.5 text-[var(--color-amber-400)]">·</span> 25mm Curved CPC
+            <h1 className="text-[10px] sm:text-base font-semibold tracking-[0.13em] sm:tracking-[0.22em] uppercase text-white/90 drop-shadow-sm">
+              Contour Wall Panels <span className="mx-1 sm:mx-1.5 text-[var(--color-amber-400)]">·</span> 25mm Curved CPC
             </h1>
             <p className="text-[11px] sm:text-sm font-light tracking-[0.2em] uppercase text-white/65">
               Curved. Architectural. Timeless.
