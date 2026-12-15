@@ -20,6 +20,13 @@ export const metadata: Metadata = {
     siteName: "WholesalerJi",
     locale: "en_IN",
     type: "website",
+    images: [{ url: "/assets/home-image.jpg", width: 1200, height: 630, alt: "WholesalerJi wholesale wall panels, artificial grass and SPC flooring India" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Wholesale Wall Panels, Artificial Grass & SPC Flooring | Manufacturer & Supplier India | WholesalerJi",
+    description: "Direct manufacturer and wholesale supplier across India. Mill-direct pricing and pan-India project dispatch for dealers, retailers, builders and contractors.",
+    images: ["/assets/home-image.jpg"],
   },
   icons: {
     icon: [
@@ -87,6 +94,14 @@ export default function RootLayout({
               "name": "WholesalerJi",
               "url": "https://wholesalerji.com",
               "logo": "https://wholesalerji.com/assets/wholesalerji-logo.png",
+              "telephone": "+91 92174 00163",
+              "contactPoint": {
+                "@type": "ContactPoint",
+                "telephone": "+91 92174 00163",
+                "contactType": "sales",
+                "areaServed": "IN",
+                "availableLanguage": ["en", "hi"]
+              },
               "description": "Direct manufacturer and wholesale supplier of architectural wall panels, designer artificial grass, and rigid core SPC flooring across India.",
               "address": {
                 "@type": "PostalAddress",
@@ -128,6 +143,32 @@ export default function RootLayout({
             gtag('js', new Date());
 
             gtag('config', 'G-MCQ51L27M4');
+          `}
+        </Script>
+        <Script
+          id="ga4-lead-tracking"
+          strategy="afterInteractive"
+        >
+          {`
+            (function () {
+              if (window.__wjLeadTracking) return;
+              window.__wjLeadTracking = true;
+              function send(name, method) {
+                if (typeof window.gtag !== 'function') return;
+                window.gtag('event', name, { method: method, page_path: window.location.pathname });
+                window.gtag('event', 'generate_lead', { method: method, page_path: window.location.pathname });
+              }
+              document.addEventListener('click', function (e) {
+                var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+                if (!a) return;
+                var href = a.getAttribute('href') || '';
+                if (href.indexOf('wa.me/') !== -1) send('whatsapp_click', 'whatsapp');
+                else if (href.indexOf('tel:') === 0) send('call_click', 'call');
+              }, true);
+              document.addEventListener('submit', function () {
+                send('form_submit', 'form');
+              }, true);
+            })();
           `}
         </Script>
 

@@ -47,22 +47,22 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   if (materialSlug === 'primo') {
     return {
-      title: 'Primo PVC Wall Panels Gurgaon | Wholesale 12" | WholesalerJi',
-      description: 'Buy Primo PVC Wall Panels in Gurgaon at factory wholesale rates (₹499/pc). 100% waterproof virgin polymer, Class B1 fire retardant for projects & contractors.',
+      title: 'Primo PVC Wall Panels Wholesale India | Wholesale Price 12" | WholesalerJi',
+      description: 'Primo PVC wall panels wholesale across India at factory rates for dealers, retailers and contractors (₹499/pc). 100% waterproof virgin polymer, Class B1 fire retardant for projects & contractors.',
       alternates: {
         canonical: 'https://wholesalerji.com/wall-panels/primo',
       },
       openGraph: {
-        title: 'Primo PVC Wall Panels Gurgaon | Wholesale 12" Architectural Cladding',
-        description: 'Direct factory wholesale supply of 12-inch seamless Primo PVC wall panels in Gurgaon & Delhi NCR. 24 architectural wood & stone textures. 100% waterproof core.',
+        title: 'Primo PVC Wall Panels Wholesale India | Wholesale Price 12" Architectural Cladding',
+        description: 'Direct factory wholesale supply of 12-inch seamless Primo PVC wall panels across India with pan-India dispatch. 24 architectural wood & stone textures. 100% waterproof core.',
         images: [{ url: material.heroImage, width: 1200, height: 630, alt: 'Primo PVC Wall Panels Architectural Collection' }],
         type: 'website',
         url: 'https://wholesalerji.com/wall-panels/primo',
       },
       twitter: {
         card: 'summary_large_image',
-        title: 'Primo PVC Wall Panels Gurgaon | Wholesale 12" | WholesalerJi',
-        description: 'Factory direct wholesale supply of 12-inch seamless Primo PVC wall panels in Gurgaon & Delhi NCR. 100% waterproof virgin polymer.',
+        title: 'Primo PVC Wall Panels Wholesale India | Wholesale Price 12" | WholesalerJi',
+        description: 'Factory direct wholesale supply of 12-inch seamless Primo PVC wall panels across India with pan-India dispatch. 100% waterproof virgin polymer.',
         images: [material.heroImage],
       },
     };
@@ -71,8 +71,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (materialSlug === 'elite') {
     const ogImage = 'https://wholesalerji.com/images/def2qsxjg/f_auto,q_auto/v1790908763/GF-401_installed_image_in_hall.png';
     return {
-      title: 'Elite UV Marble Wall Panels Gurgaon | Wholesale 12" | WholesalerJi',
-      description: 'Buy Elite UV High-Gloss Marble Wall Panels in Gurgaon at factory wholesale rates (₹549/pc). Italian Statuario & metallic 5mm sheets for luxury interiors.',
+      title: 'Elite Marble-Look PVC Wall Panels Wholesale India | Wholesale Price 12" | WholesalerJi',
+      description: 'Elite marble-look PVC wall panels wholesale across India at factory rates for dealers, retailers and contractors (₹549/pc). Italian Statuario & metallic 5mm sheets for luxury interiors.',
       alternates: {
         canonical: 'https://wholesalerji.com/wall-panels/elite',
       },
@@ -88,16 +88,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         },
       },
       openGraph: {
-        title: 'Elite UV Marble Wall Panels Gurgaon | Wholesale 12" Architectural Cladding',
-        description: 'Direct factory wholesale supply of 12-inch seamless Elite UV high-gloss Italian marble and metallic wall panels in Gurgaon & Delhi NCR. 100% waterproof.',
-        images: [{ url: ogImage, width: 1200, height: 630, alt: 'Elite UV High-Gloss Italian Marble Wall Panels Collection in Gurgaon' }],
+        title: 'Elite Marble-Look PVC Wall Panels Wholesale India | Wholesale Price 12" Architectural Cladding',
+        description: 'Direct factory wholesale supply of 12-inch seamless Elite marble-look PVC Italian marble-design and metallic wall panels across India with pan-India dispatch. 100% waterproof.',
+        images: [{ url: ogImage, width: 1200, height: 630, alt: 'Elite Marble-Look PVC Wall Panels Collection India' }],
         type: 'website',
         url: 'https://wholesalerji.com/wall-panels/elite',
       },
       twitter: {
         card: 'summary_large_image',
-        title: 'Elite UV Marble Wall Panels Gurgaon | Wholesale 12" | WholesalerJi',
-        description: 'Factory direct wholesale supply of 12-inch seamless Elite UV marble wall panels in Gurgaon & Delhi NCR. 100% waterproof virgin polymer core.',
+        title: 'Elite Marble-Look PVC Wall Panels Wholesale India | Wholesale Price 12" | WholesalerJi',
+        description: 'Factory direct wholesale supply of 12-inch seamless Elite marble-look PVC wall panels across India with pan-India dispatch. 100% waterproof virgin polymer core.',
         images: [ogImage],
       },
     };
@@ -106,8 +106,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (materialSlug === 'primo-fluted') {
     const ogImage = 'https://wholesalerji.com/images/def2qsxjg/f_auto,q_auto/v1790929848/FP-708_installed_image_in_office.png';
     return {
-      title: 'Primo Fluted WPC Wall Panels Gurgaon | Wholesale 9mm Louvers | WholesalerJi',
-      description: 'Buy Primo Fluted WPC Wall Panels in Gurgaon at factory wholesale rates (₹599/pc). 13 wood louvers, 100% waterproof, acoustic sound diffusing & Class B1 fire rated.',
+      title: 'Primo Fluted Wall Panels Wholesale India | Wholesale Price 9mm Louvers | WholesalerJi',
+      description: 'Primo fluted wall panels wholesale across India at factory rates for dealers, retailers and contractors (₹599/pc). 13 wood louvers, 100% waterproof, acoustic sound diffusing & Class B1 fire rated.',
       alternates: {
         canonical: 'https://wholesalerji.com/wall-panels/primo-fluted',
       },
@@ -123,16 +123,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         },
       },
       openGraph: {
-        title: 'Primo Fluted WPC Wall Panels Gurgaon | Wholesale 9mm Louver Cladding',
-        description: 'Direct mill wholesale supply of 9mm Primo Fluted WPC wall panels in Gurgaon & Delhi NCR. 13 natural wood textures with concealed interlocking tongue & groove joints.',
-        images: [{ url: ogImage, width: 1200, height: 630, alt: 'Primo Fluted 9mm WPC Wall Panels Architectural Louver Collection in Gurgaon' }],
+        title: 'Primo Fluted Wall Panels Wholesale India | Wholesale Price 9mm Louver Cladding',
+        description: 'Direct mill wholesale supply of 9mm Primo Fluted WPC wall panels across India with pan-India dispatch. 13 natural wood textures with concealed interlocking tongue & groove joints.',
+        images: [{ url: ogImage, width: 1200, height: 630, alt: 'Primo Fluted 9mm Wall Panels Architectural Louver Collection India' }],
         type: 'website',
         url: 'https://wholesalerji.com/wall-panels/primo-fluted',
       },
       twitter: {
         card: 'summary_large_image',
-        title: 'Primo Fluted WPC Wall Panels Gurgaon | Wholesale 9mm Louvers | WholesalerJi',
-        description: 'Factory direct wholesale supply of 9mm Primo Fluted WPC wall louvers in Gurgaon & Delhi NCR. 100% waterproof virgin polymer core.',
+        title: 'Primo Fluted Wall Panels Wholesale India | Wholesale Price 9mm Louvers | WholesalerJi',
+        description: 'Factory direct wholesale supply of 9mm Primo Fluted WPC wall louvers across India with pan-India dispatch. 100% waterproof virgin polymer core.',
         images: [ogImage],
       },
     };
@@ -141,8 +141,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (materialSlug === 'elite-fluted') {
     const ogImage = 'https://wholesalerji.com/images/def2qsxjg/f_auto,q_auto/v1790929841/FP-702_installed_image_in_room.jpg';
     return {
-      title: 'Elite Fluted Wall Panels Gurgaon | 9mm WPC Louvers Wholesale | WholesalerJi',
-      description: 'Buy Elite Fluted Wall Panels in Gurgaon & Delhi NCR at direct factory wholesale rates (₹599/pc). 9mm architectural WPC louvers, 100% waterproof, 9.68ft height.',
+      title: 'Elite Fluted Wall Panels Wholesale India | 9mm Louvers Wholesale Price | WholesalerJi',
+      description: 'Buy Elite Fluted Wall Panels across India with pan-India dispatch at direct factory wholesale rates (₹599/pc). 9mm architectural WPC louvers, 100% waterproof, 9.68ft height.',
       alternates: {
         canonical: 'https://wholesalerji.com/wall-panels/elite-fluted',
       },
@@ -158,16 +158,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         },
       },
       openGraph: {
-        title: 'Elite Fluted Wall Panels Gurgaon | 9mm Architectural WPC Louver Cladding',
-        description: 'Direct mill wholesale supply of 9mm Elite Fluted WPC wall panels in Gurgaon & Delhi NCR. 9 rich architectural wood finishes with concealed interlocking joints.',
-        images: [{ url: ogImage, width: 1200, height: 630, alt: 'Elite Fluted 9mm WPC Wall Panels Architectural Louver Collection in Gurgaon' }],
+        title: 'Elite Fluted Wall Panels Wholesale India | 9mm Architectural Louver Cladding',
+        description: 'Direct mill wholesale supply of 9mm Elite Fluted WPC wall panels across India with pan-India dispatch. 9 rich architectural wood finishes with concealed interlocking joints.',
+        images: [{ url: ogImage, width: 1200, height: 630, alt: 'Elite Fluted 9mm Wall Panels Architectural Louver Collection India' }],
         type: 'website',
         url: 'https://wholesalerji.com/wall-panels/elite-fluted',
       },
       twitter: {
         card: 'summary_large_image',
-        title: 'Elite Fluted Wall Panels Gurgaon | 9mm WPC Louvers | WholesalerJi',
-        description: 'Factory direct wholesale supply of 9mm Elite Fluted WPC wall louvers in Gurgaon & Delhi NCR. 100% waterproof virgin polymer core.',
+        title: 'Elite Fluted Wall Panels Wholesale India | 9mm Louvers | WholesalerJi',
+        description: 'Factory direct wholesale supply of 9mm Elite Fluted WPC wall louvers across India with pan-India dispatch. 100% waterproof virgin polymer core.',
         images: [ogImage],
       },
     };
@@ -297,7 +297,7 @@ export default async function MaterialPillarPage({ params }: Props) {
       "@context": "https://schema.org",
       "@type": "Product",
       "name": "Primo PVC Wall Panels",
-      "description": "12-inch (300mm) seamless flat PVC architectural wall panels in 24 wood grain, stone, and metallic finishes. 100% waterproof virgin polymer core, Class B1 flame retardant. Direct factory wholesale supply in Gurgaon, Delhi NCR, and India.",
+      "description": "12-inch (300mm) seamless flat PVC architectural wall panels in 24 wood grain, stone, and metallic finishes. 100% waterproof virgin polymer core, Class B1 flame retardant. Direct factory wholesale supply across India with pan-India dispatch.",
       "image": "https://wholesalerji.com/images/dcezlxt8r/f_auto,q_auto/v1776780203/Primo_GF-301_Pvc_Panel_Goals_Floors.png",
       "sku": "GF-PRIMO-SERIES",
       "mpn": "PRIMO-300MM-5MM",
@@ -355,7 +355,7 @@ export default async function MaterialPillarPage({ params }: Props) {
       "@context": "https://schema.org",
       "@type": "Product",
       "name": "Elite UV High-Gloss Marble Wall Panels",
-      "description": "12-inch (300mm) seamless UV high-gloss Italian marble and metallic architectural wall panels. 5mm virgin polymer core, 100% waterproof, Class B1 flame retardant. Direct factory wholesale supply in Gurgaon, Delhi NCR, and India.",
+      "description": "12-inch (300mm) seamless UV high-gloss Italian marble and metallic architectural wall panels. 5mm virgin polymer core, 100% waterproof, Class B1 flame retardant. Direct factory wholesale supply across India with pan-India dispatch.",
       "image": "https://wholesalerji.com/images/def2qsxjg/f_auto,q_auto/v1790908763/GF-401_installed_image_in_hall.png",
       "sku": "GF-ELITE-SERIES",
       "mpn": "ELITE-300MM-5MM",
@@ -468,7 +468,7 @@ export default async function MaterialPillarPage({ params }: Props) {
       "@context": "https://schema.org",
       "@type": "Product",
       "name": "Primo Fluted 9mm WPC Wall Panels",
-      "description": "9mm architectural deep-rib wood plastic composite (WPC) wall louvers in 13 curated timber finishes. 100% waterproof, termite proof, Class B1 flame retardant with acoustic echo diffusion. Factory wholesale supply in Gurgaon, Delhi NCR, and India.",
+      "description": "9mm architectural deep-rib wood plastic composite (WPC) wall louvers in 13 curated timber finishes. 100% waterproof, termite proof, Class B1 flame retardant with acoustic echo diffusion. Factory wholesale supply across India with pan-India dispatch.",
       "image": "https://wholesalerji.com/images/def2qsxjg/f_auto,q_auto/v1790929848/FP-708_installed_image_in_office.png",
       "sku": "GF-PRIMO-FLUTED-SERIES",
       "mpn": "PRIMO-FLUTED-300MM-9MM",
@@ -639,7 +639,7 @@ export default async function MaterialPillarPage({ params }: Props) {
       "@context": "https://schema.org",
       "@type": "Product",
       "name": "Elite Fluted 9mm Architectural WPC Wall Panels",
-      "description": "9mm heavy-duty architectural fluted wood plastic composite (WPC) wall louvers in 9 curated wood finishes. 100% waterproof, Class B1 fire retardant, termite proof with deep shadow grooves. Factory wholesale supply in Gurgaon, Delhi NCR, and India.",
+      "description": "9mm heavy-duty architectural fluted wood plastic composite (WPC) wall louvers in 9 curated wood finishes. 100% waterproof, Class B1 fire retardant, termite proof with deep shadow grooves. Factory wholesale supply across India with pan-India dispatch.",
       "image": "https://wholesalerji.com/images/def2qsxjg/f_auto,q_auto/v1790929841/FP-702_installed_image_in_room.jpg",
       "sku": "GF-ELITE-FLUTED-SERIES",
       "mpn": "ELITE-FLUTED-300MM-9MM",

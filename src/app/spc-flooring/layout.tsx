@@ -4,7 +4,7 @@ import { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'SPC Flooring in India | Manufacturer, Wholesale Supplier & Rigid Core | WholesalerJi',
   description:
-    'Direct manufacturer and wholesale supplier of SPC flooring in India at factory rates (₹65–₹110/sq.ft). 100% waterproof 5mm rigid limestone core planks with pre-attached 1mm IXPE acoustic foam & Uniclic joint. Pan-India project dispatch for dealers, builders & contractors.',
+    'Direct manufacturer and wholesale supplier of SPC flooring in India at factory rates (₹180/sq.ft). 100% waterproof 5mm rigid limestone core planks with pre-attached 1mm IXPE acoustic foam & Uniclic joint. Pan-India project dispatch for dealers, builders & contractors.',
   alternates: {
     canonical: 'https://wholesalerji.com/spc-flooring',
   },
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'SPC Flooring in India | Wholesale Rigid Core Flooring Manufacturer | WholesalerJi',
     description:
-      'Buy wholesale SPC flooring in India at ₹65–₹110/sq.ft. Ready stock for residential, builder floors & commercial interiors nationwide.',
+      'Buy wholesale SPC flooring in India at ₹180/sq.ft. Ready stock for residential, builder floors & commercial interiors nationwide.',
     images: ['https://wholesalerji.com/assets/home-image.jpg'],
   },
 };

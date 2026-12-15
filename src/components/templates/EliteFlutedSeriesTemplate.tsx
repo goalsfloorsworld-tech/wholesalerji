@@ -1052,7 +1052,7 @@ export default function EliteFlutedSeriesTemplate({
                       </ul>
 
                       <a
-                        href={`https://wa.me/919999999999?text=${encodeURIComponent(persona.whatsappMessage)}`}
+                        href={`https://wa.me/919217400163?text=${encodeURIComponent(persona.whatsappMessage)}`}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-amber-500 text-stone-950 font-bold text-xs uppercase tracking-widest hover:bg-white transition-all shadow-lg hover:shadow-xl hover:-translate-y-1 w-full sm:w-auto"

@@ -566,6 +566,24 @@ export default function Footer() {
                     Artificial Grass
                   </Link>
                 </li>
+                <li>
+                  <Link href="/wall-panels" className="text-stone-400 hover:text-amber-400 transition-colors inline-flex items-center gap-2 group">
+                    <span className="w-1.5 h-1.5 rounded-full bg-stone-700 group-hover:bg-amber-500 transition-colors" />
+                    Wall Panels
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/spc-flooring" className="text-stone-400 hover:text-amber-400 transition-colors inline-flex items-center gap-2 group">
+                    <span className="w-1.5 h-1.5 rounded-full bg-stone-700 group-hover:bg-amber-500 transition-colors" />
+                    SPC Flooring
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/wall-panels/contour" className="text-stone-400 hover:text-amber-400 transition-colors inline-flex items-center gap-2 group">
+                    <span className="w-1.5 h-1.5 rounded-full bg-stone-700 group-hover:bg-amber-500 transition-colors" />
+                    Contour Panels
+                  </Link>
+                </li>
               </ul>
             </div>
 
