@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import Link from 'next/link';
 import Navbar from '@/components/Navbar';
-import { getPostBySlug, normalizeWordPressImageUrl, cleanWordPressText } from '@/lib/wordpress';
+import { getPostBySlug, getPosts, normalizeWordPressImageUrl, cleanWordPressText } from '@/lib/wordpress';
 import DOMPurify from 'isomorphic-dompurify';
 import type { Metadata, ResolvingMetadata } from 'next';
 
@@ -90,6 +90,34 @@ export async function generateMetadata(
   };
 }
 
+
+// Category-aware CTA: blog jis product par hai, CTA usi category page par jaye.
+function blogCategoryCta(category: string, slug: string, title: string) {
+  const hay = `${category} ${slug} ${title}`.toLowerCase();
+  if (/(spc|flooring|laminate|plank)/.test(hay)) {
+    return {
+      heading: 'SPC flooring wholesale rate chahiye?',
+      text: '15 SPC designs ₹180/sq.ft se, bulk aur project quantity par pan-India dispatch.',
+      href: '/spc-flooring',
+      label: 'SPC Flooring Wholesale Dekho',
+    };
+  }
+  if (/(grass|turf|lawn|balcony)/.test(hay)) {
+    return {
+      heading: 'Artificial grass wholesale rate chahiye?',
+      text: 'Designer aur normal artificial grass ₹45/sq.ft se, roll-wise MOQ ke saath pan-India dispatch.',
+      href: '/artificial-grass',
+      label: 'Artificial Grass Wholesale Dekho',
+    };
+  }
+  return {
+    heading: 'Wall panel wholesale rate chahiye?',
+    text: 'Primo PVC ₹499/piece, Elite marble-look PVC ₹549 aur fluted WPC ₹599/piece se — dealers aur project buyers ke liye.',
+    href: '/wall-panels',
+    label: 'Wall Panels Wholesale Dekho',
+  };
+}
+
 export default async function BlogPostPage({ params }: Props) {
   const { slug } = await params;
   const post = await getPostBySlug(slug);
@@ -111,6 +139,20 @@ export default async function BlogPostPage({ params }: Props) {
 
   const plainDescription = cleanWordPressText(post.excerpt?.rendered);
   const plainTitle = cleanWordPressText(post.title?.rendered);
+  const cta = blogCategoryCta(category, post.slug, plainTitle);
+
+  // Related posts: same category pehle, phir latest; current post hata ke 3.
+  let relatedPosts: any[] = [];
+  try {
+    const { posts: recentPosts } = await getPosts(1, 12);
+    const others = (recentPosts || []).filter((rp: any) => rp.slug !== post.slug);
+    const sameCategory = others.filter(
+      (rp: any) => (rp._embedded?.['wp:term']?.[0]?.[0]?.name || '') === category && category
+    );
+    relatedPosts = [...sameCategory, ...others.filter((rp: any) => !sameCategory.includes(rp))].slice(0, 3);
+  } catch {
+    relatedPosts = [];
+  }
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -202,14 +244,54 @@ export default async function BlogPostPage({ params }: Props) {
         </article>
 
         <section className="max-w-4xl mx-auto w-full px-4 sm:px-8 lg:px-12 mt-20 pt-12 border-t border-stone-200 dark:border-stone-800 text-center">
-          <h3 className="text-2xl font-bold mb-6">Need architectural panels for your next project?</h3>
-          <Link
-            href="/wall-panels"
-            className="inline-block px-8 py-4 rounded-full bg-amber-500 text-stone-950 font-bold text-sm hover:bg-amber-400 transition-colors shadow-lg"
-          >
-            Explore Master Catalog
-          </Link>
+          <h3 className="text-2xl font-bold mb-3">{cta.heading}</h3>
+          <p className="text-stone-500 dark:text-stone-400 mb-6">{cta.text}</p>
+          <div className="flex flex-col sm:flex-row justify-center gap-3">
+            <Link
+              href={cta.href}
+              className="inline-block px-8 py-4 rounded-full bg-amber-500 text-stone-950 font-bold text-sm hover:bg-amber-400 transition-colors shadow-lg"
+            >
+              {cta.label}
+            </Link>
+            <a
+              href="https://wa.me/919217400163"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block px-8 py-4 rounded-full border border-stone-300 dark:border-stone-700 font-bold text-sm hover:border-amber-500 hover:text-amber-500 transition-colors"
+            >
+              WhatsApp +91 92174 00163
+            </a>
+          </div>
         </section>
+
+        {relatedPosts.length > 0 && (
+          <section className="max-w-6xl mx-auto w-full px-4 sm:px-8 lg:px-12 mt-16">
+            <h3 className="text-2xl font-bold mb-6">Related Articles</h3>
+            <div className="grid md:grid-cols-3 gap-5">
+              {relatedPosts.map((rp: any) => {
+                const rpImage = normalizeWordPressImageUrl(rp._embedded?.['wp:featuredmedia']?.[0]?.source_url);
+                const rpTitle = cleanWordPressText(rp.title?.rendered);
+                return (
+                  <Link
+                    key={rp.slug}
+                    href={`/blog/${rp.slug}`}
+                    className="group rounded-2xl overflow-hidden border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 hover:border-amber-500/60 transition-colors"
+                  >
+                    {rpImage && (
+                      <div className="relative aspect-video bg-stone-200 dark:bg-stone-800">
+                        <Image src={rpImage} alt={rpTitle} fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover group-hover:scale-105 transition-transform duration-500" />
+                      </div>
+                    )}
+                    <div className="p-5">
+                      <p className="font-bold leading-snug line-clamp-2">{rpTitle}</p>
+                      <p className="text-amber-500 font-semibold text-sm mt-2">Padho →</p>
+                    </div>
+                  </Link>
+                );
+              })}
+            </div>
+          </section>
+        )}
       </main>
     </div>
   );

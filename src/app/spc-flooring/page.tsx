@@ -8,6 +8,7 @@ import GrassShowcase from '@/components/artificial-grass/GrassShowcase';
 import FAQ from '@/components/FAQ';
 import QuickInquiryModal from '@/components/QuickInquiryModal';
 import ContactForm from '@/components/ContactForm';
+import DesignLinksGrid from '@/components/DesignLinksGrid';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
@@ -1065,6 +1066,8 @@ export default function SpcFlooringPage() {
           setIsFormModalOpen(true);
         }}
       />
+
+      <DesignLinksGrid seriesKey="spc" title="Har SPC Design Ka Wholesale Page" subtitle="Design par click karke price per sq.ft, plank size, box packing aur specs dekho — order WhatsApp par design code bhej ke hoga." />
 
       {/* ========================================================================= */}
       {/* LEAD FORM MODAL (When user selects Option 3: Request Official B2B Quote)   */}

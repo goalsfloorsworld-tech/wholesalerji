@@ -2,6 +2,7 @@ import React from 'react';
 import { Metadata } from 'next';
 import Navbar from '@/components/Navbar';
 import ArtificialGrassClient from '@/components/artificial-grass/ArtificialGrassClient';
+import DesignLinksGrid from '@/components/DesignLinksGrid';
 import {
   ALL_ARTIFICIAL_GRASS,
   ARTIFICIAL_GRASS_FAQS
@@ -192,6 +193,7 @@ export default function ArtificialGrassPage() {
       {/* Main Experience */}
       <main className="flex-1">
         <ArtificialGrassClient />
+        <DesignLinksGrid seriesKey="artificial-grass" title="Har Grass Design Ka Wholesale Page" subtitle="Design par click karke price per sq.ft, roll size, MOQ aur specs dekho — order WhatsApp par design code bhej ke hoga." />
       </main>
     </div>
   );

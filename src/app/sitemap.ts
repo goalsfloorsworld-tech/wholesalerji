@@ -12,6 +12,7 @@ import {
 import { ALL_ARTIFICIAL_GRASS } from '@/data/artificialGrassData';
 import { toAbsoluteImageUrl } from '@/lib/imageUtils';
 import type { PanelProduct } from '@/data/types';
+import { ALL_DESIGNS } from '@/data/designCatalog';
 
 try {
   dns.setDefaultResultOrder('ipv4first');
@@ -150,6 +151,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     '/wall-panels/primo-fluted',
     '/wall-panels/elite-fluted',
     '/wall-panels/contour',
+    '/wall-panel-supplier-india',
+    '/designs',
   ];
 
   const staticEntries: MetadataRoute.Sitemap = staticRoutes.map((route) => ({
@@ -175,6 +178,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     images: PAGE_IMAGES[route] || [],
   }));
 
+  const designEntries: MetadataRoute.Sitemap = ALL_DESIGNS.map((d) => ({
+    url: `${baseUrl}/designs/${d.slug}`,
+    lastModified: new Date('2026-12-16'),
+    changeFrequency: 'monthly' as const,
+    priority: 0.7,
+    images: [d.installedImage, d.image]
+      .filter((img): img is string => Boolean(img))
+      .map((img) => toAbsoluteImageUrl(img, baseUrl)),
+  }));
+
   // Fetch all published articles directly from WordPress REST API
   try {
     const wpUrl = process.env.NEXT_PUBLIC_WORDPRESS_URL || 'https://blog.wholesalerji.com';
@@ -195,16 +208,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
       // Update in-memory cache with the fresh entries
       cachedBlogEntries = blogEntries;
-      return [...staticEntries, ...blogEntries];
+      return [...staticEntries, ...designEntries, ...blogEntries];
     }
   } catch (error) {
     console.error('[Sitemap] Error fetching live blog posts from WordPress REST API:', error);
     if (cachedBlogEntries.length > 0) {
       console.warn(`[Sitemap] Serving ${cachedBlogEntries.length} cached blog posts from previous successful fetch.`);
-      return [...staticEntries, ...cachedBlogEntries];
+      return [...staticEntries, ...designEntries, ...cachedBlogEntries];
     }
   }
 
   // If WordPress API is unavailable and no cache exists, return static entries safely
-  return staticEntries;
+  return [...staticEntries, ...designEntries];
 }

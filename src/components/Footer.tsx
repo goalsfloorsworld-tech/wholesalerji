@@ -526,6 +526,18 @@ export default function Footer() {
                     Contact Support
                   </Link>
                 </li>
+                <li>
+                  <Link href="/wall-panel-supplier-india" className="text-stone-400 hover:text-amber-400 transition-colors inline-flex items-center gap-2 group">
+                    <span className="w-1.5 h-1.5 rounded-full bg-stone-700 group-hover:bg-amber-500 transition-colors" />
+                    Wall Panel Supplier in India
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/designs" className="text-stone-400 hover:text-amber-400 transition-colors inline-flex items-center gap-2 group">
+                    <span className="w-1.5 h-1.5 rounded-full bg-stone-700 group-hover:bg-amber-500 transition-colors" />
+                    All Wholesale Designs
+                  </Link>
+                </li>
               </ul>
             </div>
 

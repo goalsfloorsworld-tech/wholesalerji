@@ -7,6 +7,7 @@ import EliteSeriesTemplate from '@/components/templates/EliteSeriesTemplate';
 import PrimoFlutedSeriesTemplate from '@/components/templates/PrimoFlutedSeriesTemplate';
 import EliteFlutedSeriesTemplate from '@/components/templates/EliteFlutedSeriesTemplate';
 import ContourSeriesTemplate from '@/components/templates/ContourSeriesTemplate';
+import DesignLinksGrid from '@/components/DesignLinksGrid';
 
 import { PRIMO_WALL_PANELS } from '@/data/primoPanelsData';
 import { ELITE_WALL_PANELS } from '@/data/elitePanelsData';
@@ -566,6 +567,7 @@ export default async function MaterialPillarPage({ params }: Props) {
         <Navbar currentPath={`/wall-panels/${materialSlug}`} />
         <main className="flex-1">
           <PrimoSeriesTemplate initialData={PRIMO_WALL_PANELS[0]} allShades={PRIMO_WALL_PANELS} />
+          <DesignLinksGrid seriesKey="primo" title="Har Design Ka Wholesale Page" subtitle="Design par click karke price, box packing, MOQ aur specs dekho — order WhatsApp par design code bhej ke hoga." />
         </main>
       </div>
     );
@@ -585,6 +587,7 @@ export default async function MaterialPillarPage({ params }: Props) {
         <Navbar currentPath={`/wall-panels/${materialSlug}`} />
         <main className="flex-1">
           <EliteSeriesTemplate initialData={ELITE_WALL_PANELS[0]} allShades={ELITE_WALL_PANELS} />
+          <DesignLinksGrid seriesKey="elite" title="Har Design Ka Wholesale Page" subtitle="Design par click karke price, box packing, MOQ aur specs dekho — order WhatsApp par design code bhej ke hoga." />
         </main>
       </div>
     );
@@ -604,6 +607,7 @@ export default async function MaterialPillarPage({ params }: Props) {
         <Navbar currentPath={`/wall-panels/${materialSlug}`} />
         <main className="flex-1">
           <PrimoFlutedSeriesTemplate initialData={PRIMO_FLUTED_WALL_PANELS[0]} allShades={PRIMO_FLUTED_WALL_PANELS} />
+          <DesignLinksGrid seriesKey="primo-fluted" title="Har Design Ka Wholesale Page" subtitle="Design par click karke price, box packing, MOQ aur specs dekho — order WhatsApp par design code bhej ke hoga." />
         </main>
       </div>
     );
@@ -750,6 +754,7 @@ export default async function MaterialPillarPage({ params }: Props) {
         <Navbar currentPath={`/wall-panels/${materialSlug}`} />
         <main className="flex-1">
           <EliteFlutedSeriesTemplate initialData={ELITE_FLUTED_WALL_PANELS[0]} allShades={ELITE_FLUTED_WALL_PANELS} />
+          <DesignLinksGrid seriesKey="elite-fluted" title="Har Design Ka Wholesale Page" subtitle="Design par click karke price, box packing, MOQ aur specs dekho — order WhatsApp par design code bhej ke hoga." />
         </main>
       </div>
     );
@@ -861,6 +866,7 @@ export default async function MaterialPillarPage({ params }: Props) {
         <Navbar currentPath={`/wall-panels/${materialSlug}`} />
         <main className="flex-1">
           <ContourSeriesTemplate allShades={CONTOUR_WALL_PANELS} />
+          <DesignLinksGrid seriesKey="contour" title="Har Design Ka Wholesale Page" subtitle="Design par click karke price, box packing, MOQ aur specs dekho — order WhatsApp par design code bhej ke hoga." />
         </main>
       </div>
     );

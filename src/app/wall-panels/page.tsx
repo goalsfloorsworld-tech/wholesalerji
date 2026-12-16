@@ -2,11 +2,13 @@ import React, { Suspense } from 'react';
 import { Metadata } from 'next';
 import Navbar from '@/components/Navbar';
 import WallPanelsExperience from '@/components/WallPanelsExperience';
+import WallPanelWholesaleSections from '@/components/WallPanelWholesaleSections';
+import DesignLinksGrid from '@/components/DesignLinksGrid';
 
 export const metadata: Metadata = {
   title: 'Wall Panel Wholesale in India | PVC & Fluted Wall Panel Supplier | WholesalerJi',
   description:
-    'Wall panel wholesale supplier in India for dealers, retailers, builders and contractors. Primo PVC, Elite marble-look PVC, Primo/Elite fluted WPC and contour wall panels at factory wholesale rates from ₹499/piece, with pan-India dispatch.',
+    'Wall panel wholesale supplier in India for dealers, distributors, builders and contractors. Primo PVC, Elite marble-look PVC, Primo/Elite fluted WPC and contour wall panels at factory wholesale rates from ₹499/piece, with pan-India dispatch.',
   alternates: {
     canonical: 'https://wholesalerji.com/wall-panels',
   },
@@ -122,6 +124,12 @@ export default async function WallPanelsPage({ searchParams }: WallPanelsPagePro
         <Suspense fallback={<div className="min-h-screen flex items-center justify-center text-stone-500 text-xs">Loading Wall Panels Catalog...</div>}>
           <WallPanelsExperience initialCollection={initialCollection} />
         </Suspense>
+        <WallPanelWholesaleSections />
+        <DesignLinksGrid
+          seriesKey="primo"
+          title="Primo PVC Designs — Har Design Ka Page"
+          subtitle="Design par click karke price, box packing, MOQ aur specs dekho. Baaki series ke designs unke series page aur /designs catalog par hain."
+        />
       </main>
     </div>
   );
