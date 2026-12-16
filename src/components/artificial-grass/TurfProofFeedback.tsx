@@ -36,7 +36,7 @@ const TURF_PROOF_REVIEWS: TurfProofItem[] = [
     siteTitle: 'Luxury Apartment Balcony Transformation',
     siteStats: '220 sq.ft • Direct Mill Dispatch',
     quote:
-      'We installed the Hexa Honeycomb turf on a high-rise balcony in DLF Phase 5. The geometric definition is ultra-crisp, and the client was stunned by how plush it feels barefoot. Direct factory pricing saved us nearly 30% compared to local retail shops.',
+      'We installed the Hexa Honeycomb turf on a high-rise balcony in DLF Phase 5. The geometric definition is ultra-crisp, and the client was stunned by how plush it feels barefoot. Direct factory pricing saved us nearly 30% compared to local market shops.',
   },
   {
     id: 'turf-pow-2',
@@ -58,7 +58,7 @@ const TURF_PROOF_REVIEWS: TurfProofItem[] = [
   {
     id: 'turf-pow-3',
     name: 'Gaurav Bhasin',
-    role: 'Luxury Home Owner',
+    role: 'Interior Contractor',
     firm: 'Bandra West Penthouse',
     location: 'Bandra West, Mumbai',
     avatarColor: 'from-cyan-600 to-cyan-800',

@@ -682,7 +682,7 @@ export default function EliteFlutedSeriesTemplate({
                     { title: "WPC Core Engine", desc: "High-density 9mm Wood Polymer Composite core prevents structural warping and maintains absolute dimensional stability under varying temperatures." },
                     { title: "100% Waterproof", desc: "Zero water absorption means no peeling, no swelling, and no dampness. The perfect architectural solution for monsoon-prone walls and basements." },
                     { title: "Architectural Foil", desc: "High-fidelity 3D laminate foil replicating authentic timber grain and natural stone textures. Highly resistant to UV fading and daily scuffs." },
-                    { title: "Class B1 Fire Rating", desc: "Self-extinguishing material property complies with commercial fire safety standards, making it ideal for retail showrooms and corporate cabins." },
+                    { title: "Class B1 Fire Rating", desc: "Self-extinguishing material property complies with commercial fire safety standards, making it ideal for commercial showrooms and corporate cabins." },
                     { title: "Seamless Interlock", desc: "Precision tongue-and-groove joint system hides all installation fasteners. Creates an infinite, unbroken fluted facade across any wall width." },
                     { title: "Zero Formaldehyde", desc: "Tested and certified free from toxic emissions. A completely green, eco-friendly product that ensures healthy indoor air quality." },
                     { title: "Acoustic Refraction", desc: "The deep 9mm vertical fluting physically breaks up sound waves, significantly reducing room echo and improving overall acoustic comfort." },
@@ -806,7 +806,7 @@ export default function EliteFlutedSeriesTemplate({
               </div>
             </div>
             
-            {/* Bento Item 4: Retail Showrooms (Wide - spans 8 cols, 1 row) */}
+            {/* Bento Item 4: Commercial Showrooms (Wide - spans 8 cols, 1 row) */}
             <div 
               className="col-span-2 md:col-span-8 md:row-span-1 relative group rounded-3xl overflow-hidden bg-stone-900 border border-stone-800 shadow-sm cursor-zoom-in h-[220px] md:h-full" 
               tabIndex={0}
@@ -814,7 +814,7 @@ export default function EliteFlutedSeriesTemplate({
             >
               <Image
                 src={ELITE_FLUTED_SPACES[2]?.image || "/images/def2qsxjg/f_auto,q_auto/v1790929841/FP-702_installed_image_in_room.jpg"}
-                alt="Retail Showrooms"
+                alt="Commercial Showrooms"
                 fill
                 sizes="(max-width: 768px) 100vw, 66vw"
                 className="object-cover transition-transform duration-700 group-hover:scale-105 group-focus-within:scale-105 opacity-60"
@@ -967,7 +967,7 @@ export default function EliteFlutedSeriesTemplate({
               Professional Trade Hub
             </h2>
             <p className="text-xs sm:text-sm text-stone-600 dark:text-stone-400 font-light leading-relaxed">
-              As a direct manufacturer of architectural wall panels, we serve architects, contractors, and retail dealers with dedicated B2B pathways, direct factory invoicing, and pan-India containerized dispatch from our Gurugram facility.
+              As a direct manufacturer of architectural wall panels, we serve architects, contractors, and dealers with dedicated B2B pathways, direct factory invoicing, and pan-India containerized dispatch from our Gurugram facility.
             </p>
           </div>
 

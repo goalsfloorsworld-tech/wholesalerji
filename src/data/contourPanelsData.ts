@@ -249,7 +249,7 @@ export const CONTOUR_FAQS: FAQItem[] = [
   },
   {
     id: 'contour-faq-2',
-    question: 'What are the individual sizes, area coverage, and retail prices of CL, CM, and CS?',
+    question: 'What are the individual sizes, area coverage, and wholesale prices of CL, CM, and CS?',
     answer:
       'All three profiles are 2900mm (9.5 ft) long and 25mm thick: CS (72mm wide) covers 2.25 sq.ft at ₹600/pc; CM (152mm wide) covers 4.75 sq.ft at ₹1,200/pc; and CL (253mm wide) covers 8.00 sq.ft at ₹1,800/pc (taxes, freight & installation extra).',
     keyHighlight: 'CS ₹600 • CM ₹1,200 • CL ₹1,800 per PC',

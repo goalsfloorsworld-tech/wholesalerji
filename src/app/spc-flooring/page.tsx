@@ -64,8 +64,8 @@ export default function SpcFlooringPage() {
   // Active Technical Specification Accordion Card State
   const [activeSpecIndex, setActiveSpecIndex] = useState<number>(0);
 
-  // Active Installed Space Tab State (Residential vs Retail/Commercial)
-  const [activeSpaceTab, setActiveSpaceTab] = useState<'residential' | 'retail'>('residential');
+  // Active Installed Space Tab State (Residential vs Commercial)
+  const [activeSpaceTab, setActiveSpaceTab] = useState<'residential' | 'commercial'>('residential');
 
   // Hero Section Interactive Auto-Scroll Carousel State
   const [heroSlideIndex, setHeroSlideIndex] = useState(0);
@@ -859,7 +859,7 @@ export default function SpcFlooringPage() {
               Installed Applications &amp; Space Suitability
             </h2>
             <p className="text-xs sm:text-sm text-stone-600 dark:text-stone-400 font-light leading-relaxed mt-2 max-w-3xl">
-              Explore how rigid-core SPC flooring performs across residential master bedrooms, boutique retail stores, and commercial workspaces.
+              Explore how rigid-core SPC flooring performs across residential master bedrooms, commercial showrooms and workspaces.
             </p>
           </div>
 
@@ -878,7 +878,7 @@ export default function SpcFlooringPage() {
                   alt={
                     activeSpaceTab === 'residential'
                       ? 'Realistic modern apartment living room with authentic natural oak SPC click-lock rigid core flooring'
-                      : 'Realistic neighborhood retail boutique store interior with warm woodgrain SPC rigid-core floor planks'
+                      : 'Realistic commercial showroom interior with warm woodgrain SPC rigid-core floor planks'
                   }
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
@@ -889,7 +889,7 @@ export default function SpcFlooringPage() {
                   <span>
                     {activeSpaceTab === 'residential'
                       ? 'Real In-Situ: Apartment Living Space'
-                      : 'Real In-Situ: Boutique Retail Store'}
+                      : 'Real In-Situ: Commercial Showroom'}
                   </span>
                   <span className="text-amber-400 font-semibold">
                     {activeSpaceTab === 'residential' ? '5.0mm Plank • 0.30mm Wear Layer' : '5.0mm Plank • 0.50mm Wear Layer'}
@@ -908,8 +908,8 @@ export default function SpcFlooringPage() {
                   desc: 'Warm barefoot surface eliminating the cold shock of vitrified tile during North Indian winters. The pre-laminated IXPE foam cushions footfalls and dampens room sound reverberations.',
                 },
                 {
-                  id: 'retail',
-                  title: 'Retail Stores & Boutiques',
+                  id: 'commercial',
+                  title: 'Commercial Spaces & Showrooms',
                   metric: 'Zero-Downtime Install',
                   desc: 'Fast floating installation directly over old tenant tiles in a single weekend. No cement slurry, no drying wait, and no lost trading revenue for local shop owners.',
                 },
@@ -920,7 +920,7 @@ export default function SpcFlooringPage() {
                   desc: 'Immune to boiling water splashes, oil splatters, and daily damp mopping. Does not harbor mold or rot beneath kitchen kickplates like conventional MDF wood laminate.',
                 },
                 {
-                  id: 'retail',
+                  id: 'commercial',
                   title: 'Corporate Cabins & Workspaces',
                   metric: '0.50mm Castor Shield',
                   desc: 'High-density limestone core resists indentation from heavy executive desks and rolling office castor chairs without requiring unsightly plastic floor mats.',
@@ -930,7 +930,7 @@ export default function SpcFlooringPage() {
                 return (
                   <div
                     key={space.title}
-                    onClick={() => setActiveSpaceTab(space.id as 'residential' | 'retail')}
+                    onClick={() => setActiveSpaceTab(space.id as 'residential' | 'commercial')}
                     className={`p-5 rounded-2xl transition-all duration-300 cursor-pointer border ${
                       isMatchingTab
                         ? 'bg-amber-50/70 dark:bg-stone-900/90 border-amber-500/60 dark:border-amber-500/50 shadow-md ring-1 ring-amber-500/20'

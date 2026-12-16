@@ -18,7 +18,7 @@ export const PRIMO_HERO_TEXTURES = [
   '/images/def2qsxjg/f_auto,q_auto/v1791125478/hero.jpg',
   '/images/def2qsxjg/f_auto,q_auto/v1791125482/designers.jpg',
   '/images/def2qsxjg/f_auto,q_auto/v1791125485/contractors.jpg',
-  '/images/def2qsxjg/f_auto,q_auto/v1791125480/retailers.jpg',
+  '/images/def2qsxjg/f_auto,q_auto/v1790907798/GF-304_New_Launch_Wall_Panel_Design_in_office.jpg',
 ];
 
 export const PRIMO_ROOM_SCENES = [
@@ -612,7 +612,7 @@ export const PRIMO_WALL_PANELS: PanelProduct[] = [
     colorSwatch: '#D2C4B2',
     colorName: 'Satin Nordic Birch',
     badge: 'Scandinavian Tone',
-    description: 'Refined 12-inch wide satin timber grain. Brings calm Scandinavian elegance to living rooms and boutique retail showrooms.',
+    description: 'Refined 12-inch wide satin timber grain. Brings calm Scandinavian elegance to living rooms and boutique commercial showrooms.',
     features: ['12-Inch Seamless Spread', 'Fast 1-Day Installation', '100% Waterproof Core', 'Anti-Termite'],
   },
   {
@@ -725,7 +725,7 @@ export const PRIMO_FAQS: FAQItem[] = [
   {
     id: 'primo-1',
     question: 'What is the wholesale price of Primo PVC wall panels in Gurgaon?',
-    answer: 'The wholesale rate for Primo PVC wall panels starts at ₹499 per piece for the standard 12-inch wide seamless panels. This direct factory pricing allows contractors and homeowners in Gurgaon to save significantly compared to retail stores. As the manufacturer, we offer bulk pricing tiers for distributors, dealers, and large project orders across India.'
+    answer: 'The wholesale rate for Primo PVC wall panels starts at ₹499 per piece for the standard 12-inch wide seamless panels. This direct factory pricing allows contractors and builders in Gurgaon to save significantly compared to market stores. As the manufacturer, we offer bulk pricing tiers for distributors, dealers, and large project orders across India.'
   },
   {
     id: 'primo-2',

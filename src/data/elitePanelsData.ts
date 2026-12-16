@@ -153,7 +153,7 @@ export const ELITE_WALL_PANELS: PanelProduct[] = [
     colorSwatch: '#BCC0C4',
     colorName: 'Brushed Silver Metallic',
     badge: 'Modern Metallic Sheen',
-    description: 'Reflective brushed aluminum luster engineered for corporate boardroom backdrops, retail display walls, and elevator lobbies.',
+    description: 'Reflective brushed aluminum luster engineered for corporate boardroom backdrops, showroom display walls, and elevator lobbies.',
     features: ['Metallic Reflective Pigments', 'Fingerprint Resistant Coating', 'Moisture Sealed', 'Commercial Grade'],
     isFeatured: true,
   },
@@ -486,7 +486,7 @@ export const ELITE_SPATIAL_SHOWCASE = [
     panelName: 'Brushed Silver Metallic',
     swatch: '#BCC0C4',
     headline: 'Brushed Architectural Aluminum Luster with Anti-Fingerprint Topcoat',
-    description: 'Engineered for modern corporate boardrooms, executive cabins, and retail display walls. Certified Class B1 flame retardant for commercial building code compliance.',
+    description: 'Engineered for modern corporate boardrooms, executive cabins, and showroom display walls. Certified Class B1 flame retardant for commercial building code compliance.',
     image: '/images/def2qsxjg/f_auto,q_auto/v1790401391/GF-403_Silver_Color_Pvc_Panel_installed_image.jpg',
     altText: 'Elite GF-403 Brushed Silver Metallic wall panel installed in executive office suite',
     stat: 'Class B1 Commercial Safe',
@@ -643,7 +643,7 @@ export const ELITE_TRADE_PERSONAS = [
     actionLabel: 'Apply for Dealership',
     actionUrl: 'https://wa.me/919217400163?text=Hi%20WholesalerJi%2C%20I%20am%20interested%20in%20a%20stockist%20dealership%20for%20Elite%20Panels.',
     features: [
-      'Pure manufacturer-direct trade pricing starting at ₹549/pc (MRP ₹1290) providing strong retail margins.',
+      'Pure manufacturer-direct trade pricing starting at ₹549/pc (MRP ₹1290) providing strong dealer margins.',
       'We supply direct dealers and regional distributors, with minimum order quantity (MOQ) options for both showroom stocking and large project orders.',
       'Compact 10-pc export cartons consume 70% less warehouse floor space than bulky 8x4 ft marble sheets.',
       'Same-day stock replenishment directly from our Nathupur Gurugram central warehouse (Pro No 143, Village Nathupur, Aswar Mohalla, Gurugram, Haryana 122002).',
@@ -700,7 +700,7 @@ export const ELITE_FAQS: FAQItem[] = [
   {
     id: 'elite-1',
     question: 'What is the price of UV marble sheet wall panels in Gurgaon?',
-    answer: 'The wholesale factory rate for Elite UV high-gloss marble panels is ₹549 per piece (12 inches wide, 9.5 feet long / ~₹58 per sq ft). Retail showrooms in Gurgaon and Delhi NCR typically sell similar high-gloss panels for over ₹1200 per piece. Buying directly from WholesalerJi offers factory-direct savings. As the manufacturer, we offer bulk pricing tiers for distributors, dealers, and large-scale project orders across India.'
+    answer: 'The wholesale factory rate for Elite UV high-gloss marble panels is ₹549 per piece (12 inches wide, 9.5 feet long / ~₹58 per sq ft). Market showrooms in Gurgaon and Delhi NCR typically sell similar high-gloss panels for over ₹1200 per piece. Buying directly from WholesalerJi offers factory-direct savings. As the manufacturer, we offer bulk pricing tiers for distributors, dealers, and large-scale project orders across India.'
   },
   {
     id: 'elite-2',

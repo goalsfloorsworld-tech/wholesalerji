@@ -1280,7 +1280,7 @@ export default function EliteSeriesTemplate({
               From Sample to Finished Project
             </h2>
             <p className="text-xs sm:text-sm text-stone-600 dark:text-stone-400 mt-2 font-light leading-relaxed">
-              A transparent, friction-free procurement pipeline engineered for architects, turnkey contractors, and homeowners.
+              A transparent, friction-free procurement pipeline engineered for architects, turnkey contractors, and builders.
             </p>
           </div>
 

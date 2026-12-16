@@ -245,13 +245,13 @@ export const SPC_DESIGNS: GenericShowcaseProduct[] = [
     price: 195,
     mrp: 490,
     description:
-      'Smoked brownish-grey ash with tactile EIR ridges. High-density limestone composite core provides rock-solid stability under heavy boutique retail and commercial footwear traffic.',
+      'Smoked brownish-grey ash with tactile EIR ridges. High-density limestone composite core provides rock-solid stability under heavy commercial footwear traffic.',
     image: '/images/dcezlxt8r/f_auto,q_auto/v1775453027/G-F_SPC_303.jpg',
     installedImage:
       '/images/def2qsxjg/f_auto,q_auto/v1792831043/spc-flooring-303-smoked-ash-installed-wholesalerji-gurgaon.jpg',
     altText: 'G-F SPC 303 smoked ash EIR registered woodgrain texture swatch',
     installedImageAlt:
-      'Smoked ash wide-plank rigid core flooring installed in boutique fashion retail space',
+      'Smoked ash wide-plank rigid core flooring installed in a boutique fashion showroom',
     badge: 'EIR Wide Plank (183mm)',
     specs: [
       { label: 'Plank Size', value: '1220mm × 183mm (48" × 7.2")' },
@@ -576,7 +576,7 @@ export const PRICE_FACTORS = [
   {
     title: 'Wear Layer Rating (0.30mm vs 0.50mm)',
     description:
-      '0.30mm wear layer for residential master bedrooms vs 0.50mm with UV ceramic-bead topcoat for commercial offices and retail stores.',
+      '0.30mm wear layer for residential master bedrooms vs 0.50mm with UV ceramic-bead topcoat for commercial offices and showrooms.',
     impact: 'Commercial durability premium',
   },
   {
@@ -609,7 +609,7 @@ export const SPC_FAQS = [
   {
     question: 'What is the wholesale price of SPC flooring per sq. ft. in India?',
     answer:
-      'WholesalerJi SPC flooring wholesale price starts at ₹180 per sq. ft. for 6mm rigid-core planks with pre-attached IXPE acoustic underlay and a 0.5mm commercial wear layer. EIR synchronized-grain designs are listed at ₹195 per sq. ft. Dealers, retailers, builders and contractors can WhatsApp +91 92174 00163 for bulk SPC flooring rates, carton packing and pan-India dispatch details.',
+      'WholesalerJi SPC flooring wholesale price starts at ₹180 per sq. ft. for 6mm rigid-core planks with pre-attached IXPE acoustic underlay and a 0.5mm commercial wear layer. EIR synchronized-grain designs are listed at ₹195 per sq. ft. Dealers, distributors, builders and contractors can WhatsApp +91 92174 00163 for bulk SPC flooring rates, carton packing and pan-India dispatch details.',
   },
   {
     question: 'Is SPC flooring truly 100% waterproof?',
@@ -649,7 +649,7 @@ export const SPC_FAQS = [
   {
     question: 'Can I order wholesale quantities or sample swatch kits for pan-India delivery?',
     answer:
-      'Yes. WholesalerJi operates an architectural materials warehousing depot maintaining ready stock for express project dispatch and transport carrier delivery to all 28 states and union territories across India. Verified architects, interior designers, contractors, and retail dealers can request physical hand-sample swatch kits to inspect texture and lock profiles before ordering.',
+      'Yes. WholesalerJi operates an architectural materials warehousing depot maintaining ready stock for express project dispatch and transport carrier delivery to all 28 states and union territories across India. Verified architects, interior designers, contractors, and dealers can request physical hand-sample swatch kits to inspect texture and lock profiles before ordering.',
   },
 ];
 
@@ -676,7 +676,7 @@ export const APPLICATION_SPACES: ApplicationSpace[] = [
     icon: 'Building2',
   },
   {
-    title: 'Retail Stores & Boutiques',
+    title: 'Commercial Spaces & Showrooms',
     metric: 'Zero-Downtime Install',
     description:
       'Fast floating installation directly over old tenant tiles in a single weekend. No cement slurry, no drying wait, and no lost trading revenue.',

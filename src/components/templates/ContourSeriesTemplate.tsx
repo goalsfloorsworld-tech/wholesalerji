@@ -690,7 +690,7 @@ export default function ContourSeriesTemplate({
                   ['Core Material', 'Calcium Polymer Composite (CPC) — 100% Waterproof & Termite Proof'],
                   ['Panel Length & Thickness', '2900 mm (9.5 ft) Length × 25 mm Thickness'],
                   ['Available Profile Widths', 'CL: 253 mm (8.00 SQF) · CM: 152 mm (4.75 SQF) · CS: 72 mm (2.25 SQF)'],
-                  ['Retail Pricing (Per PC)', 'CS: ₹600 · CM: ₹1,200 · CL: ₹1,800 (Taxes, Freight & Installation Extra)'],
+                  ['Wholesale Pricing (Per PC)', 'CS: ₹600 · CM: ₹1,200 · CL: ₹1,800 (Taxes, Freight & Installation Extra)'],
                   ['Box Packing & Coverage', '6 PCS / Box (2 CL + 2 CM + 2 CS) — 30 SQF Total Coverage'],
                   ['Curated Finishes (6)', 'Bronze Jute, Windsor Oak, Antique Gold, Silver Jute, Antique Copper, Tuscan Brown'],
                   ['Applications & Warranty', 'TV Units, Living Rooms, Bedrooms, Ceilings, Lobbies, Hotels · 15-Year Warranty'],

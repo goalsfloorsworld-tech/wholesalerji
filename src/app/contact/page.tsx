@@ -164,7 +164,7 @@ export default function ContactPage() {
                 <div>
                   <h3 className="text-lg font-black text-stone-900 dark:text-white mb-2 group-hover:text-amber-500 transition-colors">Direct Mill Pricing</h3>
                   <p className="text-sm text-stone-600 dark:text-stone-400 leading-relaxed">
-                    By bypassing middlemen, regional distributors, and retail markups, we guarantee bottom-line wholesale rates directly from manufacturing units.
+                    By bypassing middlemen, regional middlemen and their markups, we guarantee bottom-line wholesale rates directly from manufacturing units.
                   </p>
                 </div>
               </div>

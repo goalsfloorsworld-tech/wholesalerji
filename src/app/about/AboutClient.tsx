@@ -164,7 +164,7 @@ export default function AboutClient() {
   const serveSegments = [
     { title: "CONTRACTORS", desc: "We provide premium architectural wall panels in bulk for major construction projects across Gurgaon, Delhi NCR, and Pan-India. We ensure consistent material availability, exact quantity fulfillment, and seamless logistics.", img: "/images/def2qsxjg/f_auto,q_auto/v1791125485/contractors.jpg" },
     { title: "INTERIOR DESIGNERS", desc: "Elevate your spaces with luxury PVC, WPC, and Charcoal louvers. Whether designing modern homes in South Delhi, corporate offices in Gurugram, or spaces across India, we deliver the exact finishes and textures your vision demands.", img: "/images/def2qsxjg/f_auto,q_auto/v1791125482/designers.jpg" },
-    { title: "RETAILERS", desc: "Partner with us to stock the latest, high-demand wall paneling solutions. We supply competitive wholesale rates and reliable distribution networks from Delhi NCR to retail showrooms all across India.", img: "/images/def2qsxjg/f_auto,q_auto/v1791125480/retailers.jpg" },
+    { title: "DEALERS & DISTRIBUTORS", desc: "Partner with us to stock the latest, high-demand wall paneling solutions. We supply competitive wholesale rates and reliable distribution networks from Delhi NCR to dealer showrooms all across India.", img: "/images/def2qsxjg/f_auto,q_auto/v1791125478/hero.jpg" },
     { title: "PROJECTS", desc: "From upscale residential renovations to massive commercial fit-outs anywhere in India, we deliver scalable sourcing solutions. Quality panels, wholesale pricing, and a supply chain built for large-scale requirements.", img: "/assets/home-image.jpg" }
   ];
 
@@ -278,7 +278,7 @@ export default function AboutClient() {
             <div className="relative z-20 max-w-lg md:order-last order-first">
               <span className="text-amber-500 font-black text-6xl md:text-8xl block mb-4 opacity-50">04</span>
               <h3 className="text-4xl md:text-6xl font-black mb-6 uppercase tracking-tight">Supply</h3>
-              <p className="text-xl text-stone-400 leading-relaxed">Bulk requirements move through a supply process designed for contractors, retailers, designers and projects.</p>
+              <p className="text-xl text-stone-400 leading-relaxed">Bulk requirements move through a supply process designed for contractors, dealers, designers and projects.</p>
             </div>
           </div>
 
@@ -481,7 +481,7 @@ export default function AboutClient() {
                   &ldquo;We started WholesalerJi with a simple goal: deliver directly from our Gurgaon factory to every site and showroom—without middlemen or extra dealer margins.&rdquo;
                 </blockquote>
                 <p className="mt-3 text-xs leading-relaxed text-stone-600 dark:text-stone-300 sm:mt-5 sm:text-sm">
-                  Direct factory supply gives contractors, designers and homeowners genuine products at fair prices.
+                  Direct factory supply gives contractors, designers and builders genuine products at fair prices.
                 </p>
               </div>
             </article>

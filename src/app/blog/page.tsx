@@ -66,7 +66,7 @@ export default async function BlogPage({
             Insights for <span className="text-amber-500">Better Spaces.</span>
           </h1>
           <p className="text-lg md:text-xl text-stone-600 dark:text-stone-400 mb-8 max-w-2xl text-center">
-            Explore architectural cladding trends, material guides, and commercial interior solutions for professionals and homeowners.
+            Explore architectural cladding trends, material guides, and commercial interior solutions for professionals and project teams.
           </p>
         </div>
 

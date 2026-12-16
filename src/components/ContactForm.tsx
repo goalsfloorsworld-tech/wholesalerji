@@ -6,7 +6,7 @@ import { PanelProduct } from '@/data/types';
 import OptimizedImage from './OptimizedImage';
 
 type Intent = 'discuss' | 'quantity';
-type UserType = 'Home Owner' | 'B2B Dealer' | 'Contractor' | 'Architect' | 'Other';
+type UserType = 'Builder / Developer' | 'B2B Dealer' | 'Contractor' | 'Architect' | 'Other';
 
 interface LineItem {
   panelCode: string;
@@ -37,7 +37,7 @@ export default function ContactForm({
   const [phone, setPhone] = useState('');
   const [city, setCity] = useState('');
   const [email, setEmail] = useState('');
-  const [userType, setUserType] = useState<UserType>('Home Owner');
+  const [userType, setUserType] = useState<UserType>('B2B Dealer');
   const [companyName, setCompanyName] = useState('');
   const [intent, setIntent] = useState<Intent>(initialPanelCode ? 'quantity' : 'discuss');
 
@@ -319,7 +319,7 @@ export default function ContactForm({
               Who are you?
             </h4>
             <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
-              {(['Home Owner', 'B2B Dealer', 'Contractor', 'Architect', 'Other'] as UserType[]).map((type) => (
+              {(['Builder / Developer', 'B2B Dealer', 'Contractor', 'Architect', 'Other'] as UserType[]).map((type) => (
                 <button
                   key={type}
                   type="button"
@@ -337,7 +337,7 @@ export default function ContactForm({
           </div>
 
           {/* Dynamic Company Name */}
-          {userType !== 'Home Owner' && (
+          {userType !== 'Other' && (
             <div className="animate-in fade-in slide-in-from-top-2 duration-300">
               <label className="block text-[10px] font-bold uppercase tracking-widest text-stone-500 dark:text-stone-400 mb-1">
                 Company/Firm Name

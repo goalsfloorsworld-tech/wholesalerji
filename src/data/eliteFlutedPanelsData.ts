@@ -593,7 +593,7 @@ export const ELITE_FLUTED_FAQS = [
     id: 'faq-3',
     question: 'What is the wholesale price of Elite Fluted wall panels in Gurgaon and Delhi NCR?',
     answer:
-      'Our direct mill wholesale price for Elite Fluted Panels is ₹599 per piece (inclusive of GST). This translates to approximately ₹63 per square foot. Compared to standard retail showroom prices of ₹1,100 to ₹1,400 per piece, buying directly through WholesalerJi saves contractors and property owners 45% to 55%.',
+      'Our direct mill wholesale price for Elite Fluted Panels is ₹599 per piece (inclusive of GST). This translates to approximately ₹63 per square foot. Compared to typical market prices of ₹1,100 to ₹1,400 per piece, buying directly through WholesalerJi saves contractors and property owners 45% to 55%.',
   },
   {
     id: 'faq-4',

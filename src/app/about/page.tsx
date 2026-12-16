@@ -4,7 +4,7 @@ import AboutClient from './AboutClient';
 
 export const metadata: Metadata = {
   title: 'About WholesalerJi | Wholesale Wall Panels & Project Supply',
-  description: 'Discover WholesalerJi, a wholesale wall-panel supplier serving contractors, retailers, designers and projects with PVC, WPC, fluted and decorative wall-panel solutions.',
+  description: 'Discover WholesalerJi, a wholesale wall-panel supplier serving contractors, dealers, designers and projects with PVC, WPC, fluted and decorative wall-panel solutions.',
   alternates: {
     canonical: 'https://wholesalerji.com/about',
   },
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'About WholesalerJi | Wholesale Wall Panels & Project Supply',
-    description: 'Discover WholesalerJi, a wholesale wall-panel supplier serving contractors, retailers, designers and projects with PVC, WPC, fluted and decorative wall-panel solutions.',
+    description: 'Discover WholesalerJi, a wholesale wall-panel supplier serving contractors, dealers, designers and projects with PVC, WPC, fluted and decorative wall-panel solutions.',
     url: 'https://wholesalerji.com/about',
     siteName: 'WholesalerJi',
     type: 'website',

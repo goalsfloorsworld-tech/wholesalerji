@@ -164,7 +164,7 @@ const BULK_CASES = [
     unit: 'PIECES',
     headline: 'Dealer stock — mix across 5 designs',
     description:
-      'Consignment pack with custom box labeling, priority dispatch, and tiered volume discounts for stocking retail dealers.',
+      'Consignment pack with custom box labeling, priority dispatch, and tiered volume discounts for stocking dealers.',
     message:
       'Hi WholesalerJi, I want to place a bulk order of 500 pcs (mixed designs). Please share the volume rate card and freight estimate.',
   },
@@ -292,7 +292,7 @@ const INSTALLED_BENTO_ITEMS = [
     gridClass: 'col-span-1 aspect-[4/5] sm:aspect-auto sm:min-h-[170px] lg:col-span-1 lg:row-span-1 lg:min-h-[190px]',
   },
   {
-    title: 'Retail shop',
+    title: 'Showroom',
     subtitle: 'GF-322 · Urban Slate Ash',
     image: '/images/def2qsxjg/f_auto,q_auto/v1790908348/GF-322_12_inch_Premium_Pvc_Panel_Grey_Colour_installed_image_in_shop.jpg',
     gridClass: 'col-span-1 aspect-[4/5] sm:aspect-auto sm:min-h-[170px] lg:col-span-1 lg:row-span-1 lg:min-h-[190px]',
@@ -377,7 +377,7 @@ export const PROOF_OF_WORK_REVIEWS: ProofOfWorkItem[] = [
   {
     id: 'pow-2',
     name: 'Neha Kapoor',
-    role: 'Home Owner',
+    role: 'Builder / Developer',
     firm: 'DLF Phase 2 Residence',
     location: 'DLF Phase 2, Gurugram',
     avatarColor: 'from-emerald-600 to-emerald-800',
@@ -572,7 +572,7 @@ export default function HomepageHeroToBulk() {
             >
               Projects
             </span>
-            , Retail &amp; Commercial Spaces
+            , Dealers &amp; Commercial Spaces
           </h1>
 
           {/* Subline */}

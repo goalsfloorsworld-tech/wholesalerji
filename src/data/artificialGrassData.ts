@@ -320,7 +320,7 @@ export const ARTIFICIAL_GRASS_FAQS: GrassFAQ[] = [
     id: 'faq-6',
     category: 'Pricing & Supply',
     question: 'What is the standard roll size, MOQ, and warehouse dispatch timeline across India?',
-    answer: 'All our landscape and designer artificial grass variants come in standard mill rolls measuring 2 meters width by 25 meters length (50 square meters or approximately 539 sq.ft per master roll). Our Minimum Order Quantity (MOQ) for wholesale roll rates is 1 master roll (539 sq.ft). Cut-length rolls for compact residential balconies are also supported for verified contractors and homeowners. Orders are dispatched daily via express road freight from our central manufacturing depot to all 28 states and union territories in India.',
+    answer: 'All our landscape and designer artificial grass variants come in standard mill rolls measuring 2 meters width by 25 meters length (50 square meters or approximately 539 sq.ft per master roll). Our Minimum Order Quantity (MOQ) for wholesale roll rates is 1 master roll (539 sq.ft). Cut-length rolls for compact residential balconies are also supported for verified contractors and builders. Orders are dispatched daily via express road freight from our central manufacturing depot to all 28 states and union territories in India.',
   },
   {
     id: 'faq-7',

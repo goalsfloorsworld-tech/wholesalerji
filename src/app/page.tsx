@@ -10,8 +10,8 @@ import { ALL_WALL_PANELS } from "@/data/wallPanelsData";
 import OptimizedImage from "@/components/OptimizedImage";
 
 const personas = [
-  { title: "Home Owners", desc: "For residential renovations. Fill to get transparent direct-from-mill pricing without any hidden retail markups." },
-  { title: "B2B & Dealers", desc: "For retail store owners and distributors. Fill to access our wholesale stock inventory and tiered bulk discounts." },
+  { title: "Builders & Developers", desc: "For residential projects and developments. Fill to get transparent direct-from-mill pricing without any hidden middleman markups." },
+  { title: "B2B & Dealers", desc: "For dealers and distributors. Fill to access our wholesale stock inventory and tiered bulk discounts." },
   { title: "Contractors", desc: "For independent carpenters and site executors. Fill to get priority project dispatch and precise material calculation." },
   { title: "Architects", desc: "For design firms and interior consultants. Fill to receive complimentary premium swatch kits and CAD resources." }
 ];
@@ -470,7 +470,7 @@ export default function Home() {
                 Wholesale Wall Panel Catalog
               </h2>
               <p className="text-base md:text-sm text-stone-600 dark:text-stone-400 mt-2 max-w-xl">
-                Commercial-grade architectural cladding panels. Tiered discounts available for contractors, builders, and retailers.
+                Commercial-grade architectural cladding panels. Tiered discounts available for contractors, builders, and dealers.
               </p>
             </div>
 
@@ -555,7 +555,7 @@ export default function Home() {
                 Request Volume Rate Card
               </h2>
               <p className="text-sm md:text-base text-stone-600 dark:text-stone-300 mt-4 max-w-2xl mx-auto leading-relaxed relative z-10">
-                Exclusive pricing tiers for Contractors, Builders, Interior Designers & Homeowners. Get formalized quotes, physical material swatches, and accurate dispatch timelines in under 30 minutes.
+                Exclusive pricing tiers for Contractors, Builders, Interior Designers & Developers. Get formalized quotes, physical material swatches, and accurate dispatch timelines in under 30 minutes.
               </p>
 
               {/* Typewriter Persona Box replacing the 4 static boxes */}

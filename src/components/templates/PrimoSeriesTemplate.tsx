@@ -104,7 +104,7 @@ const APPLICATION_SPACES = [
     shadeName: 'Architectural Charcoal',
     swatch: '#4A433D',
     headline: 'High-End Architectural Reception Focal Point',
-    description: 'Imparts monumental architectural depth to retail desks and corporate reception foyers with scuff-proof, durable polymer cladding.',
+    description: 'Imparts monumental architectural depth to front desks and corporate reception foyers with scuff-proof, durable polymer cladding.',
     image: '/images/def2qsxjg/f_auto,q_auto/v1790874891/GF-309_Goals_Floors_Premium_Pvc_Panel_reception_installed_image.png',
     altText: 'Primo GF-309 Architectural Charcoal panel installed on corporate reception backdrop',
     stat: 'Heavy Footfall Proof',

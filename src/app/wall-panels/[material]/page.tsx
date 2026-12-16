@@ -48,7 +48,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (materialSlug === 'primo') {
     return {
       title: 'Primo PVC Wall Panels Wholesale India | Wholesale Price 12" | WholesalerJi',
-      description: 'Primo PVC wall panels wholesale across India at factory rates for dealers, retailers and contractors (₹499/pc). 100% waterproof virgin polymer, Class B1 fire retardant for projects & contractors.',
+      description: 'Primo PVC wall panels wholesale across India at factory rates for dealers, distributors and contractors (₹499/pc). 100% waterproof virgin polymer, Class B1 fire retardant for projects & contractors.',
       alternates: {
         canonical: 'https://wholesalerji.com/wall-panels/primo',
       },
@@ -72,7 +72,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const ogImage = 'https://wholesalerji.com/images/def2qsxjg/f_auto,q_auto/v1790908763/GF-401_installed_image_in_hall.png';
     return {
       title: 'Elite Marble-Look PVC Wall Panels Wholesale India | Wholesale Price 12" | WholesalerJi',
-      description: 'Elite marble-look PVC wall panels wholesale across India at factory rates for dealers, retailers and contractors (₹549/pc). Italian Statuario & metallic 5mm sheets for luxury interiors.',
+      description: 'Elite marble-look PVC wall panels wholesale across India at factory rates for dealers, distributors and contractors (₹549/pc). Italian Statuario & metallic 5mm sheets for luxury interiors.',
       alternates: {
         canonical: 'https://wholesalerji.com/wall-panels/elite',
       },
@@ -107,7 +107,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const ogImage = 'https://wholesalerji.com/images/def2qsxjg/f_auto,q_auto/v1790929848/FP-708_installed_image_in_office.png';
     return {
       title: 'Primo Fluted Wall Panels Wholesale India | Wholesale Price 9mm Louvers | WholesalerJi',
-      description: 'Primo fluted wall panels wholesale across India at factory rates for dealers, retailers and contractors (₹599/pc). 13 wood louvers, 100% waterproof, acoustic sound diffusing & Class B1 fire rated.',
+      description: 'Primo fluted wall panels wholesale across India at factory rates for dealers, distributors and contractors (₹599/pc). 13 wood louvers, 100% waterproof, acoustic sound diffusing & Class B1 fire rated.',
       alternates: {
         canonical: 'https://wholesalerji.com/wall-panels/primo-fluted',
       },

@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Wholesale Wall Panels, Artificial Grass & SPC Flooring | Manufacturer & Supplier India | WholesalerJi",
-    description: "Direct manufacturer and wholesale supplier across India. Mill-direct pricing and pan-India project dispatch for dealers, retailers, builders and contractors.",
+    description: "Direct manufacturer and wholesale supplier across India. Mill-direct pricing and pan-India project dispatch for dealers, distributors, builders and contractors.",
     images: ["/assets/home-image.jpg"],
   },
   icons: {
