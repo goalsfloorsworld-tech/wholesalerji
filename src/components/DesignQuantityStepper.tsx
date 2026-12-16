@@ -3,9 +3,10 @@
 import React, { useState } from 'react';
 
 /**
- * Box quantity stepper with a live wholesale total, shown only when the
- * design data carries real box packing (pieces per box + coverage).
- * Final box-wise rate is still confirmed on WhatsApp / quote.
+ * Box quantity stepper with a live wholesale total, matching the
+ * approved Space concept: uppercase label, one bordered stepper
+ * control, total right-aligned. Shown only when the design data
+ * carries real box packing (pieces per box + coverage).
  */
 export default function DesignQuantityStepper({
   pricePerPiece,
@@ -22,45 +23,44 @@ export default function DesignQuantityStepper({
   const coverage = boxCoverageSqFt ? boxes * boxCoverageSqFt : undefined;
 
   const buttonClass =
-    'w-10 h-10 inline-flex items-center justify-center rounded-lg border border-stone-300 dark:border-stone-700 text-lg font-bold hover:border-amber-500 hover:text-amber-600 dark:hover:text-amber-400 transition-colors disabled:opacity-40';
+    'w-11 h-[46px] inline-flex items-center justify-center text-xl text-stone-900 dark:text-stone-100 hover:text-amber-700 dark:hover:text-amber-400 transition-colors disabled:opacity-40';
 
   return (
-    <div className="mt-8">
-      <p className="text-sm text-stone-500 dark:text-stone-400 mb-3">
-        Boxes ({boxPieces} pieces per box)
-      </p>
-      <div className="flex flex-wrap items-center gap-4">
-        <div className="flex items-center gap-3">
-          <button
-            type="button"
-            aria-label="Decrease boxes"
-            disabled={boxes <= 1}
-            onClick={() => setBoxes((b) => Math.max(1, b - 1))}
-            className={buttonClass}
-          >
-            −
-          </button>
-          <span className="w-12 text-center text-xl font-black tabular-nums">{boxes}</span>
-          <button
-            type="button"
-            aria-label="Increase boxes"
-            onClick={() => setBoxes((b) => b + 1)}
-            className={buttonClass}
-          >
-            +
-          </button>
-        </div>
-        <p className="text-sm text-stone-600 dark:text-stone-300">
-          {pieces} pieces
-          {coverage ? ` · covers ${coverage.toLocaleString('en-IN')} sq.ft` : ''}
-        </p>
+    <div className="flex flex-wrap items-center gap-x-[18px] gap-y-3 mt-7">
+      <span className="text-[13px] font-semibold tracking-[0.08em] uppercase text-stone-500 dark:text-stone-400">
+        Boxes
+        <span className="block normal-case tracking-normal font-normal text-xs mt-0.5">
+          {boxPieces} pieces per box
+        </span>
+      </span>
+      <div className="flex items-center border border-stone-300 dark:border-stone-700">
+        <button
+          type="button"
+          aria-label="One box less"
+          disabled={boxes <= 1}
+          onClick={() => setBoxes((b) => Math.max(1, b - 1))}
+          className={buttonClass}
+        >
+          −
+        </button>
+        <output aria-live="polite" className="min-w-16 text-center font-bold text-base tabular-nums">
+          {boxes}
+        </output>
+        <button
+          type="button"
+          aria-label="One box more"
+          onClick={() => setBoxes((b) => Math.min(999, b + 1))}
+          className={buttonClass}
+        >
+          +
+        </button>
       </div>
-      <p className="mt-3 text-sm text-stone-600 dark:text-stone-300">
-        Estimated wholesale total{' '}
-        <span className="text-xl font-black text-amber-600 dark:text-amber-500">
+      <p className="ml-auto text-right text-sm text-stone-500 dark:text-stone-400">
+        <strong className="block text-[19px] text-stone-900 dark:text-stone-100">
           ₹{total.toLocaleString('en-IN')}
-        </span>{' '}
-        — final box rate, MOQ and dispatch confirmed on quote.
+        </strong>
+        {pieces} pieces
+        {coverage ? ` · ≈ ${coverage.toLocaleString('en-IN')} sq ft` : ''}
       </p>
     </div>
   );

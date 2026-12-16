@@ -24,9 +24,9 @@ export default function DesignQuoteButton({
       <button
         type="button"
         onClick={() => setIsOpen(true)}
-        className="w-full sm:w-auto inline-flex justify-center px-8 py-4 rounded-lg bg-amber-500 text-stone-950 font-bold text-sm hover:bg-amber-400 transition-colors"
+        className="flex-1 w-full inline-flex justify-center items-center px-6 py-[18px] bg-stone-900 dark:bg-stone-100 text-stone-50 dark:text-stone-950 text-base font-semibold tracking-[0.02em] hover:bg-amber-500 hover:text-stone-950 dark:hover:bg-amber-500 dark:hover:text-stone-950 transition-colors"
       >
-        Get Quote — {code}
+        Get Wholesale Quote
       </button>
       <GetQuoteModal
         isOpen={isOpen}

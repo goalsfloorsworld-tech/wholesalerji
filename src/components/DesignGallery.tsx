@@ -4,85 +4,86 @@ import React, { useState } from 'react';
 import Image from 'next/image';
 
 /**
- * Design page gallery: large installed view with a texture close-up
- * switch. Photos always come from the design's own data entry.
+ * Design page gallery, matching the approved Space concept exactly:
+ * ONE large photo (4/3, 20px radius) and small thumbnails below it
+ * (128x86, 12px radius). Clicking a thumbnail swaps the main photo.
+ * Photos always come from the design's own data entry.
  */
 export default function DesignGallery({
   installedImage,
   installedAlt,
   textureImage,
   textureAlt,
-  caption,
 }: {
   installedImage?: string;
   installedAlt: string;
   textureImage: string;
   textureAlt: string;
-  caption: string;
 }) {
   const [view, setView] = useState<'installed' | 'texture'>(
     installedImage ? 'installed' : 'texture'
   );
   const showInstalled = view === 'installed' && installedImage;
 
+  const thumbs: {
+    key: 'installed' | 'texture';
+    label: string;
+    src: string;
+    alt: string;
+  }[] = [
+    ...(installedImage
+      ? [{ key: 'installed' as const, label: 'Installed', src: installedImage, alt: installedAlt }]
+      : []),
+    { key: 'texture' as const, label: 'Texture', src: textureImage, alt: textureAlt },
+  ];
+
   return (
-    <div>
-      <div className="relative aspect-[4/3] overflow-hidden rounded-[20px] bg-stone-200 dark:bg-stone-900">
+    <div className="min-w-0">
+      <div className="relative aspect-[4/3] overflow-hidden rounded-[20px] bg-stone-100 dark:bg-stone-900">
         <Image
           src={showInstalled ? (installedImage as string) : textureImage}
           alt={showInstalled ? installedAlt : textureAlt}
           fill
           priority
-          sizes="(max-width: 1024px) 100vw, 50vw"
-          className="object-cover"
+          sizes="(max-width: 1024px) 100vw, 55vw"
+          className="object-cover rounded-[20px]"
         />
       </div>
 
-      <div className="flex items-center gap-6 mt-4 text-sm font-semibold">
-        {installedImage && (
+      <div className="flex gap-3.5 mt-3.5">
+        {thumbs.map((t) => (
           <button
+            key={t.key}
             type="button"
-            onClick={() => setView('installed')}
-            className={
-              view === 'installed'
-                ? 'text-amber-600 dark:text-amber-500 border-b-2 border-amber-500 pb-1'
-                : 'text-stone-500 dark:text-stone-400 hover:text-amber-600 dark:hover:text-amber-400 pb-1 border-b-2 border-transparent'
-            }
+            onClick={() => setView(t.key)}
+            aria-pressed={view === t.key}
+            className="w-[104px] sm:w-32 text-left shrink-0"
           >
-            Installed View
+            <span className="relative block w-[104px] h-[70px] sm:w-32 sm:h-[86px] overflow-hidden rounded-xl bg-stone-100 dark:bg-stone-900">
+              <Image
+                src={t.src}
+                alt={t.alt}
+                fill
+                sizes="128px"
+                className={`object-cover rounded-xl transition-opacity duration-200 ${
+                  view === t.key
+                    ? 'opacity-100 outline-2 outline-amber-500 -outline-offset-2'
+                    : 'opacity-75'
+                }`}
+              />
+            </span>
+            <span
+              className={`block mt-[7px] text-xs tracking-[0.06em] uppercase ${
+                view === t.key
+                  ? 'text-stone-900 dark:text-stone-100 font-semibold'
+                  : 'text-stone-500 dark:text-stone-400'
+              }`}
+            >
+              {t.label}
+            </span>
           </button>
-        )}
-        <button
-          type="button"
-          onClick={() => setView('texture')}
-          className={
-            view === 'texture'
-              ? 'text-amber-600 dark:text-amber-500 border-b-2 border-amber-500 pb-1'
-              : 'text-stone-500 dark:text-stone-400 hover:text-amber-600 dark:hover:text-amber-400 pb-1 border-b-2 border-transparent'
-          }
-        >
-          Texture Close-Up
-        </button>
+        ))}
       </div>
-
-      {installedImage && (
-        <button
-          type="button"
-          onClick={() => setView(view === 'installed' ? 'texture' : 'installed')}
-          className="relative block w-full aspect-[16/9] overflow-hidden rounded-xl bg-stone-200 dark:bg-stone-900 mt-4 text-left"
-          aria-label="Switch between installed view and texture close-up"
-        >
-          <Image
-            src={view === 'installed' ? textureImage : installedImage}
-            alt={view === 'installed' ? textureAlt : installedAlt}
-            fill
-            sizes="(max-width: 1024px) 100vw, 50vw"
-            className="object-cover"
-          />
-        </button>
-      )}
-
-      <p className="text-stone-500 dark:text-stone-500 text-xs mt-2">{caption}</p>
     </div>
   );
 }
