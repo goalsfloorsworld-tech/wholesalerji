@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Wall Panel Supplier in India — Dealer & Distributor Guide | WholesalerJi',
     description:
-      'Wholesale wall panels, SPC flooring and artificial grass for dealers and distributors across India. Price, MOQ, dispatch and dealer process ek page par.',
+      'Wholesale wall panels, SPC flooring and artificial grass for dealers and distributors across India. Price, MOQ, dispatch and the dealer process on one page.',
     url: 'https://wholesalerji.com/wall-panel-supplier-india',
     type: 'website',
   },
@@ -26,37 +26,37 @@ const SERIES = [
   { name: 'Elite Fluted WPC Panels', href: '/wall-panels/elite-fluted', designs: '9', price: '₹599/piece', best: 'Premium fluted walls, offices' },
   { name: 'Contour Curved CPC Panels', href: '/wall-panels/contour', designs: '6', price: '₹600–₹1,800/piece', best: 'Curved architectural walls' },
   { name: 'SPC Flooring', href: '/spc-flooring', designs: '15', price: '₹180/sq.ft', best: 'Waterproof project flooring' },
-  { name: 'Artificial Grass', href: '/artificial-grass', designs: '8', price: '₹45/sq.ft se', best: 'Balcony, terrace, landscape' },
+  { name: 'Artificial Grass', href: '/artificial-grass', designs: '8', price: 'From ₹45/sq.ft', best: 'Balcony, terrace, landscape' },
 ];
 
 const REGIONS = [
-  { region: 'Delhi NCR', cities: 'Delhi, Gurugram, Noida, Faridabad, Ghaziabad', note: 'Warehouse Nathupur, Gurugram se sabse tez dispatch' },
-  { region: 'North India', cities: 'Jaipur, Lucknow, Chandigarh, Ludhiana, Dehradun', note: 'Transport se regular consignment' },
-  { region: 'West India', cities: 'Mumbai, Pune, Ahmedabad, Surat, Indore', note: 'Bulk dealer orders ke liye pallet dispatch' },
-  { region: 'South India', cities: 'Bengaluru, Chennai, Hyderabad, Kochi, Coimbatore', note: 'Project aur dealer dono ke liye supply' },
+  { region: 'Delhi NCR', cities: 'Delhi, Gurugram, Noida, Faridabad, Ghaziabad', note: 'Fastest dispatch from the Nathupur, Gurugram warehouse' },
+  { region: 'North India', cities: 'Jaipur, Lucknow, Chandigarh, Ludhiana, Dehradun', note: 'Regular consignments by transport' },
+  { region: 'West India', cities: 'Mumbai, Pune, Ahmedabad, Surat, Indore', note: 'Pallet dispatch for bulk dealer orders' },
+  { region: 'South India', cities: 'Bengaluru, Chennai, Hyderabad, Kochi, Coimbatore', note: 'Supply for both projects and dealers' },
   { region: 'East & Central', cities: 'Kolkata, Patna, Bhubaneswar, Raipur, Bhopal', note: 'Mixed-design consignment available' },
 ];
 
 const FAQS = [
   {
-    q: 'India me wall panel ka wholesale supplier kaise chunein?',
-    a: 'Teen cheezein dekho: (1) price per piece aur box coverage saaf likha ho, (2) GST invoice aur warehouse ka asal address ho, (3) MOQ aur dispatch time pehle se confirm ho. WholesalerJi par Primo PVC ₹499/piece, Elite marble-look PVC ₹549/piece aur fluted WPC ₹599/piece hai, minimum order 1 box.',
+    q: 'How do I choose a wholesale wall panel supplier in India?',
+    a: 'Check three things: (1) the price per piece and box coverage are stated clearly, (2) GST invoice and a real warehouse address, (3) MOQ and dispatch time confirmed upfront. At WholesalerJi, Primo PVC is ₹499/piece, Elite marble-look PVC ₹549/piece and fluted WPC ₹599/piece, with a minimum order of 1 box.',
   },
   {
-    q: 'Dealer ya distributor banne ke liye kya chahiye?',
-    a: 'Firm ka naam, sheher aur GST detail WhatsApp +91 92174 00163 par bhejo. Dealer rate, mixed-design consignment aur display support ki jaankari wahi milegi. Pehla order 1 box se bhi shuru ho sakta hai.',
+    q: 'What do I need to become a dealer or distributor?',
+    a: 'Send your firm name, city and GST details on WhatsApp +91 92174 00163. You will get the dealer rate, mixed-design consignment and display support details there. The first order can start from just 1 box.',
   },
   {
-    q: 'Kya ek consignment me alag-alag designs mil sakte hain?',
-    a: 'Haan. Dealers ek hi consignment me kai series aur designs mix karke le sakte hain, taaki showroom par poori range dikhe aur stock atke nahi.',
+    q: 'Can I get different designs in one consignment?',
+    a: 'Yes. Dealers can mix several series and designs in a single consignment, so the full range shows at the showroom and stock does not get stuck.',
   },
   {
-    q: 'Dispatch kahan se hota hai aur kitna time lagta hai?',
-    a: 'Warehouse Pro No 143, Village Nathupur, Aswar Mohalla, Gurugram, Haryana 122002 par hai. Delhi NCR me sabse tez delivery hoti hai, baaki states me transport ke hisaab se samay lagta hai — order se pehle apne sheher ka dispatch time WhatsApp par confirm kar lo.',
+    q: 'Where does dispatch happen from and how long does it take?',
+    a: 'The warehouse is at Pro No 143, Village Nathupur, Aswar Mohalla, Gurugram, Haryana 122002. Delivery is fastest in Delhi NCR; for other states it depends on transport — confirm the dispatch time for your city on WhatsApp before ordering.',
   },
   {
-    q: 'Wall panels ke alawa aur kya wholesale milta hai?',
-    a: 'SPC flooring ₹180/sq.ft se aur artificial grass ₹45/sq.ft se wholesale milta hai. Teeno categories ek hi supplier se lene par consignment aur billing aasan ho jati hai.',
+    q: 'What else is available wholesale besides wall panels?',
+    a: 'SPC flooring from ₹180/sq.ft and artificial grass from ₹45/sq.ft are also available wholesale. Taking all three categories from one supplier keeps consignment and billing simple.',
   },
 ];
 
@@ -76,7 +76,7 @@ export default function WallPanelSupplierIndiaPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <Navbar currentPath="/wall-panel-supplier-india" />
       <main className="flex-1">
-        <section className="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12 pt-14 pb-12">
+        <section className="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12 pt-32 md:pt-40 pb-12">
           <p className="uppercase tracking-[0.3em] text-amber-500 text-xs font-bold mb-3">
             Wall Panel Supplier in India · Wholesale Only
           </p>
@@ -84,25 +84,25 @@ export default function WallPanelSupplierIndiaPage() {
             Wall Panel Supplier in India — Dealer & Distributor Guide
           </h1>
           <p className="text-stone-300 max-w-3xl mt-5 leading-relaxed">
-            WholesalerJi dealers, distributors, builders, contractors aur architects ko wall panels,
-            SPC flooring aur artificial grass wholesale rates par supply karta hai. Ye guide price,
-            MOQ, dispatch aur dealer process — sab ek page par deti hai, taaki aap bina ghume
-            decision le sako.
+            WholesalerJi supplies wall panels, SPC flooring and artificial grass at wholesale
+            rates to dealers, distributors, builders, contractors and architects. This guide puts
+            price, MOQ, dispatch and the dealer process on one page, so you can decide without
+            running around.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 mt-8">
             <a
               href="https://wa.me/919217400163?text=Hi%20WholesalerJi%2C%20I%20want%20dealer%20%2F%20distributor%20wholesale%20rates%20for%20wall%20panels.%20My%20city%20is%20"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex justify-center px-8 py-4 rounded-full bg-amber-500 text-stone-950 font-bold text-sm hover:bg-amber-400 transition-colors shadow-lg"
+              className="inline-flex justify-center px-8 py-4 rounded-lg bg-amber-500 text-stone-950 font-bold text-sm hover:bg-amber-400 transition-colors shadow-lg"
             >
-              WhatsApp Par Dealer Rate Lo
+              Get Dealer Rates on WhatsApp
             </a>
             <Link
               href="/designs"
-              className="inline-flex justify-center px-8 py-4 rounded-full border border-stone-700 font-bold text-sm hover:border-amber-500 hover:text-amber-400 transition-colors"
+              className="inline-flex justify-center px-8 py-4 rounded-lg border border-stone-700 font-bold text-sm hover:border-amber-500 hover:text-amber-400 transition-colors"
             >
-              Saare Designs Dekho
+              View All Designs
             </Link>
           </div>
         </section>
@@ -117,7 +117,7 @@ export default function WallPanelSupplierIndiaPage() {
                   <th className="px-5 py-4 font-bold">Series</th>
                   <th className="px-5 py-4 font-bold">Designs</th>
                   <th className="px-5 py-4 font-bold">Wholesale Price</th>
-                  <th className="px-5 py-4 font-bold">Kiske Liye Best</th>
+                  <th className="px-5 py-4 font-bold">Best For</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-stone-800">
@@ -142,10 +142,10 @@ export default function WallPanelSupplierIndiaPage() {
             <h2 className="text-3xl font-black tracking-tight mb-10">Dealer / Distributor Process</h2>
             <div className="grid md:grid-cols-4 gap-4">
               {[
-                ['1. WhatsApp Karo', 'Firm naam, sheher aur GST detail +91 92174 00163 par bhejo.'],
-                ['2. Rate Confirm', 'Dealer rate, MOQ (1 box se shuru) aur dispatch time confirm hoga.'],
-                ['3. Mixed Consignment', 'Kai series/designs ek hi consignment me — stock atke nahi.'],
-                ['4. GST Invoice + Dispatch', 'Nathupur, Gurugram warehouse se pan-India dispatch, GST bill ke saath.'],
+                ['1. Message on WhatsApp', 'Send your firm name, city and GST details to +91 92174 00163.'],
+                ['2. Confirm the Rate', 'Dealer rate, MOQ (starting from 1 box) and dispatch time are confirmed.'],
+                ['3. Mixed Consignment', 'Several series and designs in one consignment — no stuck stock.'],
+                ['4. GST Invoice + Dispatch', 'Pan-India dispatch from the Nathupur, Gurugram warehouse, with GST invoice.'],
               ].map(([title, text]) => (
                 <div key={title} className="rounded-3xl bg-stone-900 border border-stone-800 p-6">
                   <p className="font-black text-amber-500 mb-2">{title}</p>
@@ -164,7 +164,7 @@ export default function WallPanelSupplierIndiaPage() {
               <thead className="bg-stone-900 text-stone-300">
                 <tr>
                   <th className="px-5 py-4 font-bold">Region</th>
-                  <th className="px-5 py-4 font-bold">Main Sheher</th>
+                  <th className="px-5 py-4 font-bold">Main Cities</th>
                   <th className="px-5 py-4 font-bold">Dispatch Note</th>
                 </tr>
               </thead>
@@ -187,13 +187,13 @@ export default function WallPanelSupplierIndiaPage() {
 
         <DesignLinksGrid
           seriesKey="primo"
-          title="Dealer Ke Liye Shuruaati Designs — Primo PVC"
-          subtitle="Har design ka apna page hai price aur box packing ke saath. Poora catalog /designs par hai."
+          title="Starter Designs for Dealers — Primo PVC"
+          subtitle="Every design has its own page with price and box packing. The full catalog is at /designs."
         />
 
         {/* FAQ */}
         <section className="max-w-4xl mx-auto px-4 sm:px-8 lg:px-12 py-16">
-          <h2 className="text-3xl font-black tracking-tight mb-10">Supplier Guide — Aam Sawaal</h2>
+          <h2 className="text-3xl font-black tracking-tight mb-10">Supplier Guide — Common Questions</h2>
           <div className="space-y-4">
             {FAQS.map((f) => (
               <details key={f.q} className="rounded-2xl bg-stone-900 border border-stone-800 p-6 group">

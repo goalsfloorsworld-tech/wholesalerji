@@ -193,7 +193,7 @@ export default function ArtificialGrassPage() {
       {/* Main Experience */}
       <main className="flex-1">
         <ArtificialGrassClient />
-        <DesignLinksGrid seriesKey="artificial-grass" title="Har Grass Design Ka Wholesale Page" subtitle="Design par click karke price per sq.ft, roll size, MOQ aur specs dekho — order WhatsApp par design code bhej ke hoga." />
+        <DesignLinksGrid seriesKey="artificial-grass" title="Every Grass Design Has Its Own Wholesale Page" subtitle="Open any design to see its price per sq.ft, roll size, MOQ and specifications. To order, send the design code on WhatsApp." />
       </main>
     </div>
   );

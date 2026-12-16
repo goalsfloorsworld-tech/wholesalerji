@@ -58,28 +58,28 @@ const SERIES_ROWS = [
 
 const FAQS = [
   {
-    q: 'Wall panel wholesale price per piece kya hai?',
-    a: 'Primo PVC wall panels ₹499/piece, Elite marble-look PVC ₹549/piece aur fluted WPC panels ₹599/piece se shuru hain. Contour curved panels ₹600–₹1,800/piece hain, width ke hisaab se. Bulk aur dealer quantity par rate WhatsApp +91 92174 00163 par confirm hoga.',
+    q: 'What is the wholesale price of wall panels per piece?',
+    a: 'Primo PVC wall panels start at ₹499/piece, Elite marble-look PVC at ₹549/piece and fluted WPC panels at ₹599/piece. Contour curved panels are ₹600–₹1,800/piece depending on width. Rates for bulk and dealer quantities are confirmed on WhatsApp +91 92174 00163.',
   },
   {
-    q: 'Minimum order quantity (MOQ) kitna hai?',
-    a: 'Minimum order 1 box hai. Panel box me 10 pieces aate hain aur ek box lagbhag 95 sq.ft cover karta hai. Dealers ek consignment me mixed designs bhi le sakte hain.',
+    q: 'What is the minimum order quantity (MOQ)?',
+    a: 'The minimum order is 1 box. A panel box holds 10 pieces and one box covers about 95 sq.ft. Dealers can also take mixed designs in one consignment.',
   },
   {
-    q: 'Kya aap poore India me dispatch karte hain?',
-    a: 'Haan, warehouse Nathupur, Gurugram (122002) se pan-India dispatch hota hai. Delhi NCR me tez delivery aur baaki states me transport ke hisaab se samay lagta hai — apna sheher WhatsApp par bhejo, dispatch time confirm kar denge.',
+    q: 'Do you dispatch across India?',
+    a: 'Yes, pan-India dispatch runs from the Nathupur, Gurugram (122002) warehouse. Delivery is fastest in Delhi NCR; for other states it depends on transport — send your city on WhatsApp and we will confirm the dispatch time.',
   },
   {
-    q: 'Dealer ya distributor kaise banein?',
-    a: 'WhatsApp +91 92174 00163 par apni firm ka naam, sheher aur GST detail bhejo. Dealer rate, display support aur mixed-design consignment ki jaankari wahi milegi. Supplier guide page par poora process bhi diya hai.',
+    q: 'How do I become a dealer or distributor?',
+    a: 'Send your firm name, city and GST details on WhatsApp +91 92174 00163. You will get the dealer rate, display support and mixed-design consignment details there. The full process is also on the supplier guide page.',
   },
   {
-    q: 'GST invoice milta hai kya?',
-    a: 'Haan, har wholesale order par GST tax invoice milta hai, jo dealers, builders aur contractors ke B2B billing ke liye zaroori hai.',
+    q: 'Do I get a GST invoice?',
+    a: 'Yes, every wholesale order comes with a GST tax invoice, which dealers, builders and contractors need for B2B billing.',
   },
   {
-    q: 'PVC aur WPC fluted panel me kya farak hai?',
-    a: 'Primo aur Elite flat panels PVC hain — seamless, waterproof aur halke. Primo Fluted aur Elite Fluted WPC hain — 9mm fluted profile ke saath zyada majboot aur premium groove look dete hain. Dono hi termite-proof aur moisture-proof hain.',
+    q: 'What is the difference between PVC and WPC fluted panels?',
+    a: 'Primo and Elite flat panels are PVC — seamless, waterproof and light. Primo Fluted and Elite Fluted are WPC — a 9mm fluted profile that is stronger and gives a premium groove look. Both are termite-proof and moisture-proof.',
   },
 ];
 
@@ -108,9 +108,9 @@ export default function WallPanelWholesaleSections() {
             Wholesale Price, Box Packing & MOQ
           </h2>
           <p className="text-stone-400 max-w-3xl mb-10">
-            Har series ka wholesale rate, box packing aur coverage ek jagah. Minimum order 1 box
-            hai — dealers, distributors, builders, contractors aur architects ke liye pan-India
-            dispatch.
+            Wholesale rate, box packing and coverage for every series in one place. Minimum
+            order is 1 box — pan-India dispatch for dealers, distributors, builders, contractors
+            and architects.
           </p>
           <div className="overflow-x-auto rounded-3xl border border-stone-800">
             <table className="w-full text-left text-sm min-w-[760px]">
@@ -146,10 +146,10 @@ export default function WallPanelWholesaleSections() {
           {/* Trust block */}
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-10">
             {[
-              ['GST Tax Invoice', 'Har B2B order par'],
-              ['Pan-India Dispatch', 'Nathupur, Gurugram warehouse se'],
-              ['Mixed Designs', 'Ek consignment me dealer ke liye'],
-              ['WhatsApp Ordering', '+91 92174 00163 par design code bhejo'],
+              ['GST Tax Invoice', 'On every B2B order'],
+              ['Pan-India Dispatch', 'From the Nathupur, Gurugram warehouse'],
+              ['Mixed Designs', 'For dealers, in one consignment'],
+              ['WhatsApp Ordering', 'Send the design code to +91 92174 00163'],
             ].map(([big, small]) => (
               <div key={big} className="rounded-2xl bg-stone-900 border border-stone-800 p-5">
                 <p className="font-bold">{big}</p>
@@ -159,11 +159,11 @@ export default function WallPanelWholesaleSections() {
           </div>
           <p className="text-stone-500 text-sm mt-6">
             Warehouse: Pro No 143, Village Nathupur, Aswar Mohalla, Gurugram, Haryana 122002.
-            Dealer banne ka poora process{' '}
+            The full dealer process is on the{' '}
             <Link href="/wall-panel-supplier-india" className="text-amber-500 font-semibold hover:text-amber-400">
               Wall Panel Supplier in India guide
             </Link>{' '}
-            par hai.
+            page.
           </p>
         </div>
       </section>
@@ -172,7 +172,7 @@ export default function WallPanelWholesaleSections() {
       <section className="bg-stone-950 text-stone-100 py-16 px-4 sm:px-8 lg:px-12 border-t border-stone-800">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-black tracking-tight mb-10">
-            Wall Panel Wholesale — Aam Sawaal
+            Wall Panel Wholesale — Common Questions
           </h2>
           <div className="space-y-4">
             {FAQS.map((f) => (

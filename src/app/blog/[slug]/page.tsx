@@ -91,30 +91,30 @@ export async function generateMetadata(
 }
 
 
-// Category-aware CTA: blog jis product par hai, CTA usi category page par jaye.
+// Category-aware CTA: the CTA goes to the category page the blog is about.
 function blogCategoryCta(category: string, slug: string, title: string) {
   const hay = `${category} ${slug} ${title}`.toLowerCase();
   if (/(spc|flooring|laminate|plank)/.test(hay)) {
     return {
       heading: 'SPC flooring wholesale rate chahiye?',
-      text: '15 SPC designs ₹180/sq.ft se, bulk aur project quantity par pan-India dispatch.',
+      text: '15 SPC designs from ₹180/sq.ft, with pan-India dispatch for bulk and project quantities.',
       href: '/spc-flooring',
-      label: 'SPC Flooring Wholesale Dekho',
+      label: 'View SPC Flooring Wholesale',
     };
   }
   if (/(grass|turf|lawn|balcony)/.test(hay)) {
     return {
       heading: 'Artificial grass wholesale rate chahiye?',
-      text: 'Designer aur normal artificial grass ₹45/sq.ft se, roll-wise MOQ ke saath pan-India dispatch.',
+      text: 'Designer and standard artificial grass from ₹45/sq.ft, roll-wise MOQ with pan-India dispatch.',
       href: '/artificial-grass',
-      label: 'Artificial Grass Wholesale Dekho',
+      label: 'View Artificial Grass Wholesale',
     };
   }
   return {
     heading: 'Wall panel wholesale rate chahiye?',
-    text: 'Primo PVC ₹499/piece, Elite marble-look PVC ₹549 aur fluted WPC ₹599/piece se — dealers aur project buyers ke liye.',
+    text: 'Primo PVC ₹499/piece, Elite marble-look PVC ₹549 and fluted WPC ₹599/piece — for dealers and project buyers.',
     href: '/wall-panels',
-    label: 'Wall Panels Wholesale Dekho',
+    label: 'View Wall Panels Wholesale',
   };
 }
 
@@ -141,7 +141,7 @@ export default async function BlogPostPage({ params }: Props) {
   const plainTitle = cleanWordPressText(post.title?.rendered);
   const cta = blogCategoryCta(category, post.slug, plainTitle);
 
-  // Related posts: same category pehle, phir latest; current post hata ke 3.
+  // Related posts: same category first, then latest; 3 posts excluding the current one.
   let relatedPosts: any[] = [];
   try {
     const { posts: recentPosts } = await getPosts(1, 12);

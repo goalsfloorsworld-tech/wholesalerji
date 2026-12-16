@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 import { ArrowRight, ZoomIn, X, ChevronLeft, ChevronRight, CheckCircle2 } from 'lucide-react';
 import {
   ALL_ARTIFICIAL_GRASS,
@@ -415,14 +416,13 @@ export default function GrassShowcase({
 
             {/* Single Quote CTA Button */}
             <div className="pt-1">
-              <button
-                type="button"
-                onClick={() => onOpenQuote('Showcase', `${activeProduct.name} (${activeProduct.code})`)}
+              <Link
+                href={`/designs/${activeProduct.code.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}
                 className={`w-full py-3.5 px-6 rounded-xl ${buttonGradient} font-bold text-xs sm:text-sm tracking-wide shadow-lg transition-all flex items-center justify-center gap-2 cursor-pointer group`}
               >
-                <span>Get Wholesale Quote</span>
+                <span>View in Detail</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-              </button>
+              </Link>
             </div>
 
             {/* Quick Trust Checklist */}

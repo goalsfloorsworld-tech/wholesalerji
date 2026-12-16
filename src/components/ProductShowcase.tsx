@@ -3,6 +3,7 @@
 
 import React, { useState, useEffect, useRef, useCallback, useMemo } from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { PanelProduct } from '@/data/types';
 import { PRIMO_WALL_PANELS, PRIMO_ROOM_SCENES } from '@/data/primoPanelsData';
@@ -630,16 +631,13 @@ export default function ProductShowcase({
 
 
             {/* CTA Button */}
-            <button
-              id="showcase-get-quote-btn"
-              data-quote-trigger="true"
-              type="button"
-              onClick={() => setIsQuoteModalOpen(true)}
+            <Link
+              href={`/designs/${activePanel.code.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}
               className="w-full py-3.5 px-6 rounded-2xl bg-stone-900 dark:bg-white hover:bg-stone-800 dark:hover:bg-stone-100 text-white dark:text-stone-900 font-black text-sm uppercase tracking-wider flex items-center justify-center gap-2 transition-all shadow-lg"
             >
-              <span>Get Quote</span>
+              <span>View in Detail</span>
               <span>→</span>
-            </button>
+            </Link>
 
           </div>
         </div>

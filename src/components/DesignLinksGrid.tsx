@@ -43,7 +43,7 @@ export default function DesignLinksGrid({
                   sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 16vw"
                   className="object-cover group-hover:scale-105 transition-transform duration-500"
                 />
-                <span className="absolute top-2 left-2 bg-stone-950/80 text-amber-400 text-[11px] font-bold px-2 py-1 rounded-full">
+                <span className="absolute top-2 left-2 bg-stone-950/80 text-amber-400 text-[11px] font-bold px-2 py-1">
                   {d.code}
                 </span>
               </div>

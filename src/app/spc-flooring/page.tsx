@@ -1067,7 +1067,7 @@ export default function SpcFlooringPage() {
         }}
       />
 
-      <DesignLinksGrid seriesKey="spc" title="Har SPC Design Ka Wholesale Page" subtitle="Design par click karke price per sq.ft, plank size, box packing aur specs dekho — order WhatsApp par design code bhej ke hoga." />
+      <DesignLinksGrid seriesKey="spc" title="Every SPC Design Has Its Own Wholesale Page" subtitle="Open any design to see its price per sq.ft, plank size, box packing and specifications. To order, send the design code on WhatsApp." />
 
       {/* ========================================================================= */}
       {/* LEAD FORM MODAL (When user selects Option 3: Request Official B2B Quote)   */}
