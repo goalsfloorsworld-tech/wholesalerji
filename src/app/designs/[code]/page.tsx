@@ -4,7 +4,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import Navbar from '@/components/Navbar';
-import { ALL_DESIGNS, getDesignBySlug } from '@/data/designCatalog';
+import { ALL_DESIGNS, getDesignBySlug, getRelatedDesigns } from '@/data/designCatalog';
 import DesignQuoteButton from '@/components/DesignQuoteButton';
 
 type Props = {
@@ -56,6 +56,7 @@ export default async function DesignPage({ params }: Props) {
   if (!design) notFound();
 
   const url = `https://wholesalerji.com/designs/${design.slug}`;
+  const relatedDesigns = getRelatedDesigns(design, 6);
   const whatsappText = encodeURIComponent(
     `Hi WholesalerJi, I want wholesale rates for ${design.name} (${design.code}) — ${design.materialLabel}. Please share box price, MOQ and dispatch time for my city.`
   );
@@ -219,6 +220,38 @@ export default async function DesignPage({ params }: Props) {
             </Link>
           </div>
         </section>
+
+        {/* Related products — internal linking within the same series */}
+        {relatedDesigns.length > 0 && (
+          <section className="w-full px-4 sm:px-8 lg:px-16 pb-16 border-t border-stone-800 pt-10">
+            <h2 className="text-2xl font-black tracking-tight mb-2">Related Products</h2>
+            <p className="text-stone-400 text-sm mb-8">
+              More {design.seriesLabel} designs at wholesale rates. Open any design to see its
+              price, box packing, MOQ and specifications.
+            </p>
+            <div className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-x-4 gap-y-8">
+              {relatedDesigns.map((d) => (
+                <Link key={d.slug} href={`/designs/${d.slug}`} className="group min-w-0">
+                  <div className="relative aspect-[4/5] overflow-hidden bg-stone-900">
+                    <Image
+                      src={d.installedImage || d.image}
+                      alt={d.installedAlt}
+                      fill
+                      sizes="(max-width: 768px) 50vw, (max-width: 1280px) 33vw, 16vw"
+                      className="object-cover group-hover:scale-105 transition-transform duration-500"
+                    />
+                  </div>
+                  <p className="text-amber-500 text-xs font-bold mt-3">{d.code}</p>
+                  <p className="text-sm font-semibold leading-snug mt-1 break-words">{d.name}</p>
+                  <p className="text-stone-300 text-sm mt-1">
+                    ₹{d.price}
+                    <span className="text-stone-500"> / {d.priceUnit}</span>
+                  </p>
+                </Link>
+              ))}
+            </div>
+          </section>
+        )}
       </main>
     </div>
   );

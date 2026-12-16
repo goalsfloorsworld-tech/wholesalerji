@@ -127,7 +127,7 @@ export default async function WallPanelsPage({ searchParams }: WallPanelsPagePro
         <WallPanelWholesaleSections />
         <DesignLinksGrid
           seriesKey="primo"
-          title="Primo PVC Designs — Har Design Ka Page"
+          title="Primo PVC Designs — Every Design Has Its Own Page"
           subtitle="Open any design to see its price, box packing, MOQ and specifications. Designs from the other series are on their series pages and in the /designs catalog."
         />
       </main>
