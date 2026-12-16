@@ -40,6 +40,9 @@ export interface DesignEntry {
   specs: DesignSpec[];
   boxInfo: string;
   moqInfo: string;
+  /** Real box packing from series data (wall panels only) — drives the quantity stepper. */
+  boxPieces?: number;
+  boxCoverageSqFt?: number;
   parentHref: string;
   parentLabel: string;
   keyword: string;
@@ -116,6 +119,8 @@ function panelEntry(p: PanelProduct): DesignEntry {
       { label: 'Box Coverage', value: `${p.boxCoverageSqFt} sq.ft / box` },
     ],
     boxInfo: `${p.boxPacking} pieces per box · covers ${p.boxCoverageSqFt} sq.ft`,
+    boxPieces: p.boxPacking,
+    boxCoverageSqFt: p.boxCoverageSqFt,
     moqInfo: `Minimum order 1 box (${p.boxPacking} pieces). Mixed designs allowed in one consignment for dealers and project buyers.`,
     parentHref: series.parentHref,
     parentLabel: series.parentLabel,
