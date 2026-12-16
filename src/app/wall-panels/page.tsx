@@ -4,9 +4,9 @@ import Navbar from '@/components/Navbar';
 import WallPanelsExperience from '@/components/WallPanelsExperience';
 
 export const metadata: Metadata = {
-  title: 'Wall Panels in India | Manufacturer, Wholesale Supplier & Louvers | WholesalerJi',
+  title: 'Wall Panel Wholesale in India | PVC & Fluted Wall Panel Supplier | WholesalerJi',
   description:
-    'Direct manufacturer and wholesale supplier of architectural wall panels in India. Explore 24+ colors across WPC fluted louvers, PVC marble sheets & seamless interior panels. 100% waterproof, Class B1 fire resistant. Pan-India factory dispatch.',
+    'Wall panel wholesale supplier in India for dealers, retailers, builders and contractors. Primo PVC, Elite marble-look PVC, Primo/Elite fluted WPC and contour wall panels at factory wholesale rates from ₹499/piece, with pan-India dispatch.',
   alternates: {
     canonical: 'https://wholesalerji.com/wall-panels',
   },
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Wall Panels in India | Manufacturer & Wholesale Supplier | WholesalerJi',
     description:
-      'Buy direct manufacturer wall panels in India at factory wholesale rates. 24+ colors in Primo & Elite collections with pan-India supply for contractors, architects and dealers.',
+      'Buy wall panels wholesale in India at factory rates from ₹499/piece. Primo PVC, Elite marble-look PVC and fluted WPC collections with pan-India supply for dealers, contractors and architects.',
     url: 'https://wholesalerji.com/wall-panels',
     type: 'website',
     images: [
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Wall Panels in India | Manufacturer & Wholesale Supplier | WholesalerJi',
     description:
-      'Buy factory wholesale wall panels in India. 24+ colors in WPC fluted louvers and PVC marble sheets. Direct mill dispatch nationwide.',
+      'Buy factory wholesale wall panels in India from ₹499/piece. PVC, marble-look PVC and fluted WPC wall panels with direct mill dispatch nationwide.',
     images: ['https://wholesalerji.com/images/dcezlxt8r/f_auto,q_auto/v1776780203/Primo_GF-301_Pvc_Panel_Goals_Floors.png'],
   },
 };
@@ -58,8 +58,8 @@ export default async function WallPanelsPage({ searchParams }: WallPanelsPagePro
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    name: 'Wall Panels in India | Manufacturer, Wholesale Supplier & Louvers | WholesalerJi',
-    description: 'Direct manufacturer and wholesale supplier of architectural wall panels across India. Explore 24+ colors in Primo Series and Elite Series at factory mill wholesale rates.',
+    name: 'Wall Panel Wholesale in India | PVC & Fluted Wall Panel Supplier | WholesalerJi',
+    description: 'Wall panel wholesale supplier across India. Primo PVC, Elite marble-look PVC, fluted WPC and contour wall panels at factory mill wholesale rates from ₹499/piece.',
     url: 'https://wholesalerji.com/wall-panels',
     provider: {
       '@type': 'Organization',

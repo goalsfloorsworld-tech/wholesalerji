@@ -9,7 +9,7 @@ import {
 import { toAbsoluteImageUrl } from '@/lib/imageUtils';
 
 export const metadata: Metadata = {
-  title: 'Artificial Grass in India | Manufacturer, Wholesale Supplier & Designer Turf | WholesalerJi',
+  title: 'Artificial Grass Wholesale in India | Price ₹45/sq.ft, Supplier & Designer Turf | WholesalerJi',
   description:
     'Direct manufacturer of artificial grass & designer turf in India at factory wholesale rates (₹45–₹110/sq.ft). 25mm to 50mm landscape turf & Hexa, Wave, Leaf patterns. UV50+ heat tested, double backing, express pan-India bulk dispatch.',
   alternates: {
@@ -139,16 +139,11 @@ export default function ArtificialGrassPage() {
     priceRange: '₹45 - ₹110 per sq.ft',
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'Sector 34',
+      streetAddress: 'Pro No 143, Village Nathupur, Aswar Mohalla',
       addressLocality: 'Gurugram',
       addressRegion: 'Haryana',
-      postalCode: '122004',
+      postalCode: '122002',
       addressCountry: 'IN',
-    },
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: 28.4312,
-      longitude: 77.0177,
     },
     openingHoursSpecification: [
       {

@@ -607,9 +607,9 @@ export const SPC_FAQS = [
       'SPC stands for Stone Plastic Composite (also referred to as Stone Polymer Composite). It is an advanced rigid-core luxury vinyl flooring engineered with approximately 70% natural limestone powder (calcium carbonate), 25% virgin polyvinyl chloride, and stabilizing agents. Unlike traditional laminate flooring made with wood fiberboards that swell when wet, SPC flooring has an ultra-dense, stone-based core that is 100% waterproof and structurally stable across extreme temperature swings.',
   },
   {
-    question: 'How much does SPC flooring cost per sq. ft. in India?',
+    question: 'What is the wholesale price of SPC flooring per sq. ft. in India?',
     answer:
-      'SPC flooring material costs in India typically range from ₹65 to ₹110 per sq. ft., depending on plank thickness (4mm vs 5mm), wear layer thickness (0.3mm residential vs 0.50mm commercial), embossing technology (standard vs EIR synchronized grain), and whether high-density IXPE acoustic underlay is pre-attached. Professional floating installation generally adds ₹15 to ₹25 per sq. ft., plus edge trims and subfloor leveling if required. For project and wholesale quantities, contact WholesalerJi for formalized mill rate cards.',
+      'WholesalerJi SPC flooring wholesale price starts at ₹180 per sq. ft. for 6mm rigid-core planks with pre-attached IXPE acoustic underlay and a 0.5mm commercial wear layer. EIR synchronized-grain designs are listed at ₹195 per sq. ft. Dealers, retailers, builders and contractors can WhatsApp +91 92174 00163 for bulk SPC flooring rates, carton packing and pan-India dispatch details.',
   },
   {
     question: 'Is SPC flooring truly 100% waterproof?',

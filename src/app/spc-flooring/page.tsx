@@ -259,19 +259,14 @@ export default function SpcFlooringPage() {
     '@id': `${baseUrl}/spc-flooring#depot`,
     url: `${baseUrl}/spc-flooring`,
     telephone: '+919217400163',
-    priceRange: '₹65 - ₹110 per sq.ft',
+    priceRange: '₹180 - ₹215 per sq.ft',
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'Sector 34',
+      streetAddress: 'Pro No 143, Village Nathupur, Aswar Mohalla',
       addressLocality: 'Gurugram',
       addressRegion: 'Haryana',
-      postalCode: '122004',
+      postalCode: '122002',
       addressCountry: 'IN',
-    },
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: 28.4312,
-      longitude: 77.0177,
     },
     openingHoursSpecification: [
       {

@@ -371,7 +371,7 @@ export default function WallPanelsExperience({ initialCollection = 'all' }: Wall
             {[
               { num: '01', title: 'Factory Direct Sourcing', desc: 'Eliminate middlemen with pure wholesale rates directly from the mill.' },
               { num: '02', title: 'Project-Oriented Supply', desc: 'Scalable inventory capable of supplying massive commercial projects without delays.' },
-              { num: '03', title: 'Curated Selection', desc: '24+ architect-approved textures and finishes crafted for modern aesthetics.' },
+              { num: '03', title: 'Curated Selection', desc: '80+ architect-approved designs and finishes crafted for modern aesthetics.' },
               { num: '04', title: 'Dedicated Support', desc: 'A streamlined enquiry flow ensures you get quotes and technical specs instantly.' }
             ].map(diff => (
               <div key={diff.num} className="relative pl-6">

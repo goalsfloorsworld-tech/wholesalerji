@@ -2,7 +2,7 @@ import React from 'react';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'SPC Flooring in India | Manufacturer, Wholesale Supplier & Rigid Core | WholesalerJi',
+  title: 'SPC Flooring Wholesale in India | Price ₹180/sq.ft & Supplier | WholesalerJi',
   description:
     'Direct manufacturer and wholesale supplier of SPC flooring in India at factory rates (₹180/sq.ft). 100% waterproof 5mm rigid limestone core planks with pre-attached 1mm IXPE acoustic foam & Uniclic joint. Pan-India project dispatch for dealers, builders & contractors.',
   alternates: {
