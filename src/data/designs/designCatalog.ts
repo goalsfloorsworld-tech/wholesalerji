@@ -4,10 +4,10 @@ import {
   PRIMO_FLUTED_WALL_PANELS,
   ELITE_FLUTED_WALL_PANELS,
   CONTOUR_WALL_PANELS,
-} from './wallPanelsData';
-import type { PanelProduct } from './types';
-import { SPC_DESIGNS } from './spcFlooringData';
-import { ALL_ARTIFICIAL_GRASS } from './artificialGrassData';
+} from '../wallPanelsData';
+import type { PanelProduct } from '../types';
+import { SPC_DESIGNS } from '../spcFlooringData';
+import { ALL_ARTIFICIAL_GRASS } from '../artificialGrassData';
 
 /**
  * Unified design catalog for dynamic design pages (/designs/[code]).
@@ -23,6 +23,7 @@ export interface DesignSpec {
 
 export interface DesignEntry {
   slug: string;
+  href: string;
   code: string;
   name: string;
   seriesKey: string;
@@ -88,8 +89,10 @@ const PANEL_SERIES: Record<
 
 function panelEntry(p: PanelProduct): DesignEntry {
   const series = PANEL_SERIES[p.collection];
+  const slug = slugify(p.code);
   return {
-    slug: slugify(p.code),
+    slug,
+    href: `${series.parentHref}/design/${slug}`,
     code: p.code,
     name: p.name,
     seriesKey: p.collection,
@@ -121,7 +124,7 @@ function panelEntry(p: PanelProduct): DesignEntry {
     boxInfo: `${p.boxPacking} pieces per box · covers ${p.boxCoverageSqFt} sq.ft`,
     boxPieces: p.boxPacking,
     boxCoverageSqFt: p.boxCoverageSqFt,
-    moqInfo: `Minimum order 1 box (${p.boxPacking} pieces). Mixed designs allowed in one consignment for dealers and project buyers.`,
+    moqInfo: `Minimum order 50 boxes (${50 * p.boxPacking} pieces). Mixed designs allowed in one consignment for dealers and project buyers.`,
     parentHref: series.parentHref,
     parentLabel: series.parentLabel,
     keyword: series.keyword,
@@ -136,9 +139,12 @@ const panelEntries: DesignEntry[] = [
   ...CONTOUR_WALL_PANELS,
 ].map(panelEntry);
 
-const spcEntries: DesignEntry[] = SPC_DESIGNS.map((d) => ({
-  slug: slugify(d.code),
-  code: d.code,
+const spcEntries: DesignEntry[] = SPC_DESIGNS.map((d) => {
+  const slug = slugify(d.code);
+  return {
+    slug,
+    href: `/spc-flooring/design/${slug}`,
+    code: d.code,
   name: d.name,
   seriesKey: 'spc',
   seriesLabel: 'SPC Flooring',
@@ -163,11 +169,15 @@ const spcEntries: DesignEntry[] = SPC_DESIGNS.map((d) => ({
   parentHref: '/spc-flooring',
   parentLabel: 'SPC Flooring Wholesale',
   keyword: 'SPC flooring wholesale',
-}));
+  };
+});
 
-const grassEntries: DesignEntry[] = ALL_ARTIFICIAL_GRASS.map((g) => ({
-  slug: slugify(g.code),
-  code: g.code,
+const grassEntries: DesignEntry[] = ALL_ARTIFICIAL_GRASS.map((g) => {
+  const slug = slugify(g.code);
+  return {
+    slug,
+    href: `/artificial-grass/design/${slug}`,
+    code: g.code,
   name: g.name,
   seriesKey: 'artificial-grass',
   seriesLabel: g.category === 'designer' ? 'Designer Artificial Grass' : 'Artificial Grass',
@@ -203,7 +213,8 @@ const grassEntries: DesignEntry[] = ALL_ARTIFICIAL_GRASS.map((g) => ({
   parentHref: '/artificial-grass',
   parentLabel: 'Artificial Grass Wholesale',
   keyword: g.category === 'designer' ? 'designer artificial grass wholesale' : 'artificial grass wholesale',
-}));
+  };
+});
 
 export const ALL_DESIGNS: DesignEntry[] = [...panelEntries, ...spcEntries, ...grassEntries];
 

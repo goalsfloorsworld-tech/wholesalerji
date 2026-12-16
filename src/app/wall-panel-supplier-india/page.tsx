@@ -2,7 +2,6 @@ import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Navbar from '@/components/Navbar';
-import DesignLinksGrid from '@/components/DesignLinksGrid';
 
 export const metadata: Metadata = {
   title: 'Wall Panel Supplier in India — Wholesale Dealer & Distributor Guide | WholesalerJi',
@@ -40,11 +39,11 @@ const REGIONS = [
 const FAQS = [
   {
     q: 'How do I choose a wholesale wall panel supplier in India?',
-    a: 'Check three things: (1) the price per piece and box coverage are stated clearly, (2) GST invoice and a real warehouse address, (3) MOQ and dispatch time confirmed upfront. At WholesalerJi, Primo PVC is ₹499/piece, Elite marble-look PVC ₹549/piece and fluted WPC ₹599/piece, with a minimum order of 1 box.',
+    a: 'Check three things: (1) the price per piece and box coverage are stated clearly, (2) GST invoice and a real warehouse address, (3) MOQ and dispatch time confirmed upfront. At WholesalerJi, Primo PVC is ₹499/piece, Elite marble-look PVC ₹549/piece and fluted WPC ₹599/piece, with a minimum wholesale order of 50 boxes.',
   },
   {
     q: 'What do I need to become a dealer or distributor?',
-    a: 'Send your firm name, city and GST details on WhatsApp +91 92174 00163. You will get the dealer rate, mixed-design consignment and display support details there. The first order can start from just 1 box.',
+    a: 'Send your firm name, city and GST details on WhatsApp +91 92174 00163. You will get the dealer rate, mixed-design consignment and display support details there. Wholesale orders start from 50 boxes.',
   },
   {
     q: 'Can I get different designs in one consignment?',
@@ -72,35 +71,34 @@ export default function WallPanelSupplierIndiaPage() {
   };
 
   return (
-    <div className="min-h-screen bg-stone-950 text-stone-100 flex flex-col selection:bg-amber-500 selection:text-stone-950">
+    <div className="min-h-screen bg-stone-50 dark:bg-stone-950 text-stone-900 dark:text-stone-100 flex flex-col selection:bg-amber-500 selection:text-stone-950 transition-colors">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <Navbar currentPath="/wall-panel-supplier-india" />
       <main className="flex-1">
-        <section className="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12 pt-32 md:pt-40 pb-12">
-          <p className="uppercase tracking-[0.3em] text-amber-500 text-xs font-bold mb-3">
+        <section className="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12 pt-24 sm:pt-28 pb-10">
+          <p className="uppercase tracking-[0.25em] text-amber-600 dark:text-amber-500 text-xs font-bold mb-2.5">
             Wall Panel Supplier in India · Wholesale Only
           </p>
-          <h1 className="text-4xl md:text-5xl font-black tracking-tight leading-tight max-w-4xl">
-            Wall Panel Supplier in India — Dealer & Distributor Guide
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight max-w-4xl">
+            Wall Panel Supplier in India — Dealer &amp; Distributor Guide
           </h1>
-          <p className="text-stone-300 max-w-3xl mt-5 leading-relaxed">
+          <p className="text-sm sm:text-base text-stone-600 dark:text-stone-300 max-w-3xl mt-4 leading-relaxed">
             WholesalerJi supplies wall panels, SPC flooring and artificial grass at wholesale
             rates to dealers, distributors, builders, contractors and architects. This guide puts
-            price, MOQ, dispatch and the dealer process on one page, so you can decide without
-            running around.
+            price, MOQ, dispatch and the dealer process on one clean page.
           </p>
-          <div className="flex flex-col sm:flex-row gap-3 mt-8">
+          <div className="flex flex-col sm:flex-row gap-3 mt-7">
             <a
               href="https://wa.me/919217400163?text=Hi%20WholesalerJi%2C%20I%20want%20dealer%20%2F%20distributor%20wholesale%20rates%20for%20wall%20panels.%20My%20city%20is%20"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex justify-center px-8 py-4 rounded-lg bg-amber-500 text-stone-950 font-bold text-sm hover:bg-amber-400 transition-colors shadow-lg"
+              className="inline-flex justify-center px-7 py-3.5 rounded-full bg-amber-500 text-stone-950 font-bold text-sm hover:bg-amber-400 transition-colors shadow-md"
             >
               Get Dealer Rates on WhatsApp
             </a>
             <Link
               href="/designs"
-              className="inline-flex justify-center px-8 py-4 rounded-lg border border-stone-700 font-bold text-sm hover:border-amber-500 hover:text-amber-400 transition-colors"
+              className="inline-flex justify-center px-7 py-3.5 rounded-full border border-stone-300 dark:border-stone-700 bg-white dark:bg-stone-900 font-bold text-sm hover:border-amber-500 hover:text-amber-600 dark:hover:text-amber-400 transition-colors"
             >
               View All Designs
             </Link>
@@ -108,27 +106,27 @@ export default function WallPanelSupplierIndiaPage() {
         </section>
 
         {/* Series comparison */}
-        <section className="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12 pb-16">
-          <h2 className="text-3xl font-black tracking-tight mb-8">Series Comparison — Price & Designs</h2>
-          <div className="overflow-x-auto rounded-3xl border border-stone-800">
-            <table className="w-full text-left text-sm min-w-[720px]">
-              <thead className="bg-stone-900 text-stone-300">
+        <section className="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12 py-10">
+          <h2 className="text-2xl sm:text-3xl font-black tracking-tight mb-6">Series Comparison — Price &amp; Designs</h2>
+          <div className="overflow-x-auto rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900/50">
+            <table className="w-full text-left text-sm min-w-[680px]">
+              <thead className="bg-stone-100 dark:bg-stone-900 text-stone-700 dark:text-stone-300">
                 <tr>
-                  <th className="px-5 py-4 font-bold">Series</th>
-                  <th className="px-5 py-4 font-bold">Designs</th>
-                  <th className="px-5 py-4 font-bold">Wholesale Price</th>
-                  <th className="px-5 py-4 font-bold">Best For</th>
+                  <th className="px-5 py-3.5 font-bold">Series</th>
+                  <th className="px-5 py-3.5 font-bold">Designs</th>
+                  <th className="px-5 py-3.5 font-bold">Wholesale Price</th>
+                  <th className="px-5 py-3.5 font-bold">Best For</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-stone-800">
+              <tbody className="divide-y divide-stone-200 dark:divide-stone-800">
                 {SERIES.map((row) => (
-                  <tr key={row.name} className="hover:bg-stone-900/70">
-                    <td className="px-5 py-4 font-semibold">
-                      <Link href={row.href} className="text-amber-500 hover:text-amber-400">{row.name}</Link>
+                  <tr key={row.name} className="hover:bg-stone-50 dark:hover:bg-stone-900/70 transition-colors">
+                    <td className="px-5 py-3.5 font-semibold">
+                      <Link href={row.href} className="text-amber-600 dark:text-amber-500 hover:underline">{row.name}</Link>
                     </td>
-                    <td className="px-5 py-4 text-stone-300">{row.designs}</td>
-                    <td className="px-5 py-4 font-bold text-amber-500">{row.price}</td>
-                    <td className="px-5 py-4 text-stone-300">{row.best}</td>
+                    <td className="px-5 py-3.5 text-stone-600 dark:text-stone-300">{row.designs}</td>
+                    <td className="px-5 py-3.5 font-bold text-amber-600 dark:text-amber-500">{row.price}</td>
+                    <td className="px-5 py-3.5 text-stone-600 dark:text-stone-300">{row.best}</td>
                   </tr>
                 ))}
               </tbody>
@@ -137,19 +135,19 @@ export default function WallPanelSupplierIndiaPage() {
         </section>
 
         {/* Dealer process */}
-        <section className="bg-stone-900/60 border-y border-stone-800 py-16 px-4 sm:px-8 lg:px-12">
+        <section className="bg-stone-100/80 dark:bg-stone-900/60 border-y border-stone-200 dark:border-stone-800 py-10 px-4 sm:px-8 lg:px-12">
           <div className="max-w-7xl mx-auto">
-            <h2 className="text-3xl font-black tracking-tight mb-10">Dealer / Distributor Process</h2>
-            <div className="grid md:grid-cols-4 gap-4">
+            <h2 className="text-2xl sm:text-3xl font-black tracking-tight mb-6">Dealer / Distributor Process</h2>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
               {[
                 ['1. Message on WhatsApp', 'Send your firm name, city and GST details to +91 92174 00163.'],
-                ['2. Confirm the Rate', 'Dealer rate, MOQ (starting from 1 box) and dispatch time are confirmed.'],
+                ['2. Confirm the Rate', 'Dealer rate, MOQ (50 boxes) and dispatch time are confirmed.'],
                 ['3. Mixed Consignment', 'Several series and designs in one consignment — no stuck stock.'],
                 ['4. GST Invoice + Dispatch', 'Pan-India dispatch from the Nathupur, Gurugram warehouse, with GST invoice.'],
               ].map(([title, text]) => (
-                <div key={title} className="rounded-3xl bg-stone-900 border border-stone-800 p-6">
-                  <p className="font-black text-amber-500 mb-2">{title}</p>
-                  <p className="text-stone-300 text-sm leading-relaxed">{text}</p>
+                <div key={title} className="rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-5 shadow-sm">
+                  <p className="font-bold text-amber-600 dark:text-amber-500 mb-1.5 text-sm">{title}</p>
+                  <p className="text-stone-600 dark:text-stone-300 text-xs sm:text-sm leading-relaxed">{text}</p>
                 </div>
               ))}
             </div>
@@ -157,51 +155,45 @@ export default function WallPanelSupplierIndiaPage() {
         </section>
 
         {/* Region dispatch */}
-        <section className="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12 py-16">
-          <h2 className="text-3xl font-black tracking-tight mb-8">Region-Wise Dispatch</h2>
-          <div className="overflow-x-auto rounded-3xl border border-stone-800">
-            <table className="w-full text-left text-sm min-w-[640px]">
-              <thead className="bg-stone-900 text-stone-300">
+        <section className="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12 py-10">
+          <h2 className="text-2xl sm:text-3xl font-black tracking-tight mb-6">Region-Wise Dispatch</h2>
+          <div className="overflow-x-auto rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900/50">
+            <table className="w-full text-left text-sm min-w-[620px]">
+              <thead className="bg-stone-100 dark:bg-stone-900 text-stone-700 dark:text-stone-300">
                 <tr>
-                  <th className="px-5 py-4 font-bold">Region</th>
-                  <th className="px-5 py-4 font-bold">Main Cities</th>
-                  <th className="px-5 py-4 font-bold">Dispatch Note</th>
+                  <th className="px-5 py-3.5 font-bold">Region</th>
+                  <th className="px-5 py-3.5 font-bold">Main Cities</th>
+                  <th className="px-5 py-3.5 font-bold">Dispatch Note</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-stone-800">
+              <tbody className="divide-y divide-stone-200 dark:divide-stone-800">
                 {REGIONS.map((row) => (
-                  <tr key={row.region} className="hover:bg-stone-900/70">
-                    <td className="px-5 py-4 font-semibold text-amber-500">{row.region}</td>
-                    <td className="px-5 py-4 text-stone-300">{row.cities}</td>
-                    <td className="px-5 py-4 text-stone-300">{row.note}</td>
+                  <tr key={row.region} className="hover:bg-stone-50 dark:hover:bg-stone-900/70 transition-colors">
+                    <td className="px-5 py-3.5 font-semibold text-amber-600 dark:text-amber-500">{row.region}</td>
+                    <td className="px-5 py-3.5 text-stone-600 dark:text-stone-300">{row.cities}</td>
+                    <td className="px-5 py-3.5 text-stone-600 dark:text-stone-300">{row.note}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="text-stone-500 text-sm mt-5">
+          <p className="text-stone-500 dark:text-stone-400 text-xs sm:text-sm mt-4">
             Warehouse: Pro No 143, Village Nathupur, Aswar Mohalla, Gurugram, Haryana 122002 ·
-            WhatsApp <a href="https://wa.me/919217400163" className="text-amber-500 font-semibold">+91 92174 00163</a>
+            WhatsApp <a href="https://wa.me/919217400163" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">+91 92174 00163</a>
           </p>
         </section>
 
-        <DesignLinksGrid
-          seriesKey="primo"
-          title="Starter Designs for Dealers — Primo PVC"
-          subtitle="Every design has its own page with price and box packing. The full catalog is at /designs."
-        />
-
         {/* FAQ */}
-        <section className="max-w-4xl mx-auto px-4 sm:px-8 lg:px-12 py-16">
-          <h2 className="text-3xl font-black tracking-tight mb-10">Supplier Guide — Common Questions</h2>
-          <div className="space-y-4">
+        <section className="max-w-4xl mx-auto px-4 sm:px-8 lg:px-12 py-10 pb-16">
+          <h2 className="text-2xl sm:text-3xl font-black tracking-tight mb-6">Supplier Guide — Common Questions</h2>
+          <div className="space-y-3">
             {FAQS.map((f) => (
-              <details key={f.q} className="rounded-2xl bg-stone-900 border border-stone-800 p-6 group">
-                <summary className="font-bold cursor-pointer list-none flex justify-between gap-4">
+              <details key={f.q} className="rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-5 group shadow-sm">
+                <summary className="font-bold text-sm sm:text-base cursor-pointer list-none flex justify-between gap-4">
                   {f.q}
-                  <span className="text-amber-500 group-open:rotate-45 transition-transform">+</span>
+                  <span className="text-amber-600 dark:text-amber-500 group-open:rotate-45 transition-transform shrink-0">+</span>
                 </summary>
-                <p className="text-stone-300 leading-relaxed mt-3">{f.a}</p>
+                <p className="text-stone-600 dark:text-stone-300 text-sm leading-relaxed mt-3">{f.a}</p>
               </details>
             ))}
           </div>

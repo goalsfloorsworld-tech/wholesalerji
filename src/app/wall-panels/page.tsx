@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import Navbar from '@/components/Navbar';
 import WallPanelsExperience from '@/components/WallPanelsExperience';
 import WallPanelWholesaleSections from '@/components/WallPanelWholesaleSections';
-import DesignLinksGrid from '@/components/DesignLinksGrid';
+import DesignLinksGrid from '@/components/designs/DesignLinksGrid';
 
 export const metadata: Metadata = {
   title: 'Wall Panel Wholesale in India | PVC & Fluted Wall Panel Supplier | WholesalerJi',

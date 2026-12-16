@@ -234,8 +234,8 @@ export default function ProductShowcase({
       autoTimerRef.current = null;
     }
 
-    // Only auto-slide if section is actively in viewport, user is not hovering, and no modal is open!
-    if (!isInViewport || isHovered || isQuoteModalOpen || isAnyModalOpen) {
+    // Auto-slide whenever section is in viewport and no modal is open (does not pause on hover)
+    if (!isInViewport || isQuoteModalOpen || isAnyModalOpen) {
       return;
     }
 
@@ -243,7 +243,7 @@ export default function ProductShowcase({
       const next = (activeIndexRef.current + 1) % shades.length;
       changeShade(next);
     }, 4500);
-  }, [changeShade, shades.length, isInViewport, isHovered, isQuoteModalOpen, isAnyModalOpen]);
+  }, [changeShade, shades.length, isInViewport, isQuoteModalOpen, isAnyModalOpen]);
 
   useEffect(() => {
     resetTimer();
@@ -487,8 +487,6 @@ export default function ProductShowcase({
       <section
         ref={sectionRef}
         id={sectionId}
-        onMouseEnter={() => setIsHovered(true)}
-        onMouseLeave={() => setIsHovered(false)}
         className="w-full px-4 sm:px-8 lg:px-12 pt-10 pb-14 sm:pb-20 border-b border-stone-200 dark:border-stone-800/80 scroll-mt-16"
       >
         {/* Section Header */}
@@ -632,7 +630,7 @@ export default function ProductShowcase({
 
             {/* CTA Button */}
             <Link
-              href={`/designs/${activePanel.code.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}
+              href={`/wall-panels/${series}/design/${activePanel.code.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}
               className="w-full py-3.5 px-6 rounded-2xl bg-stone-900 dark:bg-white hover:bg-stone-800 dark:hover:bg-stone-100 text-white dark:text-stone-900 font-black text-sm uppercase tracking-wider flex items-center justify-center gap-2 transition-all shadow-lg"
             >
               <span>View in Detail</span>

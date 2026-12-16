@@ -1593,13 +1593,9 @@ export default function PrimoSeriesTemplate({
                     {item.letter}
                   </div>
 
-                  <h3 className="text-base font-bold text-white mb-1 tracking-tight">
+                  <h3 className="text-base font-bold text-white mb-3 tracking-tight">
                     {item.title}
                   </h3>
-
-                  <span className="text-[10px] font-mono text-amber-500 uppercase tracking-wider block mb-3">
-                    {item.tagline}
-                  </span>
 
                   <p className="text-xs text-stone-400 font-light leading-relaxed mt-auto">
                     {item.description}

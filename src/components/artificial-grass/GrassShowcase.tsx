@@ -417,7 +417,7 @@ export default function GrassShowcase({
             {/* Single Quote CTA Button */}
             <div className="pt-1">
               <Link
-                href={`/designs/${activeProduct.code.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}
+                href={`/artificial-grass/design/${activeProduct.code.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}
                 className={`w-full py-3.5 px-6 rounded-xl ${buttonGradient} font-bold text-xs sm:text-sm tracking-wide shadow-lg transition-all flex items-center justify-center gap-2 cursor-pointer group`}
               >
                 <span>View in Detail</span>

@@ -17,7 +17,7 @@ export default function DesignQuantityStepper({
   boxPieces: number;
   boxCoverageSqFt?: number;
 }) {
-  const [boxes, setBoxes] = useState(10);
+  const [boxes, setBoxes] = useState(50);
   const pieces = boxes * boxPieces;
   const total = pieces * pricePerPiece;
   const coverage = boxCoverageSqFt ? boxes * boxCoverageSqFt : undefined;
@@ -26,7 +26,7 @@ export default function DesignQuantityStepper({
     'w-11 h-[46px] inline-flex items-center justify-center text-xl text-stone-900 dark:text-stone-100 hover:text-amber-700 dark:hover:text-amber-400 transition-colors disabled:opacity-40';
 
   return (
-    <div className="flex flex-wrap items-center gap-x-[18px] gap-y-3 mt-7">
+    <div className="flex flex-wrap items-center justify-between sm:justify-start gap-x-[18px] gap-y-3 mt-7">
       <span className="text-[13px] font-semibold tracking-[0.08em] uppercase text-stone-500 dark:text-stone-400">
         Boxes
         <span className="block normal-case tracking-normal font-normal text-xs mt-0.5">
@@ -37,8 +37,8 @@ export default function DesignQuantityStepper({
         <button
           type="button"
           aria-label="One box less"
-          disabled={boxes <= 1}
-          onClick={() => setBoxes((b) => Math.max(1, b - 1))}
+          disabled={boxes <= 50}
+          onClick={() => setBoxes((b) => Math.max(50, b - 1))}
           className={buttonClass}
         >
           −
@@ -55,7 +55,7 @@ export default function DesignQuantityStepper({
           +
         </button>
       </div>
-      <p className="ml-auto text-right text-sm text-stone-500 dark:text-stone-400">
+      <p className="w-full sm:w-auto sm:ml-auto text-right text-sm text-stone-500 dark:text-stone-400">
         <strong className="block text-[19px] text-stone-900 dark:text-stone-100">
           ₹{total.toLocaleString('en-IN')}
         </strong>

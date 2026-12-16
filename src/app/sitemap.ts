@@ -12,7 +12,7 @@ import {
 import { ALL_ARTIFICIAL_GRASS } from '@/data/artificialGrassData';
 import { toAbsoluteImageUrl } from '@/lib/imageUtils';
 import type { PanelProduct } from '@/data/types';
-import { ALL_DESIGNS } from '@/data/designCatalog';
+import { ALL_DESIGNS } from '@/data/designs/designCatalog';
 
 try {
   dns.setDefaultResultOrder('ipv4first');
@@ -179,7 +179,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }));
 
   const designEntries: MetadataRoute.Sitemap = ALL_DESIGNS.map((d) => ({
-    url: `${baseUrl}/designs/${d.slug}`,
+    url: `${baseUrl}${d.href}`,
     lastModified: new Date('2026-12-16'),
     changeFrequency: 'monthly' as const,
     priority: 0.7,
