@@ -246,7 +246,7 @@ const TRADE_PERSONAS = [
     features: [
       '24 synchronized textures: Nordic Ash, Italian Travertine, Concrete, Deep Walnut.',
       'High-res PBR texture maps and CAD DWG profile files for SketchUp and 3ds Max.',
-      'Full 2.95m physical panel specimens dispatched to design studios in Gurugram & Delhi NCR.',
+      'Full 2.95m physical panel specimens dispatched to dealer and design studios across India.',
     ],
   },
   {
@@ -279,7 +279,7 @@ const TRADE_PERSONAS = [
       'Pure mill-direct trade pricing starting at ₹499/pc (MRP ₹990) for high dealer margins.',
       'We supply both direct dealers and regional distributors, with minimum order quantity (MOQ) options suited to showroom stocking and large-scale project supply.',
       'Compact 10-pc export cartons consume 70% less warehouse space than 8x4 sheets.',
-      'Same-day stock replenishment directly from Sector 34 Gurugram central warehouse.',
+      'Pan-India dispatch from the Nathupur warehouse, with GST invoice on every consignment.',
     ],
   },
   {
@@ -1133,7 +1133,7 @@ export default function PrimoSeriesTemplate({
 
             {/* Semantic SEO H1 for Search Engines */}
             <h1 className="sr-only">
-              PRIMO — 12-Inch Seamless Architectural PVC Wall Cladding Panels in Gurgaon &amp; Delhi NCR
+              PRIMO — 12-Inch Seamless Architectural PVC Wall Cladding Panels, Wholesale Across India
             </h1>
           </div>
         </div>
@@ -1998,7 +1998,7 @@ export default function PrimoSeriesTemplate({
               Dedicated Solutions for Trade & Industry Professionals
             </h2>
             <p className="mt-1 text-xs sm:text-sm text-stone-600 dark:text-stone-400 font-light max-w-2xl leading-relaxed">
-              Wholesale trade pricing, sample deliveries, and architectural assets tailored for every building stakeholder across Delhi NCR.
+              Wholesale trade pricing, sample deliveries, and architectural assets tailored for dealers, distributors, builders and contractors across India.
             </p>
           </div>
 
@@ -2102,7 +2102,7 @@ export default function PrimoSeriesTemplate({
                             </div>
                             <div className="mt-3 text-[11px] text-stone-500 dark:text-stone-400 border-t border-stone-100 dark:border-stone-800/80 pt-2.5 flex items-center gap-2">
                               <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse flex-shrink-0" />
-                              <span>Same-Day Stock Replenishment · Sector 34 Gurugram</span>
+                              <span>Pan-India Dispatch · Nathupur Warehouse</span>
                             </div>
                           </div>
 
@@ -2343,7 +2343,7 @@ export default function PrimoSeriesTemplate({
                 Architectural Wall Panel Collections
               </h2>
               <p className="text-xs sm:text-sm text-stone-500 dark:text-stone-400 font-light mt-0.5">
-                Explore sister series engineered for bespoke luxury interiors across Delhi NCR
+                Explore sister series engineered for dealer stock and projects across India
               </p>
             </div>
             <Link href="/wall-panels" className="text-xs font-mono font-bold text-amber-600 dark:text-amber-400 hover:underline flex items-center gap-1.5 flex-shrink-0">
@@ -2411,7 +2411,7 @@ export default function PrimoSeriesTemplate({
         <div className="max-w-4xl mx-auto">
           <FAQ
             title="Frequently Asked Questions — Primo Wall Panels"
-            description="Clear, factual answers regarding Primo pricing, damp wall installation, fire certifications, and wholesale supply in Gurgaon and across India."
+            description="Clear, factual answers regarding Primo pricing, damp wall installation, fire certifications, and pan-India wholesale supply."
             items={PRIMO_FAQS}
             className="w-full pt-0 pb-4 px-0 max-w-4xl mx-auto"
           />
@@ -2431,7 +2431,7 @@ export default function PrimoSeriesTemplate({
               Ready to Specify Primo?
             </h2>
             <p className="text-xs sm:text-sm text-stone-600 dark:text-stone-400 font-light leading-relaxed max-w-xl mx-auto">
-              Request factory wholesale pricing, physical swatch deliveries in Gurgaon & Delhi NCR, or instant bill-of-quantities calculation for your project.
+              Request factory wholesale pricing, physical swatch delivery anywhere in India, or instant bill-of-quantities calculation for your project.
             </p>
           </div>
 
@@ -2457,7 +2457,7 @@ export default function PrimoSeriesTemplate({
         onClose={() => setIsInquiryModalOpen(false)}
         title="Get Quote"
         subtitle={`Connect directly for ${selectedPanel.code} (${selectedPanel.name}) wholesale rates.`}
-        whatsappMessage={`Hi WholesalerJi, I want to inquire about Primo Wall Panels (${selectedPanel.code} - ${selectedPanel.name}) wholesale rates and delivery in Gurgaon/Delhi NCR.`}
+        whatsappMessage={`Hi WholesalerJi, I want to inquire about Primo Wall Panels (${selectedPanel.code} - ${selectedPanel.name}) wholesale rates and pan-India delivery. My city is `}
         analyticsSource="primo-inquiry-modal"
         panelCode={selectedPanel.code}
         onOpenForm={() => {

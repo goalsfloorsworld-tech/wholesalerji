@@ -15,6 +15,14 @@ export const metadata: Metadata = {
       'Wholesale wall panels, SPC flooring and artificial grass for dealers and distributors across India. Price, MOQ, dispatch and the dealer process on one page.',
     url: 'https://wholesalerji.com/wall-panel-supplier-india',
     type: 'website',
+    images: [
+      {
+        url: 'https://wholesalerji.com/images/dcezlxt8r/f_auto,q_auto/v1776780203/Primo_GF-301_Pvc_Panel_Goals_Floors.png',
+        width: 1200,
+        height: 630,
+        alt: 'WholesalerJi Wall Panel Wholesale Supplier in India',
+      },
+    ],
   },
 };
 
@@ -70,9 +78,20 @@ export default function WallPanelSupplierIndiaPage() {
     })),
   };
 
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://wholesalerji.com' },
+      { '@type': 'ListItem', position: 2, name: 'Wall Panels Wholesale', item: 'https://wholesalerji.com/wall-panels' },
+      { '@type': 'ListItem', position: 3, name: 'Wall Panel Supplier in India', item: 'https://wholesalerji.com/wall-panel-supplier-india' },
+    ],
+  };
+
   return (
     <div className="min-h-screen bg-stone-50 dark:bg-stone-950 text-stone-900 dark:text-stone-100 flex flex-col selection:bg-amber-500 selection:text-stone-950 transition-colors">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <Navbar currentPath="/wall-panel-supplier-india" />
       <main className="flex-1">
         <section className="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12 pt-24 sm:pt-28 pb-10">

@@ -109,11 +109,24 @@ export default async function WallPanelsPage({ searchParams }: WallPanelsPagePro
     }
   };
 
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://wholesalerji.com' },
+      { '@type': 'ListItem', position: 2, name: 'Wall Panels Wholesale', item: 'https://wholesalerji.com/wall-panels' },
+    ],
+  };
+
   return (
     <div className="min-h-screen bg-stone-950 text-stone-100 flex flex-col justify-between selection:bg-amber-500 selection:text-stone-950">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       
       {/* Global Navbar with Cursor-Hover Mega Menu */}

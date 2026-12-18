@@ -46,6 +46,12 @@ const nextConfig: NextConfig = {
         destination: '/wall-panels/elite-fluted',
         permanent: true,
       },
+      {
+        // Old top-traffic blog slug (baseline: 10 clicks) now lives under this slug.
+        source: '/blog/spc-vs-laminate-flooring-durability',
+        destination: '/blog/spc-vs-laminate-flooring-india',
+        permanent: true,
+      },
     ];
   },
   images: {
