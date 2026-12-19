@@ -724,8 +724,8 @@ export const PRIMO_WALL_PANELS: PanelProduct[] = [
 export const PRIMO_FAQS: FAQItem[] = [
   {
     id: 'primo-1',
-    question: 'What is the wholesale price of Primo PVC wall panels in Gurgaon?',
-    answer: 'The wholesale rate for Primo PVC wall panels starts at ₹499 per piece for the standard 12-inch wide seamless panels. This direct factory pricing allows contractors and builders in Gurgaon to save significantly compared to market stores. As the manufacturer, we offer bulk pricing tiers for distributors, dealers, and large project orders across India.'
+    question: 'What is the wholesale price of Primo PVC wall panels in India?',
+    answer: 'The wholesale rate for Primo PVC wall panels starts at ₹499 per piece for the standard 12-inch wide seamless panels. This direct factory pricing allows contractors and builders across India to save significantly compared to market stores. The minimum order is 50 boxes, with bulk pricing tiers for distributors, dealers, and large project orders with pan-India dispatch.'
   },
   {
     id: 'primo-2',
@@ -734,7 +734,7 @@ export const PRIMO_FAQS: FAQItem[] = [
   },
   {
     id: 'primo-3',
-    question: 'What is the cost of wall paneling per sq ft in Delhi NCR?',
+    question: 'What is the cost of wall paneling per sq ft in India?',
     answer: 'The material cost for Primo flat panels translates to approximately ₹52 per square foot. Installation labor and framework (if required for highly uneven walls) usually add ₹15-20 per sq ft.'
   },
   {
@@ -769,8 +769,8 @@ export const PRIMO_FAQS: FAQItem[] = [
   },
   {
     id: 'primo-10',
-    question: 'Do you provide wall panel installation services in Gurugram and Delhi?',
-    answer: 'WholesalerJi is primarily a B2B manufacturer and distributor. While we supply the material at factory rates, we have a vast network of verified, experienced installation contractors across Gurgaon, Delhi, and Noida that we can recommend for your project.'
+    question: 'Do you provide wall panel installation services in India?',
+    answer: 'WholesalerJi is primarily a B2B manufacturer and distributor. While we supply the material at factory rates, we can recommend verified, experienced installation contractors in major cities across India for your project.'
   }
 ];
 

@@ -137,6 +137,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ],
   };
 
+  // Update this date whenever site pages change, so Google recrawls changed pages.
+  const siteLastModified = new Date('2026-12-19');
+
   const staticRoutes = [
     '',
     '/about',
@@ -157,7 +160,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const staticEntries: MetadataRoute.Sitemap = staticRoutes.map((route) => ({
     url: `${baseUrl}${route}`,
-    lastModified: new Date('2026-12-15'),
+    lastModified: siteLastModified,
     changeFrequency:
       route === '' ||
       route === '/wall-panels' ||
@@ -180,7 +183,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const designEntries: MetadataRoute.Sitemap = ALL_DESIGNS.map((d) => ({
     url: `${baseUrl}${d.href}`,
-    lastModified: new Date('2026-12-16'),
+    lastModified: siteLastModified,
     changeFrequency: 'monthly' as const,
     priority: 0.7,
     images: [d.installedImage, d.image]

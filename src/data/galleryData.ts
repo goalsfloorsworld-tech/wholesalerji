@@ -24,7 +24,7 @@ export interface GalleryImageItem {
 // ─────────────────────────────────────────────────────────────
 // 1. PRIMO PANELS (24 installed room images)
 // Mapped 1-to-1 to PRIMO_WALL_PANELS with individualized alt text
-// & unique popup descriptions tailored for Gurgaon & Delhi NCR SEO
+// & unique popup descriptions with pan-India wholesale signals
 // ─────────────────────────────────────────────────────────────
 const primoGalleryItems: GalleryImageItem[] = PRIMO_ROOM_SCENES.map((url, idx) => {
   const panel = PRIMO_WALL_PANELS.find((p) => p.installedImage === url) || PRIMO_WALL_PANELS[idx % PRIMO_WALL_PANELS.length];
@@ -33,17 +33,17 @@ const primoGalleryItems: GalleryImageItem[] = PRIMO_ROOM_SCENES.map((url, idx) =
   const finish = panel.finishType;
 
   const locationSignals = [
-    'in modern Gurgaon apartment',
-    'in Delhi NCR residence',
-    'installed by Gurgaon contractor',
-    'for Delhi NCR interior renovation',
-    'supplied wholesale across Gurgaon Haryana',
-    'in luxury Gurgaon home interior',
+    'in a modern apartment in India',
+    'for a dealer project in India',
+    'installed by a contractor in India',
+    'for interior renovation projects across India',
+    'supplied wholesale across India',
+    'in a luxury home interior in India',
   ];
   const loc = locationSignals[idx % locationSignals.length];
   const altText = `Primo ${code} ${color} ${finish} PVC wall panel installation ${loc}`;
 
-  const popupDescription = `The Primo ${code} panel features an authentic ${color.toLowerCase()} finish engineered with a ${finish.toLowerCase()} texture. Installed with a seamless tongue-and-groove joint profile across 300mm wide boards, it provides complete moisture and seelan immunity for bedrooms, hallways, and living spaces across Gurgaon and Delhi NCR.`;
+  const popupDescription = `The Primo ${code} panel features an authentic ${color.toLowerCase()} finish engineered with a ${finish.toLowerCase()} texture. Installed with a seamless tongue-and-groove joint profile across 300mm wide boards, it provides complete moisture and seelan immunity for bedrooms, hallways, and living spaces across India. Supplied wholesale to dealers, distributors, builders and contractors.`;
 
   return {
     id: `primo-${code.toLowerCase()}`,
@@ -66,7 +66,7 @@ const primoGalleryItems: GalleryImageItem[] = PRIMO_ROOM_SCENES.map((url, idx) =
 // ─────────────────────────────────────────────────────────────
 // 2. ELITE PANELS (12 installed room images)
 // Mapped 1-to-1 to ELITE_WALL_PANELS with individualized alt text
-// & unique popup descriptions for Italian UV marble & metallic finishes
+// & unique popup descriptions for marble-look PVC & metallic finishes
 // ─────────────────────────────────────────────────────────────
 const eliteGalleryItems: GalleryImageItem[] = ELITE_ROOM_SCENES.map((url, idx) => {
   const panel = ELITE_WALL_PANELS.find((p) => p.installedImage === url) || ELITE_WALL_PANELS[idx % ELITE_WALL_PANELS.length];
@@ -75,29 +75,29 @@ const eliteGalleryItems: GalleryImageItem[] = ELITE_ROOM_SCENES.map((url, idx) =
   const finish = panel.finishType;
   const materialType =
     finish === 'Metallic'
-      ? 'Metallic UV PVC Sheet'
+      ? 'Metallic PVC Panel'
       : finish === 'Fabric Weave'
       ? 'Textured Fabric Weave PVC'
-      : 'High-Gloss Italian UV Marble Sheet';
+      : 'Marble-Look PVC Panel';
 
   const locationSignals = [
-    'in luxury Gurgaon villa',
-    'in Delhi NCR executive drawing room',
-    'in modern Gurgaon dining hall',
-    'installed in premium Delhi NCR penthouse',
-    'for corporate lobby feature wall in Gurgaon',
-    'wholesale supplier in Nathupur Gurugram',
+    'in a luxury villa in India',
+    'in an executive drawing room in India',
+    'in a modern dining hall in India',
+    'installed in a premium penthouse in India',
+    'for a corporate lobby feature wall in India',
+    'supplied wholesale across India',
   ];
   const loc = locationSignals[idx % locationSignals.length];
   const altText = `Elite ${code} ${color} ${materialType} wall panel installed ${loc}`;
 
-  const popupDescription = `Elite ${code} showcases high-gloss specular clarity replicating ${color} with multi-coat UV acrylic curing. Offering mirror reflectance with zero stone weight or grout maintenance, this 300mm interlocking panel is designed for dining backdrops, TV consoles, and master suites throughout Gurgaon, Haryana and Delhi NCR.`;
+  const popupDescription = `Elite ${code} showcases high-gloss specular clarity replicating ${color} with a high-gloss marble-look finish. Offering mirror reflectance with zero stone weight or grout maintenance, this 300mm interlocking panel is designed for dining backdrops, TV consoles, and master suites across India. Supplied wholesale to dealers, distributors, builders and contractors.`;
 
   return {
     id: `elite-${code.toLowerCase()}-${idx}`,
     imageUrl: url,
     collection: 'elite',
-    collectionLabel: 'Elite Series (High-Gloss UV Marble)',
+    collectionLabel: 'Elite Series (Marble-Look PVC)',
     displayLabel: `Elite ${code}`,
     parentPath: '/wall-panels/elite',
     parentLabel: 'View full Elite collection →',
@@ -114,7 +114,7 @@ const eliteGalleryItems: GalleryImageItem[] = ELITE_ROOM_SCENES.map((url, idx) =
 // ─────────────────────────────────────────────────────────────
 // 3. PRIMO FLUTED PANELS (13 installed room images)
 // Mapped 1-to-1 to PRIMO_FLUTED_WALL_PANELS with verified room contexts
-// & Gurgaon/NCR location signals
+// & pan-India wholesale signals
 // ─────────────────────────────────────────────────────────────
 const primoFlutedGalleryItems: GalleryImageItem[] = PRIMO_FLUTED_ROOM_SCENES.map((url, idx) => {
   const panel = PRIMO_FLUTED_WALL_PANELS.find((p) => p.installedImage === url) || PRIMO_FLUTED_WALL_PANELS[idx % PRIMO_FLUTED_WALL_PANELS.length];
@@ -123,11 +123,10 @@ const primoFlutedGalleryItems: GalleryImageItem[] = PRIMO_FLUTED_ROOM_SCENES.map
   const finish = panel.finishType;
 
   const baseAlt = panel.installedImageAlt || `Primo Fluted ${code} ${color} 9mm architectural fluted louver panel`;
-  const altText = baseAlt.includes('Gurgaon') || baseAlt.includes('Delhi')
-    ? baseAlt
-    : `${baseAlt} — Gurgaon Delhi NCR supplier`;
+  const cleanAlt = baseAlt.replace(/\s*[—-]?\s*(Gurgaon|Delhi NCR|Delhi)[^—-]*$/i, '').trim();
+  const altText = `${cleanAlt} — wholesale supplier in India`;
 
-  const popupDescription = `The Primo Fluted ${code} in ${color} delivers deep 9mm architectural shadow grooves that create elegant vertical rhythm and acoustic scattering. Manufactured with extruded high-density wood-polymer composite matrix, it is completely termite and dampness proof, ideal for bedhead feature walls and TV consoles across Gurgaon and Delhi NCR.`;
+  const popupDescription = `The Primo Fluted ${code} in ${color} delivers deep 9mm architectural shadow grooves that create elegant vertical rhythm and acoustic scattering. Manufactured with extruded high-density wood-polymer composite matrix, it is completely termite and dampness proof, ideal for bedhead feature walls and TV consoles across India. Supplied wholesale to dealers, distributors, builders and contractors.`;
 
   return {
     id: `primo-fluted-${code.toLowerCase()}`,
