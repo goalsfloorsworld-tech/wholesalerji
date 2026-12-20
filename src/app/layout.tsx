@@ -4,7 +4,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Wholesale Wall Panels, Artificial Grass & SPC Flooring | Manufacturer & Supplier India | WholesalerJi",
-  description: "Direct manufacturer and wholesale supplier of architectural wall panels, designer artificial grass, and rigid core SPC flooring across India. Mill-direct pricing, certified specs, and pan-India project dispatch for contractors, dealers, architects, and builders.",
+  description: "Direct manufacturer and wholesale supplier of wall panels from ₹499/piece (MOQ 50 boxes), designer artificial grass and SPC flooring across India. Mill-direct pricing and pan-India dispatch for dealers, distributors, contractors, architects and builders.",
   metadataBase: new URL("https://wholesalerji.com"),
   alternates: {
     canonical: 'https://wholesalerji.com',
@@ -115,6 +115,12 @@ export default function RootLayout({
                 "@type": "Country",
                 "name": "India"
               },
+              "sameAs": [
+                "https://www.exportersindia.com/wholesalerji/",
+                "https://www.crunchbase.com/organization/wholesalerji",
+                "https://www.pinterest.com/wholesalerjimarketing/",
+                "https://www.facebook.com/profile.php?id=61596364530640"
+              ],
               "knowsAbout": [
                 "Wall Panels in India",
                 "Wall Panel Manufacturer in India",
@@ -123,6 +129,20 @@ export default function RootLayout({
                 "SPC Flooring Manufacturer in India",
                 "Stone Plastic Composite Rigid Core Flooring"
               ]
+            })
+          }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "WebSite",
+              "@id": "https://wholesalerji.com/#website",
+              "name": "WholesalerJi",
+              "url": "https://wholesalerji.com",
+              "publisher": { "@id": "https://wholesalerji.com/#organization" },
+              "inLanguage": "en-IN"
             })
           }}
         />

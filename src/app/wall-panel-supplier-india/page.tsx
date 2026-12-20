@@ -6,7 +6,7 @@ import Navbar from '@/components/Navbar';
 export const metadata: Metadata = {
   title: 'Wall Panel Supplier in India — Wholesale Dealer & Distributor Guide | WholesalerJi',
   description:
-    'WholesalerJi is a wall panel wholesale supplier in India for dealers, distributors, builders, contractors and architects. PVC wall panels ₹499/piece, marble-look PVC ₹549, fluted WPC ₹599, SPC flooring and artificial grass with GST invoice and pan-India dispatch.',
+    'WholesalerJi is a wall panel wholesale supplier in India for dealers, distributors, builders, contractors and architects. PVC wall panels ₹499/piece, marble-look PVC ₹549, fluted WPC ₹599, MOQ 50 boxes, SPC flooring and artificial grass with GST invoice and pan-India dispatch.',
   alternates: { canonical: 'https://wholesalerji.com/wall-panel-supplier-india' },
   robots: { index: true, follow: true },
   openGraph: {

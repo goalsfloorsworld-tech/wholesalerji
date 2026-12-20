@@ -7,7 +7,7 @@ import { ALL_DESIGNS } from '@/data/designs/designCatalog';
 export const metadata: Metadata = {
   title: 'All Wholesale Designs — Wall Panels, SPC Flooring & Artificial Grass | WholesalerJi',
   description:
-    'Browse every WholesalerJi wholesale design with price and design code: Primo PVC, Elite marble-look PVC, fluted WPC, contour panels, SPC flooring and artificial grass. Bulk supply for dealers, builders, contractors and architects across India.',
+    'Browse every WholesalerJi wholesale design with price and design code: Primo PVC ₹499/piece, Elite marble-look PVC ₹549, fluted WPC ₹599, contour, SPC and artificial grass. MOQ 50 boxes on wall panels, bulk supply across India.',
   alternates: { canonical: 'https://wholesalerji.com/designs' },
   robots: { index: true, follow: true },
 };

@@ -313,7 +313,7 @@ export default function SpcFlooringPage() {
         <div className="absolute inset-0 pointer-events-none select-none z-0 opacity-20 dark:opacity-15">
           <Image
             src="/assets/home-image.jpg"
-            alt="SPC Flooring architectural texture"
+            alt="SPC flooring wholesale in India — rigid core plank texture"
             fill
             priority
             sizes="100vw"

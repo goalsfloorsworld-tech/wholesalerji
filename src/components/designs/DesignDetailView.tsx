@@ -13,7 +13,8 @@ import DesignCard from '@/components/designs/DesignCard';
 
 export function buildDesignMetadata(design: DesignEntry): Metadata {
   const title = `${design.name} (${design.code}) ${design.materialLabel} Wholesale Price ₹${design.price}/${design.priceUnit} | WholesalerJi`;
-  const description = `${design.name} ${design.code} — ${design.materialLabel.toLowerCase()} at wholesale price ₹${design.price} per ${design.priceUnit}. ${design.boxInfo}. Bulk supply for dealers, builders, contractors and architects with pan-India dispatch from WholesalerJi.`;
+  const moqNote = design.parentHref.startsWith('/wall-panels/') ? ' MOQ 50 boxes, mixed designs allowed.' : '';
+  const description = `${design.name} ${design.code} — ${design.materialLabel.toLowerCase()} at wholesale price ₹${design.price} per ${design.priceUnit}. ${design.boxInfo}.${moqNote} Bulk supply for dealers, builders, contractors and architects with pan-India dispatch from WholesalerJi.`;
   const url = `https://wholesalerji.com${design.href}`;
   const image = design.installedImage || design.image;
 
@@ -80,6 +81,35 @@ export default function DesignDetailView({ design }: { design: DesignEntry }) {
     { name: design.code, href: design.href },
   ];
 
+  const designFaqs = [
+    {
+      question: `What is the wholesale price of ${design.name} (${design.code})?`,
+      answer: `${design.name} (${design.code}) is priced at ₹${design.price} per ${design.priceUnit} at wholesale rates. ${design.boxInfo}. GST invoice is provided on every order, with pan-India dispatch for dealers, distributors, builders, contractors and architects.`,
+    },
+    {
+      question: `What is the minimum order quantity for ${design.code}?`,
+      answer: `${design.moqInfo} Share design code ${design.code} and your city on WhatsApp at +91 92174 00163 to confirm the box-wise rate and dispatch time.`,
+    },
+    {
+      question: `What material is ${design.name} (${design.code})?`,
+      answer: `${design.code} is part of the ${design.seriesLabel} range and is a ${design.materialLabel.toLowerCase()}. Full specifications, packing and coverage for this design are listed in the specifications section on this page.`,
+    },
+    {
+      question: `How do dealers and contractors order ${design.code} in bulk?`,
+      answer: `Send design code ${design.code} and your city on WhatsApp at +91 92174 00163, or use the Get Wholesale Quote button on this page. WholesalerJi confirms the wholesale rate, MOQ and dispatch time, and supplies across India from Pro No 143, Village Nathupur, Aswar Mohalla, Gurugram, Haryana 122002.`,
+    },
+  ];
+
+  const faqSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: designFaqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.question,
+      acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+    })),
+  };
+
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
@@ -95,6 +125,7 @@ export default function DesignDetailView({ design }: { design: DesignEntry }) {
     <div className="min-h-screen bg-stone-50 dark:bg-stone-950 text-stone-900 dark:text-stone-100 flex flex-col overflow-x-clip selection:bg-amber-500 selection:text-stone-950">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <Navbar currentPath={design.parentHref} />
 
       <main className="flex-1 w-full min-w-0">
@@ -282,6 +313,41 @@ export default function DesignDetailView({ design }: { design: DesignEntry }) {
                   <dd className="font-semibold text-right min-w-0 max-w-[58%]">WhatsApp +91 92174 00163</dd>
                 </div>
               </dl>
+            </div>
+          </section>
+
+          {/* Visible FAQ — text matches the FAQPage schema above */}
+          <section className="pb-16">
+            <div className="border-t border-stone-200 dark:border-stone-800 pt-12">
+              <h2 className="font-bold tracking-[-0.01em] text-[clamp(24px,2.5vw,34px)] leading-[1.15]">
+                Frequently Asked Questions — {design.code}
+              </h2>
+              <div className="mt-6 border-t border-stone-200 dark:border-stone-800">
+                {designFaqs.map((faq) => (
+                  <div key={faq.question} className="border-b border-stone-200 dark:border-stone-800 py-5">
+                    <h3 className="text-base sm:text-lg font-semibold text-stone-900 dark:text-stone-100">
+                      {faq.question}
+                    </h3>
+                    <p className="mt-2 text-sm sm:text-base text-stone-600 dark:text-stone-300 font-light leading-relaxed max-w-3xl">
+                      {faq.answer}
+                    </p>
+                  </div>
+                ))}
+              </div>
+              <p className="mt-6 text-sm text-stone-600 dark:text-stone-300">
+                More from this range:{' '}
+                <Link href={design.parentHref} className="font-semibold text-amber-700 dark:text-amber-400 hover:underline underline-offset-[3px]">
+                  {design.parentLabel}
+                </Link>
+                {' · '}
+                <Link href="/designs" className="font-semibold text-amber-700 dark:text-amber-400 hover:underline underline-offset-[3px]">
+                  All Wholesale Designs
+                </Link>
+                {' · '}
+                <Link href="/wall-panel-supplier-india" className="font-semibold text-amber-700 dark:text-amber-400 hover:underline underline-offset-[3px]">
+                  Wall Panel Supplier in India
+                </Link>
+              </p>
             </div>
           </section>
 

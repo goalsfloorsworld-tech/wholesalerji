@@ -8,7 +8,7 @@ import DesignLinksGrid from '@/components/designs/DesignLinksGrid';
 export const metadata: Metadata = {
   title: 'Wall Panel Wholesale in India | PVC & Fluted Wall Panel Supplier | WholesalerJi',
   description:
-    'Wall panel wholesale supplier in India for dealers, distributors, builders and contractors. Primo PVC, Elite marble-look PVC, Primo/Elite fluted WPC and contour wall panels at factory wholesale rates from ₹499/piece, with pan-India dispatch.',
+    'Wall panel wholesale supplier in India for dealers, distributors, builders and contractors. Primo PVC, Elite marble-look PVC, Primo/Elite fluted WPC and contour wall panels at factory wholesale rates from ₹499/piece, MOQ 50 boxes with mixed designs allowed, pan-India dispatch.',
   alternates: {
     canonical: 'https://wholesalerji.com/wall-panels',
   },

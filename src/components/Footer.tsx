@@ -551,49 +551,49 @@ export default function Footer() {
                 <li>
                   <Link href="/wall-panels/primo" className="text-stone-400 hover:text-amber-400 transition-colors inline-flex items-center gap-2 group">
                     <span className="w-1.5 h-1.5 rounded-full bg-stone-700 group-hover:bg-amber-500 transition-colors" />
-                    Primo Panels
+                    Primo PVC Wall Panels Wholesale
                   </Link>
                 </li>
                 <li>
                   <Link href="/wall-panels/elite" className="text-stone-400 hover:text-amber-400 transition-colors inline-flex items-center gap-2 group">
                     <span className="w-1.5 h-1.5 rounded-full bg-stone-700 group-hover:bg-amber-500 transition-colors" />
-                    Elite PVC Panels
+                    Elite Marble-Look PVC Panels Wholesale
                   </Link>
                 </li>
                 <li>
                   <Link href="/wall-panels/primo-fluted" className="text-stone-400 hover:text-amber-400 transition-colors inline-flex items-center gap-2 group">
                     <span className="w-1.5 h-1.5 rounded-full bg-stone-700 group-hover:bg-amber-500 transition-colors" />
-                    Primo Fluted Panels
+                    Primo Fluted WPC Panels Wholesale
                   </Link>
                 </li>
                 <li>
                   <Link href="/wall-panels/elite-fluted" className="text-stone-400 hover:text-amber-400 transition-colors inline-flex items-center gap-2 group">
                     <span className="w-1.5 h-1.5 rounded-full bg-stone-700 group-hover:bg-amber-500 transition-colors" />
-                    Elite Fluted Panels
+                    Elite Fluted WPC Panels Wholesale
                   </Link>
                 </li>
                 <li>
                   <Link href="/artificial-grass" className="text-stone-400 hover:text-amber-400 transition-colors inline-flex items-center gap-2 group">
                     <span className="w-1.5 h-1.5 rounded-full bg-stone-700 group-hover:bg-amber-500 transition-colors" />
-                    Artificial Grass
+                    Artificial Grass Wholesale
                   </Link>
                 </li>
                 <li>
                   <Link href="/wall-panels" className="text-stone-400 hover:text-amber-400 transition-colors inline-flex items-center gap-2 group">
                     <span className="w-1.5 h-1.5 rounded-full bg-stone-700 group-hover:bg-amber-500 transition-colors" />
-                    Wall Panels
+                    Wall Panels Wholesale in India
                   </Link>
                 </li>
                 <li>
                   <Link href="/spc-flooring" className="text-stone-400 hover:text-amber-400 transition-colors inline-flex items-center gap-2 group">
                     <span className="w-1.5 h-1.5 rounded-full bg-stone-700 group-hover:bg-amber-500 transition-colors" />
-                    SPC Flooring
+                    SPC Flooring Wholesale
                   </Link>
                 </li>
                 <li>
                   <Link href="/wall-panels/contour" className="text-stone-400 hover:text-amber-400 transition-colors inline-flex items-center gap-2 group">
                     <span className="w-1.5 h-1.5 rounded-full bg-stone-700 group-hover:bg-amber-500 transition-colors" />
-                    Contour Panels
+                    Contour Wall Panels Wholesale
                   </Link>
                 </li>
               </ul>

@@ -385,7 +385,7 @@ export default function Home() {
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <OptimizedImage
                           src={child.img}
-                          alt={child.id}
+                          alt={`${child.id} ${cat.title} wholesale design, supply across India`}
                           transformations="w_400,h_600,c_fill,q_auto,f_auto"
                           className={`w-full h-full ${i === 3 ? 'object-fill' : 'object-cover'} transition-transform duration-500 group-hover/child:scale-105`}
                           containerClassName="w-full h-full"
@@ -415,7 +415,7 @@ export default function Home() {
                     <div className="absolute inset-0 bg-gradient-to-t from-stone-900/90 via-stone-900/30 to-transparent z-10" />
                     <Image
                       src={cat.image}
-                      alt={cat.title}
+                      alt={`${cat.title} wholesale collection in India`}
                       fill
                       sizes="(max-width: 768px) 100vw, 256px"
                       className={`${i === 3 ? 'object-fill' : 'object-cover'} transition-transform duration-700 ${isHovered ? 'scale-110' : ''}`}
@@ -489,7 +489,7 @@ export default function Home() {
                 <div className="relative aspect-[4/3] w-full overflow-hidden bg-stone-100 dark:bg-stone-950">
                   <Image
                     src={card.img}
-                    alt={card.title}
+                    alt={`${card.title} (${card.category}) wholesale wall panel installed`}
                     fill
                     sizes="(max-width: 768px) 85vw, 320px"
                     className="object-cover group-hover:scale-110 transition-transform duration-700 ease-out"

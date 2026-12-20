@@ -48,7 +48,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (materialSlug === 'primo') {
     return {
       title: 'Primo PVC Wall Panels Wholesale India | Wholesale Price 12" | WholesalerJi',
-      description: 'Primo PVC wall panels wholesale across India at factory rates for dealers, distributors and contractors (₹499/pc). 100% waterproof virgin polymer, Class B1 fire retardant for projects & contractors.',
+      description: 'Primo PVC wall panels wholesale across India at factory rates for dealers, distributors and contractors (₹499/pc, MOQ 50 boxes). 100% waterproof virgin polymer, Class B1 fire retardant for projects & contractors.',
       alternates: {
         canonical: 'https://wholesalerji.com/wall-panels/primo',
       },
@@ -72,7 +72,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const ogImage = 'https://wholesalerji.com/images/def2qsxjg/f_auto,q_auto/v1790908763/GF-401_installed_image_in_hall.png';
     return {
       title: 'Elite Marble-Look PVC Wall Panels Wholesale India | Wholesale Price 12" | WholesalerJi',
-      description: 'Elite marble-look PVC wall panels wholesale across India at factory rates for dealers, distributors and contractors (₹549/pc). Italian Statuario & metallic 5mm sheets for luxury interiors.',
+      description: 'Elite marble-look PVC wall panels wholesale across India at factory rates for dealers, distributors and contractors (₹549/pc, MOQ 50 boxes). Italian Statuario & metallic 5mm sheets for luxury interiors.',
       alternates: {
         canonical: 'https://wholesalerji.com/wall-panels/elite',
       },
@@ -107,7 +107,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const ogImage = 'https://wholesalerji.com/images/def2qsxjg/f_auto,q_auto/v1790929848/FP-708_installed_image_in_office.png';
     return {
       title: 'Primo Fluted Wall Panels Wholesale India | Wholesale Price 9mm Louvers | WholesalerJi',
-      description: 'Primo fluted wall panels wholesale across India at factory rates for dealers, distributors and contractors (₹599/pc). 13 wood louvers, 100% waterproof, acoustic sound diffusing & Class B1 fire rated.',
+      description: 'Primo fluted wall panels wholesale across India at factory rates for dealers, distributors and contractors (₹599/pc, MOQ 50 boxes). 13 wood louvers, 100% waterproof, acoustic sound diffusing & Class B1 fire rated.',
       alternates: {
         canonical: 'https://wholesalerji.com/wall-panels/primo-fluted',
       },
@@ -142,7 +142,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const ogImage = 'https://wholesalerji.com/images/def2qsxjg/f_auto,q_auto/v1790929841/FP-702_installed_image_in_room.jpg';
     return {
       title: 'Elite Fluted Wall Panels Wholesale India | 9mm Louvers Wholesale Price | WholesalerJi',
-      description: 'Buy Elite Fluted Wall Panels across India with pan-India dispatch at direct factory wholesale rates (₹599/pc). 9mm architectural WPC louvers, 100% waterproof, 9.68ft height.',
+      description: 'Buy Elite Fluted Wall Panels across India with pan-India dispatch at direct factory wholesale rates (₹599/pc, MOQ 50 boxes). 9mm architectural WPC louvers, 100% waterproof, 9.68ft height.',
       alternates: {
         canonical: 'https://wholesalerji.com/wall-panels/elite-fluted',
       },
@@ -177,7 +177,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const ogImage = 'https://wholesalerji.com/images/dcezlxt8r/f_auto,q_auto/v1796216562/contour-windsor-oak-installed.jpg';
     return {
       title: 'Contour Wall Panels India | 25mm Curved CPC Panels Price & Wholesale | WholesalerJi',
-      description: 'Buy Contour Wall Panels (25mm Curved CPC) across India at factory wholesale rates (CS ₹600, CM ₹1,200, CL ₹1,800). Ideal for TV units, living rooms, ceilings & hotel lobbies. 6 finishes, 100% waterproof, 15-year warranty.',
+      description: 'Buy Contour Wall Panels (25mm Curved CPC) across India at factory wholesale rates (CS ₹600, CM ₹1,200, CL ₹1,800, MOQ 50 boxes). Ideal for TV units, living rooms, ceilings & hotel lobbies. 6 finishes, 100% waterproof, 15-year warranty.',
       keywords: [
         'contour panel',
         'contour wall panels',
