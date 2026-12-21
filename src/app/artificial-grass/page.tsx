@@ -11,7 +11,15 @@ import { toAbsoluteImageUrl } from '@/lib/imageUtils';
 export const metadata: Metadata = {
   title: 'Artificial Grass Wholesale in India | Price ₹45/sq.ft, Supplier & Designer Turf | WholesalerJi',
   description:
-    'Direct manufacturer of artificial grass & designer turf in India at factory wholesale rates (₹45–₹110/sq.ft). 25mm to 50mm landscape turf & Hexa, Wave, Leaf patterns. UV50+ heat tested, double backing, express pan-India bulk dispatch.',
+    'Artificial grass wholesale in India at factory rates ₹45–₹110/sq.ft (designer Hexa, Green Leaf, Wave, Zentra ₹95/sq.ft). MOQ 1 master roll (539 sq.ft). 25mm–50mm turf, UV50+ tested, pan-India dispatch for dealers & contractors.',
+  keywords: [
+    'artificial grass wholesale',
+    'artificial grass price',
+    'artificial grass supplier in india',
+    'designer artificial grass wholesale',
+    'artificial grass manufacturer in india',
+    'balcony artificial grass wholesale',
+  ],
   alternates: {
     canonical: 'https://wholesalerji.com/artificial-grass',
   },
@@ -29,7 +37,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Artificial Grass in India | Manufacturer & Wholesale Turf Supplier | WholesalerJi',
     description:
-      'Direct mill wholesale supply of synthetic landscape turf & designer artificial grass in India. 25mm–50mm pile heights, double backing, UV50+ heat resistance, pan-India project dispatch.',
+      'Artificial grass wholesale supplier in India — ₹45–₹110/sq.ft, designer patterns ₹95/sq.ft, MOQ 1 master roll (539 sq.ft). 25mm–50mm, pan-India dispatch.',
     url: 'https://wholesalerji.com/artificial-grass',
     type: 'website',
     images: [
@@ -45,7 +53,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Artificial Grass in India | Wholesale Turf Manufacturer | WholesalerJi',
     description:
-      'Buy wholesale artificial grass and designer turf in India at ₹45–₹110/sq.ft. Ready stock for balconies, rooftop terraces & commercial projects nationwide.',
+      'Artificial grass wholesale in India at ₹45–₹110/sq.ft, MOQ 1 master roll (539 sq.ft). Designer Hexa, Green Leaf, Wave & Zentra patterns for dealers and contractors.',
     images: ['https://wholesalerji.com/images/dcezlxt8r/f_auto,q_auto/v1787308036/35mm_Artificial_Grass.png'],
   },
 };
