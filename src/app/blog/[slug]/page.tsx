@@ -269,7 +269,8 @@ export default async function BlogPostPage({ params }: Props) {
             <h3 className="text-2xl font-bold mb-6">Related Articles</h3>
             <div className="grid md:grid-cols-3 gap-5">
               {relatedPosts.map((rp: any) => {
-                const rpImage = normalizeWordPressImageUrl(rp._embedded?.['wp:featuredmedia']?.[0]?.source_url);
+                const rpContentImage = rp.content?.rendered?.match(/<img[^>]+src=["']([^"']+)["']/i)?.[1];
+                const rpImage = normalizeWordPressImageUrl(rp._embedded?.['wp:featuredmedia']?.[0]?.source_url || rpContentImage);
                 const rpTitle = cleanWordPressText(rp.title?.rendered);
                 return (
                   <Link
@@ -284,7 +285,7 @@ export default async function BlogPostPage({ params }: Props) {
                     )}
                     <div className="p-5">
                       <p className="font-bold leading-snug line-clamp-2">{rpTitle}</p>
-                      <p className="text-amber-500 font-semibold text-sm mt-2">Padho →</p>
+                      <p className="text-amber-500 font-semibold text-sm mt-2">Read Article →</p>
                     </div>
                   </Link>
                 );
