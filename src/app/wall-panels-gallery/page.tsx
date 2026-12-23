@@ -7,28 +7,28 @@ import { toAbsoluteImageUrl } from '@/lib/imageUtils';
 import GalleryClient from './GalleryClient';
 
 export const metadata: Metadata = {
-  title: 'Wall Panels Installed Photos Gallery | Real Project Images Gurgaon | WholesalerJi',
+  title: 'Wall Panel Designs & Installed Photos | PVC Wall Panel Gallery India | WholesalerJi',
   description:
-    'Browse 49 real installed wall panel photos across Primo PVC flat panels, Elite UV marble sheets, and architectural WPC fluted louvers. Direct manufacturer & wholesale distributor in Gurgaon, Delhi NCR, India.',
+    'Browse 49 real installed wall panel design photos — Primo PVC panels ₹499/pc, Elite marble-look PVC panels ₹549/pc and WPC fluted panels ₹599/pc. Wholesale supply to dealers across India, MOQ 50 boxes.',
   keywords: [
     'wall panel installed photos',
-    'wall panels gallery gurgaon',
+    'wall panel designs india',
     'pvc wall panel installed images',
     'fluted panel living room photos',
-    'uv marble sheet installation photos',
-    'louvers wholesale delhi ncr',
-    'wall panel wholesale manufacturer gurgaon',
+    'marble look pvc wall panel photos',
+    'fluted wall panel wholesale india',
+    'wall panel wholesale india',
     'pvc wall panel designs india',
     'goals floors wholesalerji',
-    'wall cladding photos sector 34 gurugram',
+    'pvc wall panel design for living room',
   ],
   alternates: {
     canonical: 'https://wholesalerji.com/wall-panels-gallery',
   },
   openGraph: {
-    title: 'Wall Panels Installed Photos & Design Gallery | WholesalerJi Gurgaon',
+    title: 'Wall Panel Designs & Installed Photos Gallery | WholesalerJi India',
     description:
-      '49 real installed wall panel project photos across Primo PVC, Elite UV marble, and architectural fluted louvers in Gurgaon and Delhi NCR.',
+      '49 real installed wall panel project photos across Primo PVC, Elite marble-look PVC and WPC fluted panels, supplied wholesale to dealers across India.',
     url: 'https://wholesalerji.com/wall-panels-gallery',
     siteName: 'WholesalerJi',
     locale: 'en_IN',
@@ -38,15 +38,15 @@ export const metadata: Metadata = {
         url: ALL_GALLERY_ITEMS[0]?.imageUrl || 'https://wholesalerji.com/assets/wholesalerji-logo.jpeg',
         width: 1200,
         height: 800,
-        alt: 'WholesalerJi Wall Panels Installed Photos Gallery Gurgaon',
+        alt: 'WholesalerJi wall panel designs installed photos gallery India',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Wall Panels Installed Photos Gallery | WholesalerJi Gurgaon',
+    title: 'Wall Panel Designs & Installed Photos Gallery | WholesalerJi India',
     description:
-      'Browse real installed photos of PVC wall panels, UV marble sheets, and WPC fluted louvers from actual sites across Delhi NCR.',
+      'Browse real installed photos of PVC wall panels, marble-look PVC panels and WPC fluted panels from dealer and project sites across India.',
     images: [ALL_GALLERY_ITEMS[0]?.imageUrl || 'https://wholesalerji.com/assets/wholesalerji-logo.jpeg'],
   },
 };
@@ -60,11 +60,11 @@ export default function WallPanelsGalleryPage() {
     '@type': 'ImageGallery',
     name: 'Installed Wall Panels Real Project Gallery — WholesalerJi',
     description:
-      '49 verified real installation photos of PVC wall panels, UV marble sheets, and WPC fluted louvers across residential and commercial projects in Gurgaon and Delhi NCR.',
+      '49 verified real installation photos of Primo PVC wall panels, Elite marble-look PVC panels and WPC fluted panels across dealer, builder and contractor projects in India.',
     url: `${baseUrl}/wall-panels-gallery`,
     provider: {
       '@type': 'Organization',
-      name: 'WholesalerJi / Goals Floors',
+      name: 'WholesalerJi',
       url: baseUrl,
       logo: `${baseUrl}/assets/wholesalerji-logo.jpeg`,
       address: {
@@ -161,7 +161,7 @@ export default function WallPanelsGalleryPage() {
           </h1>
 
           <p className="text-sm sm:text-base text-stone-600 dark:text-stone-300 leading-relaxed font-normal text-center max-w-2xl mx-auto">
-            Real installation photography from residential villas, high-rise apartments, and corporate offices across Gurgaon, Delhi NCR, and pan-India dealer projects. Explore 12-inch seamless Primo PVC panels, Italian mirror-gloss Elite UV marble sheets, and architectural WPC fluted louvers.
+            Real installation photography from dealer, builder, contractor and architect projects across India. Explore 12-inch Primo PVC wall panels, Elite marble-look PVC panels and architectural WPC fluted panels — wholesale supply with MOQ 50 boxes and pan-India dispatch.
           </p>
         </header>
 
@@ -172,10 +172,10 @@ export default function WallPanelsGalleryPage() {
         <section className="mt-20 pt-14 border-t border-stone-200 dark:border-stone-800 max-w-5xl mx-auto">
           <div className="text-center max-w-2xl mx-auto mb-10">
             <h2 className="text-2xl sm:text-3xl font-black text-stone-950 dark:text-white tracking-tight mb-3">
-              Wholesale Wall Paneling Supply & Manufacturing in Gurgaon
+              Wholesale Wall Panel Supply Across India
             </h2>
             <p className="text-xs sm:text-sm text-stone-600 dark:text-stone-300 leading-relaxed">
-              WholesalerJi operates as a direct manufacturer and distributor headquartered in Sector 34, Gurugram. Supplying certified waterproof interior cladding to contractors, builders, and architects across Delhi NCR.
+              WholesalerJi supplies waterproof wall panels wholesale to dealers, distributors, builders, contractors and architects across India, with pan-India dispatch on bulk orders.
             </p>
           </div>
 
@@ -194,7 +194,7 @@ export default function WallPanelsGalleryPage() {
                   </span>
                 </div>
                 <p className="text-xs sm:text-sm text-stone-600 dark:text-stone-400 leading-relaxed mb-5">
-                  Full 300mm wide flat tongue-and-groove boards in natural wood grains and concrete textures. 100% waterproof solution for 1-day dry installation over damp (seelan) walls in Gurgaon apartments.
+                  Full 300mm wide flat tongue-and-groove boards in natural wood grains and concrete textures. 100% waterproof panels for fast dry installation over damp (seelan) walls on dealer and project sites across India.
                 </p>
               </div>
               <Link
@@ -211,14 +211,14 @@ export default function WallPanelsGalleryPage() {
               <div>
                 <div className="flex items-center justify-between gap-3 mb-2.5">
                   <h3 className="text-base sm:text-lg font-bold text-stone-950 dark:text-white">
-                    Elite High-Gloss UV Sheets
+                    Elite Marble-Look PVC Panels
                   </h3>
                   <span className="text-xs font-black text-amber-500 dark:text-amber-400 bg-amber-500/10 px-2.5 py-1 rounded-lg border border-amber-500/20 shrink-0">
                     ₹549 / PC
                   </span>
                 </div>
                 <p className="text-xs sm:text-sm text-stone-600 dark:text-stone-400 leading-relaxed mb-5">
-                  Specular 98% mirror-gloss Calacatta and Statuario marble reproductions with multi-coat UV acrylic curing. Zero stone porosity and stain immunity for luxury dining halls and master suites.
+                  High-gloss Calacatta and Statuario marble-look PVC panels with a mirror finish. Zero stone porosity and stain resistance for dining halls, TV walls and master suites — wholesale for dealers and projects.
                 </p>
               </div>
               <Link
@@ -238,11 +238,11 @@ export default function WallPanelsGalleryPage() {
                     Primo Fluted WPC Louvers
                   </h3>
                   <span className="text-xs font-black text-amber-500 dark:text-amber-400 bg-amber-500/10 px-2.5 py-1 rounded-lg border border-amber-500/20 shrink-0">
-                    ₹449 / PC
+                    ₹599 / PC
                   </span>
                 </div>
                 <p className="text-xs sm:text-sm text-stone-600 dark:text-stone-400 leading-relaxed mb-5">
-                  Extruded wood-polymer matrix with bold vertical shadow grooves and acoustic scattering. Class B1 flame-retardant louvers widely installed on bedhead walls and reception lobbies in Delhi NCR.
+                  Extruded wood-polymer matrix with bold vertical shadow grooves and acoustic scattering. Class B1 flame-retardant WPC fluted panels for bedhead walls and reception lobbies across India.
                 </p>
               </div>
               <Link
