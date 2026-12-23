@@ -347,7 +347,7 @@ export default function VersasheetSeriesTemplate({
         >
           <span className="hidden sm:inline-flex items-center gap-2 text-[11px] font-mono uppercase tracking-[0.2em] text-stone-500 dark:text-stone-400">
             <span className="w-1.5 h-1.5 rounded-full bg-amber-500" />
-            Direct Mill Supply · Gurugram Depot
+            Direct Mill Supply · Pan-India Wholesale Dispatch
           </span>
 
           <div className="flex items-center gap-3">
@@ -871,7 +871,7 @@ export default function VersasheetSeriesTemplate({
           {/* SEO Internal Linking Strip */}
           <div className="mt-10 pt-8 border-t border-stone-200 dark:border-stone-800 flex flex-wrap items-center justify-between gap-4 text-xs text-stone-500 dark:text-stone-400">
             <p className="max-w-3xl leading-relaxed">
-              Direct mill dispatch from <strong className="text-stone-800 dark:text-stone-200">Nathupur, Gurugram (Haryana 122002)</strong> across Delhi NCR, Mumbai, Bengaluru, Hyderabad, Pune, Jaipur & Pan-India with GST billing and mixed-shade consignments.
+              Pan-India wholesale dispatch for dealers, distributors, builders, contractors and architects across Mumbai, Bengaluru, Hyderabad, Pune, Jaipur and all Indian states, with GST billing and mixed-shade consignments.
             </p>
             <div className="flex flex-wrap gap-3 font-mono font-semibold">
               <Link href="/wall-panels/primo" className="hover:text-amber-500 transition-colors">
