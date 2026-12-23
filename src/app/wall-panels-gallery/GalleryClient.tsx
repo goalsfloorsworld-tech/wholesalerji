@@ -66,7 +66,7 @@ export default function GalleryClient({ initialItems }: GalleryClientProps) {
     <div className="w-full">
       {/* ─── Filter Bar: Single Big Capsule with Accent Border & Upward-pointing Sliding Triangle ─── */}
       <div className="relative z-10 py-4 mb-10 flex justify-center w-full">
-        <div className="relative inline-flex items-center rounded-full bg-white dark:bg-stone-900 border-2 border-amber-500/90 dark:border-amber-500/90 p-1.5 shadow-sm">
+        <div className="relative inline-flex items-center max-w-full overflow-x-auto no-scrollbar rounded-full bg-white dark:bg-stone-900 border-2 border-amber-500/90 dark:border-amber-500/90 p-1.5 shadow-sm">
           {GALLERY_COLLECTION_FILTERS.map((filter, index) => {
             const isActive = selectedCategory === filter.id;
             return (
@@ -76,7 +76,7 @@ export default function GalleryClient({ initialItems }: GalleryClientProps) {
                   tabsRef.current[index] = el;
                 }}
                 onClick={() => setSelectedCategory(filter.id as GalleryCollectionId)}
-                className={`relative px-4 sm:px-6 py-2 rounded-full text-xs sm:text-sm tracking-wide transition-colors duration-200 cursor-pointer ${
+                className={`relative whitespace-nowrap px-3.5 sm:px-6 py-2 rounded-full text-xs sm:text-sm tracking-wide transition-colors duration-200 cursor-pointer shrink-0 ${
                   isActive
                     ? 'text-amber-500 dark:text-amber-400 font-black'
                     : 'text-stone-600 hover:text-stone-950 dark:text-stone-400 dark:hover:text-stone-100 font-medium'
@@ -147,12 +147,12 @@ export default function GalleryClient({ initialItems }: GalleryClientProps) {
               />
             </div>
 
-            {/* Plain minimal text below card showing collection + code only */}
-            <div className="pt-2.5 pb-1 px-0.5 flex items-center justify-between">
-              <p className="text-xs sm:text-sm font-semibold tracking-tight text-stone-900 dark:text-stone-100 group-hover:text-amber-600 dark:group-hover:text-amber-400 transition-colors">
+            {/* Card label below image */}
+            <div className="pt-2.5 pb-1 px-0.5 flex items-center justify-between gap-2">
+              <p className="min-w-0 truncate text-xs sm:text-sm font-semibold tracking-tight text-stone-900 dark:text-stone-100 group-hover:text-amber-600 dark:group-hover:text-amber-400 transition-colors">
                 {item.displayLabel}
               </p>
-              <span className="text-[11px] text-stone-400 dark:text-stone-500 opacity-0 group-hover:opacity-100 transition-opacity">
+              <span className="shrink-0 text-[11px] text-stone-400 dark:text-stone-500 opacity-0 group-hover:opacity-100 transition-opacity">
                 Inspect ↗
               </span>
             </div>

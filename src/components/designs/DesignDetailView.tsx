@@ -316,38 +316,40 @@ export default function DesignDetailView({ design }: { design: DesignEntry }) {
             </div>
           </section>
 
-          {/* Visible FAQ — text matches the FAQPage schema above */}
+          {/* Visible FAQ — centered reading column with balanced space */}
           <section className="pb-16">
             <div className="border-t border-stone-200 dark:border-stone-800 pt-12">
-              <h2 className="font-bold tracking-[-0.01em] text-[clamp(24px,2.5vw,34px)] leading-[1.15]">
-                Frequently Asked Questions — {design.code}
-              </h2>
-              <div className="mt-6 border-t border-stone-200 dark:border-stone-800">
-                {designFaqs.map((faq) => (
-                  <div key={faq.question} className="border-b border-stone-200 dark:border-stone-800 py-5">
-                    <h3 className="text-base sm:text-lg font-semibold text-stone-900 dark:text-stone-100">
-                      {faq.question}
-                    </h3>
-                    <p className="mt-2 text-sm sm:text-base text-stone-600 dark:text-stone-300 font-light leading-relaxed max-w-3xl">
-                      {faq.answer}
-                    </p>
-                  </div>
-                ))}
+              <div className="max-w-4xl mx-auto">
+                <h2 className="font-bold tracking-[-0.01em] text-[clamp(24px,2.5vw,34px)] leading-[1.15] text-center">
+                  Frequently Asked Questions — {design.code}
+                </h2>
+                <div className="mt-8 border-t border-stone-200 dark:border-stone-800">
+                  {designFaqs.map((faq) => (
+                    <div key={faq.question} className="border-b border-stone-200 dark:border-stone-800 py-5">
+                      <h3 className="text-base sm:text-lg font-semibold text-stone-900 dark:text-stone-100">
+                        {faq.question}
+                      </h3>
+                      <p className="mt-2 text-sm sm:text-base text-stone-600 dark:text-stone-300 font-light leading-relaxed">
+                        {faq.answer}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+                <p className="mt-6 text-sm text-stone-600 dark:text-stone-300 text-center">
+                  More from this range:{' '}
+                  <Link href={design.parentHref} className="font-semibold text-amber-700 dark:text-amber-400 hover:underline underline-offset-[3px]">
+                    {design.parentLabel}
+                  </Link>
+                  {' · '}
+                  <Link href="/designs" className="font-semibold text-amber-700 dark:text-amber-400 hover:underline underline-offset-[3px]">
+                    All Wholesale Designs
+                  </Link>
+                  {' · '}
+                  <Link href="/wall-panel-supplier-india" className="font-semibold text-amber-700 dark:text-amber-400 hover:underline underline-offset-[3px]">
+                    Wall Panel Supplier in India
+                  </Link>
+                </p>
               </div>
-              <p className="mt-6 text-sm text-stone-600 dark:text-stone-300">
-                More from this range:{' '}
-                <Link href={design.parentHref} className="font-semibold text-amber-700 dark:text-amber-400 hover:underline underline-offset-[3px]">
-                  {design.parentLabel}
-                </Link>
-                {' · '}
-                <Link href="/designs" className="font-semibold text-amber-700 dark:text-amber-400 hover:underline underline-offset-[3px]">
-                  All Wholesale Designs
-                </Link>
-                {' · '}
-                <Link href="/wall-panel-supplier-india" className="font-semibold text-amber-700 dark:text-amber-400 hover:underline underline-offset-[3px]">
-                  Wall Panel Supplier in India
-                </Link>
-              </p>
             </div>
           </section>
 

@@ -11,10 +11,11 @@ import { ELITE_WALL_PANELS, ELITE_ROOM_SCENES } from '@/data/elitePanelsData';
 import { PRIMO_FLUTED_WALL_PANELS, PRIMO_FLUTED_ROOM_SCENES } from '@/data/primoFlutedPanelsData';
 import { ELITE_FLUTED_WALL_PANELS, ELITE_FLUTED_ROOM_SCENES } from '@/data/eliteFlutedPanelsData';
 import { CONTOUR_WALL_PANELS, CONTOUR_ROOM_SCENES } from '@/data/contourPanelsData';
+import { VERSASHEET_WALL_PANELS, VERSASHEET_ROOM_SCENES } from '@/data/versasheetData';
 import { toBrandedImageUrl } from '@/lib/imageUtils';
 import GetQuoteModal from './GetQuoteModal';
 
-export type ProductSeriesKey = 'primo' | 'elite' | 'primo-fluted' | 'elite-fluted' | 'contour';
+export type ProductSeriesKey = 'primo' | 'elite' | 'primo-fluted' | 'elite-fluted' | 'contour' | 'versasheet';
 
 export interface ProductShowcaseProps {
   series?: ProductSeriesKey;
@@ -27,8 +28,14 @@ export interface ProductShowcaseProps {
   description?: string;
   sectionId?: string;
   whatsappNumber?: string;
+  fullWidth?: boolean;
   onShadeChange?: (shade: PanelProduct, index: number) => void;
 }
+
+const toCompactSlabUrl = (url: string, width = 360) => {
+  const branded = toBrandedImageUrl(url);
+  return branded.replace('/f_auto,q_auto/', `/f_auto,q_auto:eco,w_${width}/`);
+};
 
 const SERIES_DEFAULTS: Record<
   ProductSeriesKey,
@@ -91,6 +98,16 @@ const SERIES_DEFAULTS: Record<
     mrp: 1200,
     seriesLabel: 'Contour 25mm Curved CPC Panels',
   },
+  versasheet: {
+    shades: VERSASHEET_WALL_PANELS,
+    roomScenes: VERSASHEET_ROOM_SCENES,
+    title: 'Versasheet 5mm CPC Showcase',
+    subtitle: '66 Multilayer Laminated Finishes',
+    description:
+      '4 × 9.75 ft (38.75 sq.ft) multilayer laminated CPC sheets. Direct-to-wall with VERSAglue — bends cleanly around curves and installs over tiles without plywood.',
+    mrp: 6200,
+    seriesLabel: 'Versasheet 5mm CPC Sheets',
+  },
 };
 
 export default function ProductShowcase({
@@ -102,6 +119,7 @@ export default function ProductShowcase({
   title: customTitle,
   sectionId = 'showcase',
   whatsappNumber = '919217400163',
+  fullWidth = false,
   onShadeChange,
 }: ProductShowcaseProps) {
   const pathname = usePathname();
@@ -110,6 +128,7 @@ export default function ProductShowcase({
     if (explicitSeries) return explicitSeries;
     if (pathname) {
       const lower = pathname.toLowerCase();
+      if (lower.includes('versasheet')) return 'versasheet';
       if (lower.includes('contour')) return 'contour';
       if (lower.includes('elite-fluted')) return 'elite-fluted';
       if (lower.includes('primo-fluted') || lower.includes('fluted')) return 'primo-fluted';
@@ -121,6 +140,7 @@ export default function ProductShowcase({
 
   const isEliteFluted = series === 'elite-fluted';
   const isContour = series === 'contour';
+  const isVersasheet = series === 'versasheet';
 
   const config = SERIES_DEFAULTS[series] || SERIES_DEFAULTS.primo;
   const shades = allShades && allShades.length > 0 ? allShades : config.shades;
@@ -273,20 +293,31 @@ export default function ProductShowcase({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  // Preload all installed room scene images and textures for instantaneous zero-lag switching
+  // Preload adjacent shades (or all for compact collections) using identical URLs so each image loads at most once
   useEffect(() => {
-    if (typeof window === 'undefined') return;
-    shades.forEach((s) => {
+    if (typeof window === 'undefined' || shades.length === 0) return;
+    const targets =
+      shades.length > 24
+        ? [
+            shades[activeShadeIndex],
+            shades[(activeShadeIndex + 1) % shades.length],
+            shades[(activeShadeIndex + 2) % shades.length],
+            shades[(activeShadeIndex - 1 + shades.length) % shades.length],
+          ]
+        : shades;
+
+    targets.forEach((s) => {
+      if (!s) return;
       if (s.installedImage) {
         const img = new window.Image();
         img.src = toBrandedImageUrl(s.installedImage);
       }
       if (s.imageUrl) {
         const img2 = new window.Image();
-        img2.src = toBrandedImageUrl(s.imageUrl);
+        img2.src = isVersasheet ? toCompactSlabUrl(s.imageUrl, 360) : toBrandedImageUrl(s.imageUrl);
       }
     });
-  }, [shades]);
+  }, [shades, activeShadeIndex, isVersasheet]);
 
   // Re-center on window resize
   useEffect(() => {
@@ -428,21 +459,24 @@ export default function ProductShowcase({
               title={`${panel.code}: ${panel.name}`}
             >
               <div
-                className={`relative w-11 h-11 sm:w-12 sm:h-12 rounded-full overflow-hidden transition-all duration-300 ${isActive
+                className={`relative w-11 h-11 sm:w-12 sm:h-12 rounded-full overflow-hidden transition-all duration-300 ${
+                  isVersasheet ? 'bg-white dark:bg-stone-900' : ''
+                } ${isActive
                     ? 'ring-2 ring-amber-500 ring-offset-2 ring-offset-stone-50 dark:ring-offset-stone-950 border-2 border-white dark:border-stone-900 shadow-[0_0_24px_rgba(245,158,11,0.6)]'
                     : 'ring-2 ring-transparent ring-offset-2 ring-offset-transparent border border-stone-300 dark:border-stone-700 group-hover:border-amber-400 shadow-none'
                   }`}
               >
                 <Image
-                  src={toBrandedImageUrl(panel.imageUrl)}
-                  alt={`${panel.code} ${panel.name} finish swatch`}
+                  src={isVersasheet ? toCompactSlabUrl(panel.imageUrl, 360) : toBrandedImageUrl(panel.imageUrl)}
+                  alt={
+                    panel.imageAlt ||
+                    (isVersasheet
+                      ? `Versasheet ${panel.code} ${panel.colorName} 5mm CPC wall panel swatch — WholesalerJi`
+                      : `${panel.name} (${panel.code}) ${panel.finishType} wall panel swatch — WholesalerJi India`)
+                  }
                   fill
                   sizes="48px"
-                  className="object-cover"
-                />
-                <span
-                  className="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full border border-stone-900 shadow"
-                  style={{ backgroundColor: panel.colorSwatch }}
+                  className={isVersasheet ? 'object-contain p-0.5' : 'object-cover'}
                 />
               </div>
               <span
@@ -462,8 +496,8 @@ export default function ProductShowcase({
 
   return (
     <>
-      {/* Hidden preloader for instant zero-lag switching across all installed room scenes */}
-      {startBackgroundPreload && (
+      {/* Hidden preloader only for compact series (<= 24 shades) so large catalogs load images once on demand */}
+      {startBackgroundPreload && shades.length <= 24 && (
         <div className="sr-only select-none pointer-events-none w-0 h-0 overflow-hidden" aria-hidden="true">
           {shades.map((panel) => {
             const sceneUrl = toBrandedImageUrl(panel.installedImage || panel.imageUrl);
@@ -490,14 +524,14 @@ export default function ProductShowcase({
         className="w-full px-4 sm:px-8 lg:px-12 pt-10 pb-14 sm:pb-20 border-b border-stone-200 dark:border-stone-800/80 scroll-mt-16"
       >
         {/* Section Header */}
-        <div className="mb-8 sm:mb-10 max-w-7xl mx-auto">
+        <div className={`mb-8 sm:mb-10 ${fullWidth ? 'w-full' : 'max-w-7xl mx-auto'}`}>
           <h2 className="text-3xl sm:text-5xl font-black tracking-tight text-stone-900 dark:text-white">
             {title}
           </h2>
         </div>
 
         {/* 2-Column Showcase Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 w-full max-w-7xl mx-auto items-start">
+        <div className={`grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 w-full items-start ${fullWidth ? '' : 'max-w-7xl mx-auto'}`}>
 
           {/* ── LEFT COLUMN: Room Visual + Close-up Slab + Fisheye Dock ── */}
           <div className="lg:col-span-7 flex flex-col">
@@ -536,7 +570,7 @@ export default function ProductShowcase({
               {/* Close-Up Texture Slab — floats right (bottom-right for contour so room image stays visible) */}
               <div
                 className={`absolute z-20 right-4 rounded-2xl overflow-hidden border border-white/60 dark:border-amber-400/50 shadow-xl bg-white/90 dark:bg-stone-950/90 backdrop-blur-md p-1.5 flex flex-col justify-between hover:scale-[1.02] transition-transform duration-300 ${
-                  isContour
+                  isContour || isVersasheet
                     ? 'bottom-4 w-36 sm:w-44 h-[160px] sm:h-[195px]'
                     : isEliteFluted
                     ? 'top-1/2 -translate-y-1/2 w-32 sm:w-40 h-[280px] sm:h-[340px]'
@@ -544,17 +578,24 @@ export default function ProductShowcase({
                 }`}
               >
                 <div
-                  className="relative w-full flex-1 rounded-xl overflow-hidden bg-stone-200 dark:bg-stone-950 min-h-0 cursor-zoom-in"
+                  className={`relative w-full flex-1 rounded-xl overflow-hidden min-h-0 cursor-zoom-in ${
+                    isVersasheet ? 'bg-white dark:bg-stone-900 p-1' : 'bg-stone-200 dark:bg-stone-950'
+                  }`}
                   onClick={(e) => { e.stopPropagation(); setZoomedImage(toBrandedImageUrl(activePanel.imageUrl)); }}
                 >
                   <Image
                     key={`slab-${activePanel.id}`}
-                    src={toBrandedImageUrl(activePanel.imageUrl)}
-                    alt={`Close-up 300mm interlock texture slab of ${activePanel.name} (${activePanel.code})`}
+                    src={isVersasheet ? toCompactSlabUrl(activePanel.imageUrl, 360) : toBrandedImageUrl(activePanel.imageUrl)}
+                    alt={
+                      activePanel.imageAlt ||
+                      (isVersasheet
+                        ? `Versasheet ${activePanel.code} ${activePanel.colorName} 5mm laminated CPC wall panel close-up sample board — WholesalerJi India`
+                        : `${activePanel.name} (${activePanel.code}) ${activePanel.finishType} close-up wall panel slab — WholesalerJi India`)
+                    }
                     fill
                     unoptimized
                     sizes="(max-width: 768px) 130px, 165px"
-                    className="object-cover object-top"
+                    className={isVersasheet ? 'object-contain object-center' : 'object-cover object-top'}
                   />
                 </div>
                 <div className="text-center py-1.5 px-1 flex-shrink-0">
@@ -585,21 +626,30 @@ export default function ProductShowcase({
             <div className="mb-5 pb-5 border-b border-stone-200 dark:border-stone-800">
               <div className="flex items-center gap-3 flex-wrap">
                 <span className="text-3xl sm:text-4xl font-black text-stone-900 dark:text-white tracking-tight">
-                  {isContour ? `₹${activePanel.pricePerPiece} – ₹1,800` : `₹${activePanel.pricePerPiece}`}
+                  {isContour
+                    ? `₹${activePanel.pricePerPiece} – ₹1,800`
+                    : isVersasheet
+                    ? `₹${activePanel.pricePerSqFt}/sq.ft`
+                    : `₹${activePanel.pricePerPiece}`}
                 </span>
                 <span className="text-xl line-through text-stone-400 dark:text-stone-500 font-medium">
-                  ₹{effectiveMrp}
+                  {isVersasheet ? '₹160/sq.ft' : `₹${effectiveMrp}`}
                 </span>
                 <span className="px-2.5 py-1 rounded-md text-xs font-bold bg-emerald-100 text-emerald-700 dark:bg-emerald-950/70 dark:text-emerald-400 border border-emerald-300 dark:border-emerald-800">
                   {discountPct}% OFF
                 </span>
                 <span className="px-2.5 py-1 rounded-md text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-800 dark:bg-amber-950/70 dark:text-amber-300 border border-amber-300 dark:border-amber-800">
-                  {isContour ? 'CS · CM · CL' : 'Limited'}
+                  {isContour ? 'CS · CM · CL' : isVersasheet ? activePanel.badge : 'Limited'}
                 </span>
               </div>
               {isContour && (
                 <p className="text-xs text-stone-500 dark:text-stone-400 mt-2 font-medium">
                   CS (72mm): ₹600 · CM (152mm): ₹1,200 · CL (253mm): ₹1,800 per PC
+                </p>
+              )}
+              {isVersasheet && (
+                <p className="text-xs text-stone-500 dark:text-stone-400 mt-2 font-medium">
+                  ₹{activePanel.pricePerPiece.toLocaleString('en-IN')} per 38.75 sq.ft sheet · Wholesale range ₹110–₹160/sq.ft
                 </p>
               )}
             </div>
@@ -611,14 +661,24 @@ export default function ProductShowcase({
 
             {/* Technical Specs — clean divider list, no box wrappers */}
             <dl className="space-y-2.5 mb-7">
-              {[
-                { label: 'Dimensions', value: activePanel.dimensions },
-                { label: 'Thickness', value: `${activePanel.thicknessMm} MM Profile` },
-                { label: 'Weight', value: `${activePanel.weightKg} kg / piece` },
-                { label: 'Box Coverage', value: `${activePanel.boxPacking} pcs · ${activePanel.boxCoverageSqFt} sq ft` },
-                { label: 'Water Resistance', value: '100% Waterproof' },
-                { label: 'Fire Rating', value: 'Class B1 Flame Retardant' },
-              ].map(({ label, value }) => (
+              {(isVersasheet
+                ? [
+                    { label: 'Sheet Dimensions', value: activePanel.dimensions },
+                    { label: 'Thickness & Core', value: '5mm Laminated CPC (700 kg/m³)' },
+                    { label: 'Weight', value: `~${activePanel.weightKg} kg / sheet` },
+                    { label: 'Area Coverage', value: `${activePanel.boxCoverageSqFt} sq.ft / sheet` },
+                    { label: 'Installation', value: 'Direct-to-Wall · Bendable Curves' },
+                    { label: 'Rating & Warranty', value: 'Class B1 Fire · E0 · 25 Years' },
+                  ]
+                : [
+                    { label: 'Dimensions', value: activePanel.dimensions },
+                    { label: 'Thickness', value: `${activePanel.thicknessMm} MM Profile` },
+                    { label: 'Weight', value: `${activePanel.weightKg} kg / piece` },
+                    { label: 'Box Coverage', value: `${activePanel.boxPacking} pcs · ${activePanel.boxCoverageSqFt} sq ft` },
+                    { label: 'Water Resistance', value: '100% Waterproof' },
+                    { label: 'Fire Rating', value: 'Class B1 Flame Retardant' },
+                  ]
+              ).map(({ label, value }) => (
                 <div key={label} className="flex items-baseline justify-between text-xs border-b border-stone-100 dark:border-stone-800/60 pb-2.5">
                   <dt className="text-stone-500 dark:text-stone-400 font-medium">{label}</dt>
                   <dd className="font-bold text-stone-800 dark:text-stone-200 font-mono text-right">{value}</dd>

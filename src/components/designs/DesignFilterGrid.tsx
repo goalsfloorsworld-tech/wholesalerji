@@ -11,6 +11,7 @@ const SERIES_TABS = [
   { key: 'primo-fluted', label: 'Primo Fluted' },
   { key: 'elite-fluted', label: 'Elite Fluted' },
   { key: 'contour', label: 'Contour CPC' },
+  { key: 'versasheet', label: 'Versasheet 5mm' },
   { key: 'spc', label: 'SPC Flooring' },
   { key: 'artificial-grass', label: 'Artificial Grass' },
 ];
@@ -23,9 +24,9 @@ export default function DesignFilterGrid({ designs }: { designs: DesignEntry[] }
 
   return (
     <section className="py-6 sm:py-8 px-4 sm:px-8 lg:px-12">
-      <div className="max-w-7xl mx-auto">
-        {/* Category Filter Pills */}
-        <div className="flex items-center gap-2 overflow-x-auto pb-4 mb-6 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+      <div className="w-full">
+        {/* Category Filter Pills — centered on desktop to align with page header */}
+        <div className="flex items-center justify-start sm:justify-center sm:flex-wrap gap-2 overflow-x-auto pb-4 mb-6 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
           {SERIES_TABS.map((tab) => {
             const count =
               tab.key === 'all'

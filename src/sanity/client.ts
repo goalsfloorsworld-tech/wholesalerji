@@ -5,6 +5,7 @@ import { ELITE_FAQS } from '@/data/elitePanelsData';
 import { PRIMO_FLUTED_FAQS } from '@/data/primoFlutedPanelsData';
 import { ELITE_FLUTED_FAQS } from '@/data/eliteFlutedPanelsData';
 import { CONTOUR_FAQS } from '@/data/contourPanelsData';
+import { VERSASHEET_FAQS } from '@/data/versasheetData';
 
 
 // Curated B2B mock dataset for instant rendering and SSG fallback
@@ -64,6 +65,18 @@ export const MOCK_MATERIALS: MaterialCategory[] = [
     heroImage: '/images/dcezlxt8r/f_auto,q_auto/v1796215348/contour-bronze-jute.jpg',
     sortOrder: 5,
     faq: CONTOUR_FAQS,
+  },
+  {
+    _id: 'mat-versasheet',
+    name: 'Versasheet 5mm CPC',
+    slug: 'versasheet',
+    fullName: 'Versasheet 5mm CPC | 66 Multilayer Laminated Interior Sheets',
+    seoTitle: 'Versasheet 5mm CPC Wall Panels Wholesale India | WholesalerJi',
+    seoDescription:
+      'Buy Versasheet 5mm Multilayer Laminated Calcium Polymer Composite (CPC) sheets across India in 66 finishes (2950×1220mm, 38.75 sq.ft). Direct-to-wall with VERSAglue, bendable on curved walls, 100% waterproof, 25-year warranty.',
+    heroImage: '/images/dcezlxt8r/f_auto,q_auto/VS-501-Installed.jpg',
+    sortOrder: 6,
+    faq: VERSASHEET_FAQS,
   },
 ];
 

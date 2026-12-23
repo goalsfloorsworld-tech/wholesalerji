@@ -7,12 +7,14 @@ import EliteSeriesTemplate from '@/components/templates/EliteSeriesTemplate';
 import PrimoFlutedSeriesTemplate from '@/components/templates/PrimoFlutedSeriesTemplate';
 import EliteFlutedSeriesTemplate from '@/components/templates/EliteFlutedSeriesTemplate';
 import ContourSeriesTemplate from '@/components/templates/ContourSeriesTemplate';
+import VersasheetSeriesTemplate from '@/components/templates/VersasheetSeriesTemplate';
 
 import { PRIMO_WALL_PANELS } from '@/data/primoPanelsData';
 import { ELITE_WALL_PANELS } from '@/data/elitePanelsData';
 import { PRIMO_FLUTED_WALL_PANELS } from '@/data/primoFlutedPanelsData';
 import { ELITE_FLUTED_WALL_PANELS, ELITE_FLUTED_FAQS } from '@/data/eliteFlutedPanelsData';
 import { CONTOUR_WALL_PANELS, CONTOUR_FAQS } from '@/data/contourPanelsData';
+import { VERSASHEET_WALL_PANELS, VERSASHEET_FAQS } from '@/data/versasheetData';
 
 
 
@@ -31,7 +33,7 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { material: materialSlug } = await params;
-  const validSlugs = ['primo', 'elite', 'primo-fluted', 'elite-fluted', 'contour'];
+  const validSlugs = ['primo', 'elite', 'primo-fluted', 'elite-fluted', 'contour', 'versasheet'];
   if (!validSlugs.includes(materialSlug)) {
     return {
       title: 'Material Not Found | WholesalerJi',
@@ -230,6 +232,56 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     };
   }
 
+  if (materialSlug === 'versasheet') {
+    const ogImage = 'https://wholesalerji.com/images/dcezlxt8r/f_auto,q_auto/VS-501-Installed.jpg';
+    return {
+      title: 'Versasheet 5mm CPC Wall Panels India | 4x9.75ft Wholesale Price & 66 Finishes | WholesalerJi',
+      description:
+        'Buy Versasheet 5mm Multilayer Laminated Calcium Polymer Composite (CPC) wall panels across India at factory wholesale rates (₹120/sq.ft · ₹110–₹160/sq.ft range). 2950×1220mm (38.75 sq.ft), direct-to-wall with VERSAglue, bends smoothly on curved walls, 100% waterproof, 25-year warranty.',
+      keywords: [
+        'versasheet',
+        'versasheet wall panel',
+        'versasheet price in india',
+        'versasheet 5mm cpc sheet',
+        'calcium polymer composite wall panel',
+        '4x10 ft pvc cpc wall sheet',
+        'versaglue wall panel adhesive',
+        'bendable wall panel sheet india',
+        'versasheet vs plywood laminate',
+        'versasheet wholesale supplier india',
+      ],
+      alternates: {
+        canonical: 'https://wholesalerji.com/wall-panels/versasheet',
+      },
+      robots: {
+        index: true,
+        follow: true,
+        googleBot: {
+          index: true,
+          follow: true,
+          'max-video-preview': -1,
+          'max-image-preview': 'large',
+          'max-snippet': -1,
+        },
+      },
+      openGraph: {
+        title: 'Versasheet 5mm Laminated CPC Wall Panels | 66 Finishes Wholesale | WholesalerJi',
+        description:
+          'Seamless 2950×1220mm (38.75 sq.ft) 5mm CPC wall & ceiling panels. Zero plywood required—bends cleanly on curves, waterproof, Class B1 fire rated, 25-year warranty.',
+        images: [{ url: ogImage, width: 1200, height: 630, alt: 'Versasheet 5mm Multilayer Laminated CPC Wall Panels Collection India' }],
+        type: 'website',
+        url: 'https://wholesalerji.com/wall-panels/versasheet',
+      },
+      twitter: {
+        card: 'summary_large_image',
+        title: 'Versasheet 5mm CPC Wall Panels India | WholesalerJi',
+        description:
+          '66 architectural Versasheet finishes (2950×1220×5mm, 38.75 sq.ft). Direct-to-wall installation without plywood, 25-year warranty.',
+        images: [ogImage],
+      },
+    };
+  }
+
   return {
     title: `${material.seoTitle} | WholesalerJi B2B`,
     description: material.seoDescription,
@@ -247,7 +299,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function MaterialPillarPage({ params }: Props) {
   const { material: materialSlug } = await params;
-  const validSlugs = ['primo', 'elite', 'primo-fluted', 'elite-fluted', 'contour'];
+  const validSlugs = ['primo', 'elite', 'primo-fluted', 'elite-fluted', 'contour', 'versasheet'];
   if (!validSlugs.includes(materialSlug)) {
     notFound();
   }
@@ -864,6 +916,116 @@ export default async function MaterialPillarPage({ params }: Props) {
         <Navbar currentPath={`/wall-panels/${materialSlug}`} />
         <main className="flex-1">
           <ContourSeriesTemplate allShades={CONTOUR_WALL_PANELS} />
+        </main>
+      </div>
+    );
+  }
+
+  if (materialSlug === 'versasheet') {
+    const versasheetSchemas = [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://wholesalerji.com' },
+          { '@type': 'ListItem', position: 2, name: 'Wall Panels', item: 'https://wholesalerji.com/wall-panels' },
+          { '@type': 'ListItem', position: 3, name: 'Versasheet 5mm CPC', item: 'https://wholesalerji.com/wall-panels/versasheet' },
+        ],
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Product',
+        name: 'Versasheet 5mm Multilayer Laminated CPC Wall & Ceiling Panels',
+        description:
+          '2950 × 1220 mm (38.75 sq.ft) 5mm laminated Calcium Polymer Composite wall sheet with Decorative Laminate top, PVC Mantle, 700 kg/m³ CPC Core, and PVC Crust. Direct-to-wall with VERSAglue, bendable on curved walls, Class B1 fire rated, 25-year warranty.',
+        image: 'https://wholesalerji.com/images/dcezlxt8r/f_auto,q_auto/VS-501-Installed.jpg',
+        sku: 'WJ-VERSASHEET-SERIES',
+        mpn: 'VERSASHEET-2950X1220-5MM',
+        brand: { '@type': 'Brand', name: 'WholesalerJi' },
+        material: 'Multilayer Laminated Calcium Polymer Composite (CPC)',
+        offers: {
+          '@type': 'AggregateOffer',
+          lowPrice: '110',
+          highPrice: '160',
+          priceCurrency: 'INR',
+          priceValidUntil: '2027-12-31',
+          offerCount: VERSASHEET_WALL_PANELS.length,
+          availability: 'https://schema.org/InStock',
+          url: 'https://wholesalerji.com/wall-panels/versasheet',
+          seller: {
+            '@type': 'Organization',
+            name: 'WholesalerJi',
+          },
+        },
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'ItemList',
+        name: 'Versasheet 5mm Laminated CPC Wall Panels Collection (66 Finishes)',
+        numberOfItems: VERSASHEET_WALL_PANELS.length,
+        itemListElement: VERSASHEET_WALL_PANELS.map((p, idx) => ({
+          '@type': 'ListItem',
+          position: idx + 1,
+          item: {
+            '@type': 'Product',
+            name: p.name,
+            image: `https://wholesalerji.com${p.installedImage || p.imageUrl}`,
+            description: p.description,
+            sku: p.code,
+            offers: {
+              '@type': 'Offer',
+              price: String(p.pricePerSqFt),
+              priceCurrency: 'INR',
+              availability: 'https://schema.org/InStock',
+              url: `https://wholesalerji.com/wall-panels/versasheet/design/${p.id}`,
+            },
+          },
+        })),
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'HomeGoodsStore',
+        name: 'WholesalerJi — Versasheet 5mm CPC Wall Panels Wholesale Depot India',
+        image: 'https://wholesalerji.com/images/dcezlxt8r/f_auto,q_auto/VS-501-Installed.jpg',
+        telephone: '+919217400163',
+        url: 'https://wholesalerji.com/wall-panels/versasheet',
+        priceRange: '₹₹',
+        address: {
+          '@type': 'PostalAddress',
+          streetAddress: 'Pro No 143, Village Nathupur, Aswar Mohalla',
+          addressLocality: 'Gurugram',
+          addressRegion: 'Haryana',
+          postalCode: '122002',
+          addressCountry: 'IN',
+        },
+        areaServed: {
+          '@type': 'Country',
+          name: 'India',
+        },
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: VERSASHEET_FAQS.map((faq) => ({
+          '@type': 'Question',
+          name: faq.question,
+          acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+        })),
+      },
+    ];
+
+    return (
+      <div className="min-h-screen bg-stone-50 dark:bg-stone-950 text-stone-900 dark:text-stone-100 flex flex-col selection:bg-amber-500 selection:text-stone-950 transition-colors">
+        {versasheetSchemas.map((schema, idx) => (
+          <script
+            key={idx}
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+          />
+        ))}
+        <Navbar currentPath={`/wall-panels/${materialSlug}`} />
+        <main className="flex-1">
+          <VersasheetSeriesTemplate allShades={VERSASHEET_WALL_PANELS} />
         </main>
       </div>
     );

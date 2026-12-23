@@ -2,11 +2,25 @@ export interface PanelProduct {
   id: string;
   code: string;
   name: string;
-  collection: 'primo' | 'elite' | 'primo-fluted' | 'elite-fluted' | 'contour';
+  collection: 'primo' | 'elite' | 'primo-fluted' | 'elite-fluted' | 'contour' | 'versasheet';
   series?: 'primo' | 'elite' | string;
   collectionLabel: string;
-  category: 'Seamless Flat (12")' | 'Architectural Fluted (9mm)' | 'Contour Curved (25mm)';
-  finishType: 'Wood Grain' | 'Italian Marble' | 'Metallic' | 'Designer Floral' | 'Fabric Weave' | 'Fluted Louver';
+  category:
+    | 'Seamless Flat (12")'
+    | 'Architectural Fluted (9mm)'
+    | 'Contour Curved (25mm)'
+    | '5mm Laminated CPC Sheet';
+  finishType:
+    | 'Wood Grain'
+    | 'Italian Marble'
+    | 'Metallic'
+    | 'Designer Floral'
+    | 'Fabric Weave'
+    | 'Fluted Louver'
+    | 'Ultra-Matt Japandi'
+    | 'Continuous Bookmatch'
+    | 'Artisan Texture'
+    | 'Signature Luxury';
   pricePerPiece: number;
   mrpPerPiece?: number;
   pricePerSqFt: number;
@@ -18,6 +32,7 @@ export interface PanelProduct {
   thicknessMm: number;
   weightKg: number;
   imageUrl: string;
+  imageAlt?: string;
   installedImage?: string;
   installedImageAlt?: string;
   colorSwatch: string;

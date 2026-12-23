@@ -8,6 +8,7 @@ import {
 import type { PanelProduct } from '../types';
 import { SPC_DESIGNS } from '../spcFlooringData';
 import { ALL_ARTIFICIAL_GRASS } from '../artificialGrassData';
+import { VERSASHEET_DESIGNS } from '../versasheetData';
 
 /**
  * Unified design catalog for dynamic design pages (/designs/[code]).
@@ -103,10 +104,12 @@ function panelEntry(p: PanelProduct): DesignEntry {
     mrp: p.mrpPerPiece,
     image: p.imageUrl,
     installedImage: p.installedImage,
-    imageAlt: `${p.name} ${p.code} ${series.material.toLowerCase()} texture close-up, wholesale India`,
+    imageAlt:
+      p.imageAlt ||
+      `${p.name} ${p.code} ${series.material.toLowerCase()} close-up texture — WholesalerJi wholesale India`,
     installedAlt:
       p.installedImageAlt ||
-      `${p.name} ${p.code} installed wall panel design, wholesale supply across India`,
+      `${p.name} ${p.code} ${series.material.toLowerCase()} installed interior wall panel — WholesalerJi wholesale India`,
     description: p.description,
     features: p.features,
     specs: [
@@ -216,7 +219,46 @@ const grassEntries: DesignEntry[] = ALL_ARTIFICIAL_GRASS.map((g) => {
   };
 });
 
-export const ALL_DESIGNS: DesignEntry[] = [...panelEntries, ...spcEntries, ...grassEntries];
+const versasheetEntries: DesignEntry[] = VERSASHEET_DESIGNS.map((v) => ({
+  slug: v.id,
+  href: `/wall-panels/versasheet/design/${v.id}`,
+  code: v.code,
+  name: v.name,
+  seriesKey: 'versasheet',
+  seriesLabel: `Versasheet · ${v.seriesLabel}`,
+  materialLabel: 'Versasheet 5mm Laminated CPC Sheet',
+  price: v.pricePerSqFt,
+  priceUnit: 'sq.ft',
+  mrp: Math.round(v.mrpPerSheet / v.areaSqFt),
+  image: v.productImage,
+  installedImage: v.installedImage,
+  imageAlt: v.productAlt,
+  installedAlt: v.installedAlt,
+  description: v.description,
+  features: [
+    '5mm Laminated CPC Core',
+    'Direct-to-Wall with VERSAglue',
+    'Bends on Curved Surfaces',
+    '100% Waterproof & Termite Proof',
+    '25-Year Warranty',
+  ],
+  specs: [
+    { label: 'Design Code', value: v.code },
+    { label: 'Series', value: v.seriesLabel },
+    { label: 'Sheet Size', value: v.dimensions },
+    { label: 'Thickness', value: `${v.thicknessMm}mm` },
+    { label: 'Coverage', value: `${v.areaSqFt} sq.ft / sheet` },
+    { label: 'Weight', value: `~${v.weightKg} kg / sheet` },
+    { label: 'Wholesale Price', value: `₹${v.pricePerSqFt} / sq.ft (₹${v.pricePerSheet.toLocaleString('en-IN')} / sheet)` },
+  ],
+  boxInfo: `1 sheet covers ${v.areaSqFt} sq.ft (${v.dimensions})`,
+  moqInfo: 'Minimum order 50 boxes / sheets equivalent. Mixed designs allowed in one consignment for dealers and project buyers.',
+  parentHref: '/wall-panels/versasheet',
+  parentLabel: 'Versasheet 5mm CPC',
+  keyword: 'versasheet 5mm cpc wall panel wholesale',
+}));
+
+export const ALL_DESIGNS: DesignEntry[] = [...panelEntries, ...spcEntries, ...grassEntries, ...versasheetEntries];
 
 export function getDesignBySlug(slug: string): DesignEntry | undefined {
   return ALL_DESIGNS.find((d) => d.slug === slug.toLowerCase());

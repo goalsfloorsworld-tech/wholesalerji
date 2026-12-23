@@ -54,6 +54,15 @@ const SERIES_ROWS = [
     coverage: '30 sq.ft / box',
     size: '2900mm, 3 widths',
   },
+  {
+    series: 'Versasheet 5mm Laminated CPC Panels',
+    href: '/wall-panels/versasheet',
+    designs: '66 finishes (VS-105–VS-911)',
+    price: '₹120 / sq.ft (₹4,650 / sheet)',
+    box: 'Full sheet (Zero Plywood)',
+    coverage: '38.75 sq.ft / sheet',
+    size: '2950 × 1220mm (5mm)',
+  },
 ];
 
 const FAQS = [
@@ -99,8 +108,8 @@ export default function WallPanelWholesaleSections() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
       {/* Price + MOQ table */}
-      <section className="bg-stone-950 text-stone-100 py-16 px-4 sm:px-8 lg:px-12 border-t border-stone-800">
-        <div className="max-w-7xl mx-auto">
+      <section className="bg-stone-950 text-stone-100 py-14 px-4 sm:px-8 lg:px-12 border-t border-stone-800">
+        <div className="w-full">
           <p className="uppercase tracking-[0.3em] text-amber-500 text-xs font-bold mb-3">
             Wall Panel Wholesale Price · India
           </p>

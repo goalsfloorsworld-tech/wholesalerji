@@ -89,30 +89,33 @@ export default function DesignsIndexPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <Navbar currentPath="/designs" />
       <main className="flex-1 pb-14">
-        <section className="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12 pt-24 sm:pt-28 pb-4">
-          <p className="uppercase tracking-[0.25em] text-amber-600 dark:text-amber-500 text-xs font-bold mb-2">
-            Wholesale Design Catalog · India
-          </p>
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight">
-            {ALL_DESIGNS.length} Wholesale Designs
-          </h1>
-          <p className="text-sm sm:text-base text-stone-600 dark:text-stone-400 max-w-3xl mt-3 leading-relaxed">
-            Interior wall panel designs for living rooms, bedrooms and commercial walls, plus SPC
-            flooring and artificial grass — open any design to see its price, box packing, MOQ and
-            specifications. Browse by range:{' '}
-            <a href="/wall-panels/primo" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">Primo PVC wall panel designs</a>,{' '}
-            <a href="/wall-panels/elite" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">Elite marble-look PVC designs</a>,{' '}
-            <a href="/wall-panels/primo-fluted" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">fluted WPC panel designs</a>,{' '}
-            <a href="/wall-panels/contour" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">contour wall panel designs</a>,{' '}
-            <a href="/spc-flooring" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">SPC flooring</a> and{' '}
-            <a href="/artificial-grass" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">artificial grass</a>.
-            Wholesale supply for dealers, distributors, builders and contractors across India.
-            WhatsApp:{' '}
-            <a href="https://wa.me/919217400163" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">
-              +91 92174 00163
-            </a>
-            .
-          </p>
+        <section className="w-full px-4 sm:px-8 lg:px-12 pt-24 sm:pt-28 pb-4">
+          <div className="max-w-4xl mx-auto text-center">
+            <p className="uppercase tracking-[0.25em] text-amber-600 dark:text-amber-500 text-xs font-bold mb-2">
+              Wholesale Design Catalog · India
+            </p>
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight">
+              {ALL_DESIGNS.length} Wholesale Designs
+            </h1>
+            <p className="text-sm sm:text-base text-stone-600 dark:text-stone-400 max-w-3xl mx-auto mt-3 leading-relaxed">
+              Interior wall panel designs for living rooms, bedrooms and commercial walls, plus SPC
+              flooring and artificial grass — open any design to see its price, box packing, MOQ and
+              specifications. Browse by range:{' '}
+              <a href="/wall-panels/primo" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">Primo PVC wall panel designs</a>,{' '}
+              <a href="/wall-panels/elite" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">Elite marble-look PVC designs</a>,{' '}
+              <a href="/wall-panels/primo-fluted" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">fluted WPC panel designs</a>,{' '}
+              <a href="/wall-panels/contour" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">contour wall panel designs</a>,{' '}
+              <a href="/wall-panels/versasheet" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">Versasheet 5mm CPC</a>,{' '}
+              <a href="/spc-flooring" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">SPC flooring</a> and{' '}
+              <a href="/artificial-grass" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">artificial grass</a>.
+              Wholesale supply for dealers, distributors, builders and contractors across India.
+              WhatsApp:{' '}
+              <a href="https://wa.me/919217400163" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">
+                +91 92174 00163
+              </a>
+              .
+            </p>
+          </div>
         </section>
         <DesignFilterGrid designs={ALL_DESIGNS} />
       </main>

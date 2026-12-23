@@ -7,11 +7,14 @@ import { toAbsoluteImageUrl } from '@/lib/imageUtils';
 import GalleryClient from './GalleryClient';
 
 export const metadata: Metadata = {
-  title: 'Wall Panel Designs & Installed Photos | PVC Wall Panel Gallery India | WholesalerJi',
+  title: 'Wall Panel Designs & Installed Photos | Versasheet & PVC Wall Panel Gallery India | WholesalerJi',
   description:
-    'Browse 49 real installed wall panel design photos — Primo PVC panels ₹499/pc, Elite marble-look PVC panels ₹549/pc and WPC fluted panels ₹599/pc. Wholesale supply to dealers across India, MOQ 50 boxes.',
+    'Browse 124 real installed wall panel design photos — Versasheet 5mm CPC ₹120/sq.ft, Primo PVC ₹499/pc, Elite marble-look PVC ₹549/pc, Primo Fluted & Elite Fluted WPC ₹599/pc. Wholesale supply to dealers across India.',
   keywords: [
     'wall panel installed photos',
+    'versasheet wall panel installed photos',
+    'elite fluted wall panel photos',
+    'versasheet wall panel designs india',
     'wall panel designs india',
     'pvc wall panel installed images',
     'fluted panel living room photos',
@@ -26,9 +29,9 @@ export const metadata: Metadata = {
     canonical: 'https://wholesalerji.com/wall-panels-gallery',
   },
   openGraph: {
-    title: 'Wall Panel Designs & Installed Photos Gallery | WholesalerJi India',
+    title: 'Wall Panel Designs & Installed Photos Gallery | Versasheet, Fluted & PVC | WholesalerJi India',
     description:
-      '49 real installed wall panel project photos across Primo PVC, Elite marble-look PVC and WPC fluted panels, supplied wholesale to dealers across India.',
+      '124 real installed wall panel project photos across Versasheet 5mm CPC, Primo PVC, Elite marble-look PVC, Primo Fluted and Elite Fluted WPC panels, supplied wholesale across India.',
     url: 'https://wholesalerji.com/wall-panels-gallery',
     siteName: 'WholesalerJi',
     locale: 'en_IN',
@@ -58,9 +61,9 @@ export default function WallPanelsGalleryPage() {
   const gallerySchema = {
     '@context': 'https://schema.org',
     '@type': 'ImageGallery',
-    name: 'Installed Wall Panels Real Project Gallery — WholesalerJi',
+    name: 'Installed Wall Panels Real Project Gallery — Versasheet, Fluted & PVC | WholesalerJi',
     description:
-      '49 verified real installation photos of Primo PVC wall panels, Elite marble-look PVC panels and WPC fluted panels across dealer, builder and contractor projects in India.',
+      '124 verified real installation photos of Versasheet 5mm laminated CPC wall panels, Primo PVC wall panels, Elite marble-look PVC panels, Primo Fluted & Elite Fluted WPC panels across India.',
     url: `${baseUrl}/wall-panels-gallery`,
     provider: {
       '@type': 'Organization',
@@ -161,7 +164,7 @@ export default function WallPanelsGalleryPage() {
           </h1>
 
           <p className="text-sm sm:text-base text-stone-600 dark:text-stone-300 leading-relaxed font-normal text-center max-w-2xl mx-auto">
-            Real installation photography from dealer, builder, contractor and architect projects across India. Explore 12-inch Primo PVC wall panels, Elite marble-look PVC panels and architectural WPC fluted panels — wholesale supply with MOQ 50 boxes and pan-India dispatch.
+            Real installation photography from dealer, builder, contractor and architect projects across India. Explore Versasheet 5mm multilayer laminated CPC wall panels, 12-inch Primo PVC panels, Elite marble-look PVC panels and WPC fluted panels — wholesale supply with pan-India dispatch.
           </p>
         </header>
 
@@ -274,6 +277,30 @@ export default function WallPanelsGalleryPage() {
                 className="inline-flex items-center justify-between px-4 py-2.5 rounded-xl bg-stone-100 dark:bg-stone-800 hover:bg-amber-500 hover:text-stone-950 dark:hover:bg-amber-500 dark:hover:text-stone-950 text-stone-800 dark:text-stone-200 text-xs font-bold transition-all"
               >
                 <span>Explore Elite Fluted Catalog</span>
+                <span className="text-amber-500 group-hover:text-stone-950 transition-colors">→</span>
+              </Link>
+            </div>
+
+            {/* Versasheet 5mm CPC */}
+            <div className="md:col-span-2 group p-6 rounded-2xl bg-white dark:bg-stone-900 border border-stone-200/90 dark:border-stone-800 hover:border-amber-500/50 flex flex-col justify-between shadow-xs transition-all duration-300">
+              <div>
+                <div className="flex items-center justify-between gap-3 mb-2.5">
+                  <h3 className="text-base sm:text-lg font-bold text-stone-950 dark:text-white">
+                    Versasheet 5mm Laminated CPC Wall Panels (66 Designs)
+                  </h3>
+                  <span className="text-xs font-black text-amber-500 dark:text-amber-400 bg-amber-500/10 px-2.5 py-1 rounded-lg border border-amber-500/20 shrink-0">
+                    ₹120 / SQ.FT
+                  </span>
+                </div>
+                <p className="text-xs sm:text-sm text-stone-600 dark:text-stone-400 leading-relaxed mb-5">
+                  Full 2950 × 1220 mm (38.75 sq.ft) multilayer laminated Calcium Polymer Composite wall sheets in timber veneer, AB bookmatch marble, stone, metallic & matte leather finishes. Direct-to-wall installation with VERSAglue without plywood, Class B1 fire rated & 25-year warranty.
+                </p>
+              </div>
+              <Link
+                href="/wall-panels/versasheet"
+                className="inline-flex items-center justify-between px-4 py-2.5 rounded-xl bg-stone-100 dark:bg-stone-800 hover:bg-amber-500 hover:text-stone-950 dark:hover:bg-amber-500 dark:hover:text-stone-950 text-stone-800 dark:text-stone-200 text-xs font-bold transition-all"
+              >
+                <span>Explore All 66 Versasheet Designs</span>
                 <span className="text-amber-500 group-hover:text-stone-950 transition-colors">→</span>
               </Link>
             </div>

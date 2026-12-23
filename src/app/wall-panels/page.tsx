@@ -1,9 +1,10 @@
 import React, { Suspense } from 'react';
 import { Metadata } from 'next';
+import Link from 'next/link';
+import Image from 'next/image';
 import Navbar from '@/components/Navbar';
 import WallPanelsExperience from '@/components/WallPanelsExperience';
 import WallPanelWholesaleSections from '@/components/WallPanelWholesaleSections';
-import DesignLinksGrid from '@/components/designs/DesignLinksGrid';
 
 export const metadata: Metadata = {
   title: 'Wall Panel Wholesale in India | PVC & Fluted Wall Panel Supplier | WholesalerJi',
@@ -104,6 +105,12 @@ export default async function WallPanelsPage({ searchParams }: WallPanelsPagePro
           position: 5,
           url: 'https://wholesalerji.com/wall-panels/contour',
           name: 'Contour 25mm Curved CPC Wall Panels'
+        },
+        {
+          '@type': 'ListItem',
+          position: 6,
+          url: 'https://wholesalerji.com/wall-panels/versasheet',
+          name: 'Versasheet 5mm Multilayer Laminated CPC Wall Panels'
         }
       ]
     }
@@ -138,11 +145,88 @@ export default async function WallPanelsPage({ searchParams }: WallPanelsPagePro
           <WallPanelsExperience initialCollection={initialCollection} />
         </Suspense>
         <WallPanelWholesaleSections />
-        <DesignLinksGrid
-          seriesKey="primo"
-          title="Primo PVC Designs — Every Design Has Its Own Page"
-          subtitle="Open any design to see its price, box packing, MOQ and specifications. Designs from the other series are on their series pages and in the /designs catalog."
-        />
+
+        {/* Other Product Categories Outside Wall Panels */}
+        <section className="w-full px-4 sm:px-8 lg:px-12 py-14 bg-stone-50 dark:bg-stone-950 text-stone-900 dark:text-stone-100 border-t border-stone-200 dark:border-stone-800">
+          <div className="w-full">
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+              <div>
+                <p className="uppercase tracking-[0.28em] text-amber-600 dark:text-amber-500 text-xs font-bold mb-2">
+                  Explore Beyond Wall Panels
+                </p>
+                <h2 className="text-3xl sm:text-5xl font-black tracking-tight text-stone-900 dark:text-white">
+                  Flooring &amp; Landscape Wholesale
+                </h2>
+              </div>
+              <Link
+                href="/designs"
+                className="text-xs font-mono font-bold uppercase tracking-wider text-amber-600 dark:text-amber-400 hover:underline whitespace-nowrap"
+              >
+                View All 153 Designs →
+              </Link>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+              <Link
+                href="/spc-flooring"
+                className="group relative rounded-3xl overflow-hidden bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 hover:border-amber-500/60 transition-all shadow-sm hover:shadow-xl flex flex-col"
+              >
+                <div className="relative h-64 sm:h-72 w-full overflow-hidden bg-stone-200 dark:bg-stone-800">
+                  <Image
+                    src="/images/def2qsxjg/f_auto,q_auto/v1792831101/spc-flooring-295-natural-warm-oak-installed-wholesalerji-gurgaon.jpg"
+                    alt="SPC Flooring Wholesale India — 100% Waterproof Stone Plastic Composite Click-Lock Flooring by WholesalerJi"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                    className="object-cover group-hover:scale-105 transition-transform duration-700"
+                  />
+                  <div className="absolute top-4 left-4 px-3 py-1 rounded-full bg-stone-950/85 text-amber-400 text-[11px] font-mono font-bold uppercase tracking-wider">
+                    4mm + IXPE Click-Lock
+                  </div>
+                </div>
+                <div className="p-6 sm:p-8 flex items-end justify-between gap-4">
+                  <div>
+                    <h3 className="text-2xl sm:text-3xl font-black text-stone-900 dark:text-white group-hover:text-amber-600 dark:group-hover:text-amber-400 transition-colors mb-1.5">
+                      SPC Flooring Wholesale
+                    </h3>
+                    <p className="text-xs sm:text-sm text-stone-600 dark:text-stone-400 leading-relaxed">
+                      15 natural wood plank finishes in 100% waterproof, termite-proof rigid Stone Plastic Composite flooring from ₹85/sq.ft.
+                    </p>
+                  </div>
+                  <span className="text-2xl text-amber-500 group-hover:translate-x-1.5 transition-transform shrink-0">→</span>
+                </div>
+              </Link>
+
+              <Link
+                href="/artificial-grass"
+                className="group relative rounded-3xl overflow-hidden bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 hover:border-amber-500/60 transition-all shadow-sm hover:shadow-xl flex flex-col"
+              >
+                <div className="relative h-64 sm:h-72 w-full overflow-hidden bg-stone-200 dark:bg-stone-800">
+                  <Image
+                    src="/images/def2qsxjg/f_auto,q_auto/v1792835887/balcony_after_turf.jpg"
+                    alt="Artificial Grass Wholesale India — UV Stabilized Balcony, Rooftop & Designer Turf Rolls by WholesalerJi"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                    className="object-cover group-hover:scale-105 transition-transform duration-700"
+                  />
+                  <div className="absolute top-4 left-4 px-3 py-1 rounded-full bg-stone-950/85 text-amber-400 text-[11px] font-mono font-bold uppercase tracking-wider">
+                    25mm – 50mm · UV Ready
+                  </div>
+                </div>
+                <div className="p-6 sm:p-8 flex items-end justify-between gap-4">
+                  <div>
+                    <h3 className="text-2xl sm:text-3xl font-black text-stone-900 dark:text-white group-hover:text-amber-600 dark:group-hover:text-amber-400 transition-colors mb-1.5">
+                      Artificial Grass Wholesale
+                    </h3>
+                    <p className="text-xs sm:text-sm text-stone-600 dark:text-stone-400 leading-relaxed">
+                      Landscape &amp; designer geometric turf rolls built for Indian balconies, terraces, lawns, and commercial patios from ₹45/sq.ft.
+                    </p>
+                  </div>
+                  <span className="text-2xl text-amber-500 group-hover:translate-x-1.5 transition-transform shrink-0">→</span>
+                </div>
+              </Link>
+            </div>
+          </div>
+        </section>
       </main>
     </div>
   );

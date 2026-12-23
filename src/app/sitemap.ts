@@ -10,6 +10,7 @@ import {
   CONTOUR_WALL_PANELS,
 } from '@/data/wallPanelsData';
 import { ALL_ARTIFICIAL_GRASS } from '@/data/artificialGrassData';
+import { VERSASHEET_DESIGNS } from '@/data/versasheetData';
 import { toAbsoluteImageUrl } from '@/lib/imageUtils';
 import type { PanelProduct } from '@/data/types';
 import { ALL_DESIGNS } from '@/data/designs/designCatalog';
@@ -135,6 +136,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       `${baseUrl}/images/def2qsxjg/f_auto,q_auto/v1792831101/spc-flooring-295-natural-warm-oak-installed-wholesalerji-gurgaon.jpg`,
       `${baseUrl}/images/def2qsxjg/f_auto,q_auto/v1792831480/spc_installed_home.jpg`,
     ],
+    '/wall-panels/versasheet': Array.from(
+      new Set(
+        VERSASHEET_DESIGNS.flatMap((d) => [
+          toAbsoluteImageUrl(d.installedImage, baseUrl),
+          toAbsoluteImageUrl(d.productImage, baseUrl),
+        ])
+      )
+    ),
   };
 
   // Update this date whenever site pages change, so Google recrawls changed pages.
@@ -154,6 +163,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     '/wall-panels/primo-fluted',
     '/wall-panels/elite-fluted',
     '/wall-panels/contour',
+    '/wall-panels/versasheet',
     '/wall-panel-supplier-india',
     '/designs',
   ];
@@ -166,7 +176,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       route === '/wall-panels' ||
       route === '/wall-panels-gallery' ||
       route === '/artificial-grass' ||
-      route === '/spc-flooring'
+      route === '/spc-flooring' ||
+      route === '/wall-panels/versasheet'
         ? 'weekly'
         : 'monthly',
     priority:
@@ -175,7 +186,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         : route === '/wall-panels' ||
           route === '/wall-panels-gallery' ||
           route === '/artificial-grass' ||
-          route === '/spc-flooring'
+          route === '/spc-flooring' ||
+          route === '/wall-panels/versasheet'
         ? 0.9
         : 0.8,
     images: PAGE_IMAGES[route] || [],

@@ -131,7 +131,7 @@ export default function WallPanelsExperience({ initialCollection = 'all' }: Wall
           <div className="absolute inset-0 bg-gradient-to-b from-stone-50/60 via-stone-50/80 to-stone-50 dark:from-stone-950/20 dark:via-stone-950/60 dark:to-stone-950" />
         </div>
         
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center text-center mt-16">
+        <div className="relative z-10 w-full px-4 sm:px-8 lg:px-12 flex flex-col items-center text-center mt-16">
           <span className="text-amber-600 dark:text-amber-500 tracking-[0.2em] uppercase text-xs sm:text-sm font-semibold mb-6 block">WholesalerJi Architectural Materials</span>
           <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-black text-stone-900 dark:text-white tracking-tighter leading-[1.05] max-w-5xl">
             Wholesale Wall Panels,<br />
@@ -162,8 +162,8 @@ export default function WallPanelsExperience({ initialCollection = 'all' }: Wall
       </section>
 
       {/* 3. FEATURED PANEL STORY EXPERIENCE (ALTERNATING) */}
-      <section className="bg-stone-50 dark:bg-stone-950 relative z-10 overflow-hidden transition-colors py-12 pb-32">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-24 sm:space-y-32">
+      <section className="bg-stone-50 dark:bg-stone-950 relative z-10 overflow-hidden transition-colors py-12 pb-24">
+        <div className="w-full px-4 sm:px-8 lg:px-12 space-y-24 sm:space-y-28">
           {flagshipPanels.map((panel, idx) => {
             const isEven = idx % 2 === 0;
             return (
@@ -257,41 +257,42 @@ export default function WallPanelsExperience({ initialCollection = 'all' }: Wall
       </section>
 
       {/* 4. COLLECTION TRANSITION & 5. MATERIAL CATEGORIES */}
-      <section id="collections" className="py-32 px-4 sm:px-6 lg:px-8 bg-stone-100 dark:bg-stone-900 border-t border-stone-200 dark:border-stone-800 transition-colors overflow-hidden">
-        <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-20">
+      <section id="collections" className="py-24 px-4 sm:px-8 lg:px-12 bg-stone-100 dark:bg-stone-900 border-t border-stone-200 dark:border-stone-800 transition-colors overflow-hidden">
+        <div className="w-full">
+          <div className="text-center mb-14">
             <span className="text-amber-600 dark:text-amber-500 text-xs uppercase tracking-[0.3em] font-bold block mb-3">Explore the Catalog</span>
             <h2 className="text-5xl md:text-6xl font-black text-stone-900 dark:text-white tracking-tight">Collections</h2>
           </div>
           
-          {/* ARCHITECTURAL FLEX ACCORDION FOR COLLECTIONS */}
-          <div className="flex flex-col md:flex-row h-[500px] gap-3 md:gap-4 mb-32">
+          {/* ARCHITECTURAL FLEX ACCORDION FOR COLLECTIONS (Vertical when collapsed, smooth horizontal on hover) */}
+          <div className="flex flex-col md:flex-row h-auto md:h-[500px] gap-3 md:gap-4 mb-24">
             {[
               { name: 'Primo Series', href: '/wall-panels/primo', desc: 'Classic Wood & Warm Neutrals', img: '/images/def2qsxjg/f_auto,q_auto/v1790874187/GF-302_Premium_Pvc_Panel_Primo_Series_in_living_room.jpg' },
               { name: 'Elite Series', href: '/wall-panels/elite', desc: 'UV High-Gloss Marble', img: '/images/def2qsxjg/f_auto,q_auto/v1790908763/GF-401_installed_image_in_hall.png' },
               { name: 'Primo Fluted', href: '/wall-panels/primo-fluted', desc: 'WPC Architectural Louvers', img: '/images/def2qsxjg/f_auto,q_auto/v1790929841/FP-702_installed_image_in_room.jpg' },
               { name: 'Elite Fluted', href: '/wall-panels/elite-fluted', desc: 'Premium WPC Texture', img: '/images/def2qsxjg/f_auto,q_auto/v1791125624/charcoal_fluted_office_insitu.jpg' },
-              { name: 'Contour Series', href: '/wall-panels/contour', desc: '25mm Curved CPC Panels', img: '/images/dcezlxt8r/f_auto,q_auto/v1796216562/contour-windsor-oak-installed.jpg' }
+              { name: 'Contour Series', href: '/wall-panels/contour', desc: '25mm Curved CPC Panels', img: '/images/dcezlxt8r/f_auto,q_auto/v1796216562/contour-windsor-oak-installed.jpg' },
+              { name: 'Versasheet 5mm', href: '/wall-panels/versasheet', desc: '66 Laminated CPC Finishes', img: '/images/dcezlxt8r/f_auto,q_auto/VS-501-Installed.jpg' }
             ].map((col) => (
               <a 
                 key={col.href} 
                 href={col.href} 
-                className="group relative flex-1 md:hover:flex-[3] transition-all duration-[800ms] ease-[cubic-bezier(0.25,1,0.5,1)] rounded-3xl overflow-hidden bg-stone-950 block"
+                className="group relative h-32 md:h-auto flex-none md:flex-1 md:hover:flex-[3.2] transition-all duration-[800ms] ease-[cubic-bezier(0.25,1,0.5,1)] rounded-3xl overflow-hidden bg-stone-950 block"
               >
                 <Image 
                   src={col.img} 
                   alt={col.name} 
                   fill 
                   sizes="(max-width: 768px) 100vw, 33vw" 
-                  className="object-cover opacity-60 md:opacity-40 group-hover:opacity-100 group-hover:scale-105 transition-all duration-[800ms]" 
+                  className="object-cover opacity-60 md:opacity-45 group-hover:opacity-100 group-hover:scale-105 transition-all duration-[800ms]" 
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/25 to-transparent" />
                 
-                <div className="absolute bottom-6 left-6 md:bottom-8 md:left-8 flex flex-col justify-end">
-                  <h3 className="text-2xl md:text-3xl font-black text-white mb-2 whitespace-nowrap transform md:-translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                <div className="absolute inset-x-0 bottom-0 p-5 md:p-7 flex flex-col justify-end">
+                  <h3 className="text-2xl md:text-3xl font-black text-white whitespace-nowrap origin-bottom-left md:-rotate-90 md:translate-x-9 md:translate-y-2 md:group-hover:rotate-0 md:group-hover:translate-x-0 md:group-hover:translate-y-0 transition-all duration-500 ease-[cubic-bezier(0.25,1,0.5,1)] mb-1">
                     {col.name}
                   </h3>
-                  <p className="text-sm text-stone-300 opacity-100 md:opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100 whitespace-nowrap font-medium">
+                  <p className="text-xs sm:text-sm text-stone-300 opacity-100 md:opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100 whitespace-nowrap font-medium">
                     {col.desc}
                   </p>
                 </div>
@@ -299,11 +300,12 @@ export default function WallPanelsExperience({ initialCollection = 'all' }: Wall
             ))}
           </div>
           
-          {/* MASSIVE TYPOGRAPHY ROWS FOR MATERIALS */}
-          <div className="max-w-5xl mx-auto">
-            <h2 className="text-xs text-stone-500 dark:text-stone-400 uppercase tracking-[0.3em] mb-10 font-bold text-center">Core Materials</h2>
-            <div className="border-t-2 border-stone-300 dark:border-stone-800/80">
+          {/* COMPACT ARCHITECTURAL ROWS FOR MATERIALS */}
+          <div className="w-full">
+            <h2 className="text-xs text-stone-500 dark:text-stone-400 uppercase tracking-[0.3em] mb-6 font-bold text-center">Core Materials</h2>
+            <div className="border-t border-stone-300 dark:border-stone-800/80">
               {[
+                { name: 'Versasheet 5mm CPC', href: '/wall-panels/versasheet', tag: 'Bendable 4x9.75ft Laminated Sheets' },
                 { name: 'CPC Contour Panels', href: '/wall-panels/contour', tag: '25mm Curved Architectural' },
                 { name: 'WPC Louvers', href: '/wall-panels/primo-fluted', tag: 'Exterior/Interior Grade' },
                 { name: 'PVC Marble', href: '/wall-panels/elite', tag: 'High-Gloss Finish' },
@@ -312,20 +314,20 @@ export default function WallPanelsExperience({ initialCollection = 'all' }: Wall
                 <a 
                   key={mat.href} 
                   href={mat.href} 
-                  className="group block border-b-2 border-stone-300 dark:border-stone-800/80 relative overflow-hidden"
+                  className="group block border-b border-stone-300 dark:border-stone-800/80 relative overflow-hidden"
                 >
                   {/* Hover background wipe */}
                   <div className="absolute inset-0 bg-amber-500 transform origin-bottom scale-y-0 group-hover:scale-y-100 transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] z-0" />
                   
-                  <div className="relative z-10 flex flex-col md:flex-row md:items-center justify-between py-10 px-4 sm:px-8 gap-4">
-                    <h3 className="text-4xl sm:text-5xl md:text-7xl font-black text-stone-900 dark:text-white group-hover:text-stone-950 transition-colors duration-300 tracking-tighter">
+                  <div className="relative z-10 flex items-center justify-between py-4 sm:py-5 px-3 sm:px-6 gap-4">
+                    <h3 className="text-xl sm:text-3xl lg:text-4xl font-black text-stone-900 dark:text-white group-hover:text-stone-950 transition-colors duration-300 tracking-tight whitespace-nowrap">
                       {mat.name}
                     </h3>
-                    <div className="flex items-center gap-6 justify-between md:justify-end w-full md:w-auto">
-                      <span className="text-xs sm:text-sm uppercase tracking-[0.2em] text-stone-500 group-hover:text-stone-800 transition-colors duration-300 font-bold text-right">
+                    <div className="flex items-center gap-4 sm:gap-6 justify-end shrink-0">
+                      <span className="hidden sm:inline text-xs uppercase tracking-[0.18em] text-stone-500 group-hover:text-stone-800 transition-colors duration-300 font-bold text-right">
                         {mat.tag}
                       </span>
-                      <span className="text-3xl sm:text-4xl text-stone-300 dark:text-stone-700 group-hover:text-stone-950 transition-colors duration-300 transform group-hover:translate-x-4">
+                      <span className="text-xl sm:text-2xl text-stone-400 dark:text-stone-600 group-hover:text-stone-950 transition-all duration-300 transform group-hover:translate-x-2">
                         →
                       </span>
                     </div>
@@ -339,8 +341,8 @@ export default function WallPanelsExperience({ initialCollection = 'all' }: Wall
       </section>
 
       {/* B2B PROJECT USE CASES */}
-      <section className="py-24 bg-white dark:bg-stone-100 text-stone-950 px-4 border-t border-stone-200 dark:border-stone-300 transition-colors">
-        <div className="max-w-7xl mx-auto">
+      <section className="py-20 bg-white dark:bg-stone-100 text-stone-950 px-4 sm:px-8 lg:px-12 border-t border-stone-200 dark:border-stone-300 transition-colors">
+        <div className="w-full">
           <div className="text-center mb-16">
             <h2 className="text-3xl sm:text-4xl font-black mb-4">Engineered for Project Success</h2>
             <p className="text-stone-600 max-w-2xl mx-auto font-medium">We partner with professionals across the construction and design industry to deliver reliable, high-volume material supply.</p>
@@ -363,8 +365,8 @@ export default function WallPanelsExperience({ initialCollection = 'all' }: Wall
       </section>
 
       {/* WHOLESALERJI DIFFERENCE */}
-      <section className="py-24 bg-stone-900 text-white px-4">
-        <div className="max-w-7xl mx-auto">
+      <section className="py-20 bg-stone-900 text-white px-4 sm:px-8 lg:px-12">
+        <div className="w-full">
           <h2 className="text-3xl sm:text-4xl font-black mb-16 text-center">The WholesalerJi Difference</h2>
           
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-12">
