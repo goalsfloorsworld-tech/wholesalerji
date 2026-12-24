@@ -393,7 +393,7 @@ export default function EliteFlutedSeriesTemplate({
 
         {/* Center Typography: ONLY ELITE FLUTED */}
         <div className="relative z-10 w-full flex-1 flex flex-col items-center justify-center px-4 text-center pointer-events-none">
-          <h1 className="sr-only">Elite Fluted Wall Panels Gurgaon | 9mm WPC Louvers</h1>
+          <h1 className="sr-only">Fluted Panel Price in India | Elite Fluted WPC 9mm Louvers Wholesale</h1>
           <h2 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-black tracking-wider uppercase text-transparent bg-clip-text bg-gradient-to-b from-white via-stone-100 to-stone-400 drop-shadow-[0_15px_40px_rgba(0,0,0,0.9)] select-none">
             ELITE FLUTED
           </h2>
@@ -1076,9 +1076,9 @@ export default function EliteFlutedSeriesTemplate({
                 <Truck className="w-8 h-8" />
               </div>
               <div>
-                <h4 className="text-lg font-bold text-white mb-1">Gurugram Hub Dispatch</h4>
+                <h4 className="text-lg font-bold text-white mb-1">Pan-India Wholesale Dispatch</h4>
                 <p className="text-xs text-stone-400 font-light max-w-xl">
-                  Local 2-hour dispatch across DLF Phase 1–5 & Sohna Road. Scheduled 24-hour delivery for Delhi NCR. Pan-India containerized freight to metros within 72 hours.
+                  Bulk orders are dispatched pan-India for dealers, distributors, builders and contractors. Share your city and quantity on WhatsApp for freight and delivery timelines.
                 </p>
               </div>
             </div>
@@ -1243,7 +1243,7 @@ export default function EliteFlutedSeriesTemplate({
             Have an Architectural Project in Mind?
           </h2>
           <p className="text-stone-600 dark:text-stone-400 font-light max-w-2xl mx-auto text-sm sm:text-base leading-relaxed mb-10">
-            Connect with our technical procurement desk in Gurgaon. Request mill-direct box pricing, physical timber louver swatch deliveries, or custom project estimations.
+            Connect with our wholesale procurement desk for pan-India supply. Request mill-direct box pricing, physical timber louver swatch deliveries, or custom project estimations.
           </p>
 
           {/* Animated Procurement Button (Ring) */}
@@ -1283,7 +1283,7 @@ export default function EliteFlutedSeriesTemplate({
         onClose={() => setIsInquiryModalOpen(false)}
         title="Get Quote"
         subtitle={`Connect directly for ${selectedPanel.code} (${selectedPanel.name}) wholesale rates.`}
-        whatsappMessage={`Hi WholesalerJi, I want to inquire about Elite Fluted 9mm WPC Panels (${selectedPanel.code} - ${selectedPanel.name}) wholesale rates and delivery in Gurgaon/Delhi NCR.`}
+        whatsappMessage={`Hi WholesalerJi, I want to inquire about Elite Fluted 9mm WPC Panels (${selectedPanel.code} - ${selectedPanel.name}) wholesale rates and pan-India delivery.`}
         analyticsSource="elite-fluted-inquiry"
         panelCode={selectedPanel.code}
         onOpenForm={() => {

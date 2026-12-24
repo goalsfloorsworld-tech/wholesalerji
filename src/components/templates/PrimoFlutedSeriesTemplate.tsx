@@ -532,7 +532,7 @@ export default function PrimoFlutedSeriesTemplate({
         <div className="relative z-10 w-full flex-1 flex flex-col items-center justify-center px-4 text-center pointer-events-none">
           {/* Semantic H1 for SEO */}
           <h1 className="sr-only">
-            Primo Fluted WPC Wall Panels Gurgaon | Wholesale 9mm Louvers
+            Fluted Wall Panel Wholesale in India | Primo Fluted WPC 9mm Louvers
           </h1>
           <div className="sr-only">
             <p>{PRIMO_FLUTED_COLLECTION_META.description}</p>
@@ -765,7 +765,7 @@ export default function PrimoFlutedSeriesTemplate({
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent pointer-events-none" />
                       <div className="absolute bottom-3.5 left-4 right-4 flex items-center justify-between text-xs text-stone-300 font-mono">
-                        <span className="truncate mr-2">Installed Reference • Delhi NCR Hub</span>
+                        <span className="truncate mr-2">Installed Reference • Pan-India Wholesale</span>
                         <span className="text-amber-400 font-bold flex-shrink-0">Standard 9MM Ribs</span>
                       </div>
                     </div>
@@ -928,7 +928,7 @@ export default function PrimoFlutedSeriesTemplate({
                 Architectural Wall Panel Collections
               </h2>
               <p className="text-xs sm:text-sm text-stone-500 dark:text-stone-400 font-light mt-0.5">
-                Explore sister series engineered for bespoke luxury interiors across Delhi NCR
+                Explore sister series engineered for dealer, distributor and project supply across India
               </p>
             </div>
             <Link
@@ -1013,7 +1013,7 @@ export default function PrimoFlutedSeriesTemplate({
             Have an Architectural Project in Mind?
           </h2>
           <p className="text-stone-600 dark:text-stone-400 font-light max-w-2xl mx-auto text-xs sm:text-sm leading-relaxed mb-6">
-            Connect with our technical procurement desk in Gurgaon. Request mill-direct box pricing, physical timber louver swatch deliveries, or custom project estimations. We supply direct dealers and regional distributors, with minimum order quantity (MOQ) options for both showroom stocking and large project orders across India.
+            Connect with our wholesale procurement desk for pan-India supply. Request mill-direct box pricing, physical timber louver swatch deliveries, or custom project estimations. We supply direct dealers and regional distributors, with minimum order quantity (MOQ) options for both showroom stocking and large project orders across India.
           </p>
 
           <div className="flex items-center justify-center max-w-md mx-auto">
@@ -1033,7 +1033,7 @@ export default function PrimoFlutedSeriesTemplate({
           onClose={() => setIsInquiryModalOpen(false)}
           title="Get Quote"
           subtitle={`Connect directly for ${selectedPanel.code} (${selectedPanel.name}) wholesale rates.`}
-          whatsappMessage={`Hi WholesalerJi, I want to inquire about Primo Fluted 9mm WPC Panels (${selectedPanel.code} - ${selectedPanel.name}) wholesale rates and delivery in Gurgaon/Delhi NCR.`}
+          whatsappMessage={`Hi WholesalerJi, I want to inquire about Primo Fluted 9mm WPC Panels (${selectedPanel.code} - ${selectedPanel.name}) wholesale rates and pan-India delivery.`}
           analyticsSource="fluted-inquiry-modal"
           panelCode={selectedPanel.code}
           onOpenForm={() => {
