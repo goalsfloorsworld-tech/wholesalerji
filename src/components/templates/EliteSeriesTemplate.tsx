@@ -712,7 +712,7 @@ export default function EliteSeriesTemplate({
 
         {/* Semantic H1 for SEO */}
         <h1 className="sr-only">
-          Elite Panels - Luxury UV High-Gloss Italian Marble & Metallic Wall Panels | WholesalerJi
+          Elite Marble-Look PVC Wall Panels Wholesale in India | WholesalerJi
         </h1>
         <div className="sr-only">
           <p>{ELITE_COLLECTION_META.description}</p>
@@ -753,7 +753,7 @@ export default function EliteSeriesTemplate({
           <div className="flex items-center justify-center gap-3 mt-1.5 text-[10px] sm:text-[11px] font-mono text-stone-500">
             <span>Direct Mill Supply</span>
             <span className="text-amber-500/60">•</span>
-            <span>Sector 34 Gurugram Depot</span>
+            <span>Pan-India Wholesale Dispatch</span>
             <span className="text-amber-500/60">•</span>
             <span>Pan-India Logistics</span>
           </div>
@@ -801,7 +801,7 @@ export default function EliteSeriesTemplate({
               Tactile Precision. Specular High-Gloss.
             </h2>
             <p className="text-xs sm:text-sm text-stone-600 dark:text-stone-400 mt-2 font-light leading-relaxed">
-              Inspect the 5.0mm unplasticized solid core, 98% specular Italian marble topcoat, and precision tongue &amp; groove interlock engineered for permanent interior walls. As the manufacturer of Elite UV high-gloss marble wall panels, WholesalerJi supplies architects, contractors, and dealers across India with factory-direct bulk pricing.
+              Inspect the 5.0mm unplasticized solid core, 98% specular Italian marble topcoat, and precision tongue &amp; groove interlock engineered for permanent interior walls. As the manufacturer of Elite marble-look PVC wall panels, WholesalerJi supplies architects, contractors, and dealers across India with factory-direct bulk pricing.
             </p>
           </div>
 
@@ -811,7 +811,7 @@ export default function EliteSeriesTemplate({
             <div className="lg:col-span-7 relative w-full h-[320px] sm:h-[420px] md:h-[480px] rounded-3xl overflow-hidden bg-stone-900 border border-stone-200 dark:border-stone-800 shadow-xl group">
               <Image
                 src="/images/def2qsxjg/f_auto,q_auto/v1790401394/GF-401_Premium_Pvc_Panel_In_Gurgaon_installed_image.jpg"
-                alt="Installed real-world view of Elite GF-401 high-gloss Italian Statuario marble wall panel in Gurgaon living room"
+                alt="Installed real-world view of Elite GF-401 high-gloss Italian Statuario marble-look PVC wall panel in living room, India"
                 fill
                 sizes="(max-width: 1024px) 100vw, 58vw"
                 className="object-cover transition-transform duration-700 group-hover:scale-105"
@@ -944,7 +944,7 @@ export default function EliteSeriesTemplate({
               </h2>
             </div>
             <p className="text-xs sm:text-sm text-stone-600 dark:text-stone-400 max-w-md font-light leading-relaxed">
-              Explore how interior architects deploy the Elite 12-inch UV high-gloss series across Delhi NCR residences and commercial headquarters.
+              Explore how interior architects deploy the Elite 12-inch marble-look PVC series across residences and commercial headquarters in India.
             </p>
           </div>
 
@@ -1083,7 +1083,7 @@ export default function EliteSeriesTemplate({
               Engineered Beyond Ordinary Cladding.
             </h2>
             <p className="text-xs sm:text-sm text-stone-600 dark:text-stone-400 mt-2 font-light leading-relaxed">
-              Why leading luxury interior architects specify the Elite 12-inch UV high-gloss series for feature walls and ceilings.
+              Why leading luxury interior architects specify the Elite 12-inch marble-look PVC series for feature walls and ceilings.
             </p>
           </div>
 
@@ -1359,7 +1359,7 @@ export default function EliteSeriesTemplate({
                     { label: 'Flame Retardancy Rating', value: 'Class B1 (Self-Extinguishing, Zero Flame Spread)', highlight: true },
                     { label: 'Water Absorption Coefficient', value: '0.0% (100% Impermeable Damp/Seelan Wall Barrier)', highlight: true },
                     { label: 'Available Curated Finishes', value: '12 Finishes (Statuario, Marquina, Emperador, Armani, Floral)', highlight: false },
-                    { label: 'Primary Depot Hub', value: 'Sector 34, Gurugram, Haryana — 2-Hour NCR Dispatch', highlight: false },
+                    { label: 'Wholesale Dispatch', value: 'Pan-India bulk dispatch for dealers, distributors and projects', highlight: false },
                   ].map((row, i) => (
                     <tr
                       key={i}
@@ -1508,7 +1508,7 @@ export default function EliteSeriesTemplate({
                 Architectural Wall Panel Collections
               </h2>
               <p className="text-xs sm:text-sm text-stone-500 dark:text-stone-400 font-light mt-0.5">
-                Explore sister series engineered for bespoke luxury interiors across Delhi NCR
+                Explore sister series engineered for bespoke luxury interiors across India
               </p>
             </div>
             <Link
@@ -1606,7 +1606,7 @@ export default function EliteSeriesTemplate({
             Have a Wall in Mind?
           </h2>
           <p className="text-stone-600 dark:text-stone-400 font-light max-w-2xl mx-auto text-xs sm:text-sm leading-relaxed mb-6">
-            Connect with our technical procurement desk in Gurgaon. Request mill-direct box pricing, physical Italian marble swatch deliveries, or custom BOQ estimates.
+            Connect with our technical procurement desk. Request mill-direct box pricing, physical marble-look swatch deliveries, or custom BOQ estimates for pan-India dispatch.
           </p>
 
           {/* Action CTA */}
@@ -1630,7 +1630,7 @@ export default function EliteSeriesTemplate({
           onClose={() => setIsInquiryModalOpen(false)}
           title="Get Quote"
           subtitle={`Connect directly for ${selectedPanel.code} (${selectedPanel.name}) wholesale rates.`}
-          whatsappMessage={`Hi WholesalerJi, I want to inquire about Elite UV High-Gloss Marble Panels (${selectedPanel.code} - ${selectedPanel.name}) wholesale rates and delivery in Gurgaon/Delhi NCR.`}
+          whatsappMessage={`Hi WholesalerJi, I want to inquire about Elite Marble-Look PVC Wall Panels (${selectedPanel.code} - ${selectedPanel.name}) wholesale rates and pan-India delivery.`}
           analyticsSource="elite-inquiry-modal"
           panelCode={selectedPanel.code}
           onOpenForm={() => {

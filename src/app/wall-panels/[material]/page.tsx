@@ -400,7 +400,7 @@ export default async function MaterialPillarPage({ params }: Props) {
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Elite UV Marble Wall Panels",
+          "name": "Elite Marble-Look PVC Wall Panels",
           "item": "https://wholesalerji.com/wall-panels/elite"
         }
       ]
@@ -409,8 +409,8 @@ export default async function MaterialPillarPage({ params }: Props) {
     const productSchema = {
       "@context": "https://schema.org",
       "@type": "Product",
-      "name": "Elite UV High-Gloss Marble Wall Panels",
-      "description": "12-inch (300mm) seamless UV high-gloss Italian marble and metallic architectural wall panels. 5mm virgin polymer core, 100% waterproof, Class B1 flame retardant. Direct factory wholesale supply across India with pan-India dispatch.",
+      "name": "Elite Marble-Look PVC Wall Panels",
+      "description": "12-inch (300mm) seamless marble-look PVC and metallic architectural wall panels. 5mm virgin polymer core, 100% waterproof, Class B1 flame retardant. Direct factory wholesale supply across India with pan-India dispatch.",
       "image": "https://wholesalerji.com/images/def2qsxjg/f_auto,q_auto/v1790908763/GF-401_installed_image_in_hall.png",
       "sku": "GF-ELITE-SERIES",
       "mpn": "ELITE-300MM-5MM",
@@ -438,7 +438,7 @@ export default async function MaterialPillarPage({ params }: Props) {
     const itemListSchema = {
       "@context": "https://schema.org",
       "@type": "ItemList",
-      "name": "Elite UV High-Gloss Marble Wall Panels Collection",
+      "name": "Elite Marble-Look PVC Wall Panels Collection",
       "numberOfItems": ELITE_WALL_PANELS.length,
       "itemListElement": ELITE_WALL_PANELS.map((p, idx) => ({
         "@type": "ListItem",
@@ -462,7 +462,7 @@ export default async function MaterialPillarPage({ params }: Props) {
     const localBusinessSchema = {
       "@context": "https://schema.org",
       "@type": "HomeGoodsStore",
-      "name": "WholesalerJi — Elite UV Marble Wall Panels Depot",
+      "name": "WholesalerJi — Elite Marble-Look PVC Wall Panels Wholesale India",
       "image": "https://wholesalerji.com/images/def2qsxjg/f_auto,q_auto/v1790908763/GF-401_installed_image_in_hall.png",
       "telephone": "+919217400163",
       "url": "https://wholesalerji.com/wall-panels/elite",

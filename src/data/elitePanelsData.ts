@@ -52,7 +52,7 @@ export const ELITE_ACRONYM_DATA = [
     title: 'Immunity to Seelan & Moisture',
     tagline: '100% Waterproof Virgin Polymer Core',
     description:
-      'Immune to persistent capillary wall seepage, bubbling plaster, and termite infestation. Designed specifically for moisture-heavy apartments and villas across NCR and coastal regions.',
+      'Immune to persistent capillary wall seepage, bubbling plaster, and termite infestation. Designed specifically for moisture-heavy apartments and villas across India, including coastal regions.',
     image: '/images/def2qsxjg/f_auto,q_auto/v1790909662/GF-305_Marble_Look_Premium_Pvc_Panel_insatalled_image_in_dinning_room.jpg',
     alt: 'Elite GF-305 Italian Statuario marble wall panel installed in dining room setting',
   },
@@ -72,7 +72,7 @@ export const ELITE_ACRONYM_DATA = [
     description:
       'Pure manufacturer-direct rates starting from ₹549 per 12-inch panel. Complete wall transformation without the exorbitant labor, dust, or structural weight of heavy stone slabs.',
     image: '/images/def2qsxjg/f_auto,q_auto/v1790910313/GF-408_Pvc_Panel_Supplier_in_Gurgaon_installed_image_in_reception_area.jpg',
-    alt: 'Elite GF-408 UV marble wall panels installed in corporate office reception area in Gurgaon',
+    alt: 'Elite GF-408 marble-look PVC wall panels installed in corporate office reception area in India',
   },
 ];
 
@@ -525,7 +525,7 @@ export const ELITE_SPATIAL_SHOWCASE = [
     headline: 'Dramatic High-Contrast Portoro Marble Focal Point',
     description: 'Black Portoro marble with striking gold lightning veins creates monumental architectural authority in commercial lobbies and elevator foyers with zero recurring polishing.',
     image: '/images/def2qsxjg/f_auto,q_auto/v1790910313/GF-408_Pvc_Panel_Supplier_in_Gurgaon_installed_image_in_reception_area.jpg',
-    altText: 'Elite GF-408 Black Portoro Gold Vein wall panel installed in corporate reception area in Gurgaon',
+    altText: 'Elite GF-408 Black Portoro Gold Vein marble-look PVC wall panel installed in corporate reception area in India',
     stat: 'Heavy Footfall Proof',
   },
 ];
@@ -592,7 +592,7 @@ export const ELITE_PROCESS_STAGES = [
     step: '01',
     title: 'Sample Selection',
     subtitle: 'Physical Swatch Box',
-    description: 'Select your preferred finishes from 12 UV Italian marble and metallic options. Request a physical 300mm hand sample kit dispatched across Gurgaon and Delhi NCR.',
+    description: 'Select your preferred finishes from 12 marble-look and metallic options. Request a physical 300mm hand sample kit dispatched across India.',
   },
   {
     step: '02',
@@ -609,8 +609,8 @@ export const ELITE_PROCESS_STAGES = [
   {
     step: '04',
     title: 'Mill Depot Dispatch',
-    subtitle: '2-Hour Regional Fulfillment',
-    description: 'Order fulfills direct from our central warehouse in Nathupur, Gurugram (Pro No 143, Village Nathupur, Aswar Mohalla, Gurugram, Haryana 122002). Orders across Delhi NCR dispatch in 2 hours; pan-India transport delivers in 48–72 hours.',
+    subtitle: 'Pan-India Wholesale Dispatch',
+    description: 'Bulk orders dispatch pan-India for dealers, distributors, builders and contractors. Freight and delivery time for your city are confirmed on WhatsApp before order confirmation.',
   },
   {
     step: '05',
@@ -637,7 +637,7 @@ export const ELITE_TRADE_PERSONAS = [
     features: [
       '12 curated Italian Calacatta, Statuario, Onyx, and metallic finishes with 98% specular reflection.',
       'High-resolution PBR seamless texture maps for 3ds Max, SketchUp, and Lumion photorealistic renders.',
-      'Full 2.95m physical specimen delivery to architecture and interior studios across Gurgaon & Delhi NCR.',
+      'Full 2.95m physical specimen delivery to architecture and interior studios across India.',
     ],
   },
   {
@@ -670,7 +670,7 @@ export const ELITE_TRADE_PERSONAS = [
       'Pure manufacturer-direct trade pricing starting at ₹549/pc (MRP ₹1290) providing strong dealer margins.',
       'We supply direct dealers and regional distributors, with minimum order quantity (MOQ) options for both showroom stocking and large project orders.',
       'Compact 10-pc export cartons consume 70% less warehouse floor space than bulky 8x4 ft marble sheets.',
-      'Same-day stock replenishment directly from our Nathupur Gurugram central warehouse (Pro No 143, Village Nathupur, Aswar Mohalla, Gurugram, Haryana 122002).',
+      'Ready-stock replenishment with pan-India dispatch for dealer and distributor orders.',
     ],
   },
 ];
@@ -723,8 +723,8 @@ export const ELITE_SISTER_COLLECTIONS = [
 export const ELITE_FAQS: FAQItem[] = [
   {
     id: 'elite-1',
-    question: 'What is the price of UV marble sheet wall panels in Gurgaon?',
-    answer: 'The wholesale factory rate for Elite UV high-gloss marble panels is ₹549 per piece (12 inches wide, 9.5 feet long / ~₹58 per sq ft). Market showrooms in Gurgaon and Delhi NCR typically sell similar high-gloss panels for over ₹1200 per piece. Buying directly from WholesalerJi offers factory-direct savings. As the manufacturer, we offer bulk pricing tiers for distributors, dealers, and large-scale project orders across India.'
+    question: 'What is the wholesale price of marble-look PVC wall panels in India?',
+    answer: 'The wholesale factory rate for Elite marble-look PVC wall panels is ₹549 per piece (12 inches wide, 9.5 feet long / ~₹58 per sq ft), with a minimum order quantity of 50 boxes. WholesalerJi offers bulk pricing tiers for distributors, dealers, builders and large-scale project orders across India with pan-India dispatch.'
   },
   {
     id: 'elite-2',
@@ -743,7 +743,7 @@ export const ELITE_FAQS: FAQItem[] = [
   },
   {
     id: 'elite-5',
-    question: 'Do these UV marble sheets fade or lose their shine over time?',
+    question: 'Do these marble-look PVC panels fade or lose their shine over time?',
     answer: 'No. The top surface features a multi-pass Ultraviolet (UV)-cured acrylic hard-coat that locks in the high-gloss shine and protects the underlying marble or metallic pigments from UV yellowing, fading, or dulling over years of indoor exposure.'
   },
   {
@@ -763,13 +763,13 @@ export const ELITE_FAQS: FAQItem[] = [
   },
   {
     id: 'elite-9',
-    question: 'Where can I find a wholesale distributor for UV marble panels in Delhi NCR?',
-    answer: 'WholesalerJi is the premier direct-from-factory distributor based in Gurugram, supplying the entire Delhi NCR region. We hold ready stock of all 12 Elite UV marble and metallic shades at our central warehouse (Pro No 143, Village Nathupur, Aswar Mohalla, Gurugram, Haryana 122002) for same-day pickup and 2-hour regional dispatch.'
+    question: 'Where can I find a wholesale supplier for marble-look PVC wall panels in India?',
+    answer: 'WholesalerJi supplies all 12 Elite marble-look PVC and metallic shades wholesale across India with pan-India dispatch. Dealers, distributors, builders and contractors can WhatsApp +91 92174 00163 for bulk rates, MOQ 50 boxes and freight details for their city.'
   },
   {
     id: 'elite-10',
-    question: 'Can architects and contractors request physical swatch boxes in Gurgaon?',
-    answer: 'Yes. We supply curated architect swatch cases containing genuine 300mm panel specimens across all 12 Elite shades directly to architecture studios, contractor project sites, and interior design firms across Gurgaon, Delhi, Noida, and Faridabad.'
+    question: 'Can architects and contractors request physical swatch boxes in India?',
+    answer: 'Yes. We supply curated architect swatch cases containing genuine 300mm panel specimens across all 12 Elite shades to architecture studios, contractor project sites, and interior design firms across India.'
   },
   {
     id: 'elite-11',
