@@ -193,7 +193,7 @@ export default function SpcFlooringPage() {
       {
         '@type': 'ListItem',
         position: 2,
-        name: 'SPC Flooring',
+        name: 'SPC Flooring Wholesale in India',
         item: `${baseUrl}/spc-flooring`,
       },
     ],
@@ -202,9 +202,9 @@ export default function SpcFlooringPage() {
   const itemListSchema = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: 'WholesalerJi SPC Flooring Collections',
+    name: 'SPC Flooring Wholesale in India — WholesalerJi',
     description:
-      'Curated catalogue of stone plastic composite rigid core flooring planks with wholesale pricing per sq.ft.',
+      'Wholesale SPC flooring supplier in India: stone plastic composite rigid core planks from ₹180 per sq.ft for dealers, distributors, builders and contractors, with pan-India dispatch.',
     numberOfItems: SPC_DESIGNS.length,
     itemListElement: SPC_DESIGNS.map((product, idx) => ({
       '@type': 'ListItem',
@@ -328,7 +328,7 @@ export default function SpcFlooringPage() {
             <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs text-stone-500 dark:text-stone-400 font-mono">
               <Link href="/" className="hover:text-amber-500 transition-colors">Home</Link>
               <span>/</span>
-              <span className="text-amber-600 dark:text-amber-400 font-semibold">SPC Flooring</span>
+              <span className="text-amber-600 dark:text-amber-400 font-semibold">SPC Flooring Wholesale</span>
             </nav>
           </div>
 
@@ -337,15 +337,15 @@ export default function SpcFlooringPage() {
             {/* Left Headline & Copy (Max 4 Text Elements per design guidelines) */}
             <div className="lg:col-span-7 flex flex-col">
               <span className="text-xs font-mono font-bold uppercase tracking-widest text-amber-600 dark:text-amber-400 mb-3">
-                Architectural Rigid Core Cladding
+                Waterproof Rigid Core Flooring — Wholesale Supplier in India
               </span>
 
               <h1 className="text-4xl sm:text-6xl lg:text-[68px] font-black text-stone-900 dark:text-white tracking-tight leading-[1.05] mb-5">
-                SPC Flooring
+                SPC Flooring Wholesale in India
               </h1>
 
               <p className="text-sm sm:text-base text-stone-600 dark:text-stone-300 font-light leading-relaxed max-w-[62ch] mb-8">
-                Direct mill wholesale supply with nationwide express dispatch across India. 100% waterproof rigid limestone core with pre-attached IXPE acoustic underlay for quiet, floating click-lock installation over existing floors.
+                SPC flooring wholesale price starts at ₹180 per sq.ft (EIR designs ₹195, herringbone ₹215), MOQ 50 box, with pan-India dispatch for dealers, distributors, builders and contractors. 100% waterproof rigid limestone core with pre-attached IXPE acoustic underlay for quiet, floating click-lock installation over existing floors.
               </p>
 
               {/* Action Button: Single Primary CTA */}

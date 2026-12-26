@@ -609,7 +609,7 @@ export const SPC_FAQS = [
   {
     question: 'What is the wholesale price of SPC flooring per sq. ft. in India?',
     answer:
-      'WholesalerJi SPC flooring wholesale price starts at ₹180 per sq. ft. for 6mm rigid-core planks with pre-attached IXPE acoustic underlay and a 0.5mm commercial wear layer. EIR synchronized-grain designs are listed at ₹195 per sq. ft. Dealers, distributors, builders and contractors can WhatsApp +91 92174 00163 for bulk SPC flooring rates, carton packing and pan-India dispatch details.',
+      'WholesalerJi SPC flooring wholesale price starts at ₹180 per sq. ft. for 6mm rigid-core planks with pre-attached IXPE acoustic underlay and a 0.5mm commercial wear layer. EIR synchronized-grain designs are listed at ₹195 per sq. ft. and herringbone SPC designs at ₹215 per sq. ft., with a minimum order quantity (MOQ) of 50 box. Dealers, distributors, builders and contractors can WhatsApp +91 92174 00163 for bulk SPC flooring rates, carton packing and pan-India dispatch details.',
   },
   {
     question: 'Is SPC flooring truly 100% waterproof?',
