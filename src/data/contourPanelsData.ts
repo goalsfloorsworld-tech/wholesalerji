@@ -258,14 +258,14 @@ export const CONTOUR_FAQS: FAQItem[] = [
     id: 'contour-faq-3',
     question: 'How are Contour Panels packed in a wholesale box?',
     answer:
-      'Each factory box contains 6 pieces—2 pieces each of CL, CM, and CS—covering a total of 30 sq.ft per box. You can also order individual profile widths for custom architectural layouts.',
+      'Each factory box contains 6 pieces—2 pieces each of CL, CM, and CS—covering a total of 30 sq.ft per box. Wholesale MOQ is 50 boxes for dealers, distributors, builders and contractors across India. You can also order individual profile widths for custom architectural layouts.',
     keyHighlight: '6 PCS / Box (2 CL + 2 CM + 2 CS = 30 SQF)',
   },
   {
     id: 'contour-faq-4',
     question: 'Are Contour CPC Panels waterproof, termite-proof, and suitable for damp walls?',
     answer:
-      'Yes. The Calcium Polymer Composite (CPC) core is 100% waterproof, moisture-proof, and completely immune to termites and borers. It is ideal for Delhi NCR and Gurgaon homes facing wall dampness (seelan), as well as luxury bathrooms, lobbies, and ceilings.',
+      'Yes. The Calcium Polymer Composite (CPC) core is 100% waterproof, moisture-proof, and completely immune to termites and borers. It is ideal for damp-wall (seelan) projects across India, as well as luxury bathrooms, lobbies, and ceilings.',
     keyHighlight: '100% Waterproof & Termite-Proof CPC',
   },
   {
@@ -293,7 +293,7 @@ export const CONTOUR_FAQS: FAQItem[] = [
     id: 'contour-faq-8',
     question: 'Does WholesalerJi supply Contour Wall Panels across India at wholesale rates?',
     answer:
-      'Yes. We ship factory-direct boxes (6 pcs / 30 sq.ft) pan-India—including Delhi NCR, Gurgaon, Noida, Mumbai, Pune, Bengaluru, Hyderabad, Ahmedabad, Jaipur, Chandigarh, Lucknow, and Kolkata—with bulk dealer pricing and sample box dispatch.',
+      'Yes. We ship factory-direct boxes (6 pcs / 30 sq.ft) pan-India—including Mumbai, Pune, Bengaluru, Hyderabad, Ahmedabad, Jaipur, Chandigarh, Lucknow, and Kolkata—with bulk dealer pricing (CS ₹600, CM ₹1,200, CL ₹1,800 per pc, MOQ 50 boxes) and sample box dispatch.',
     keyHighlight: 'Pan-India Factory-Direct Dispatch',
   },
 ];

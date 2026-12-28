@@ -299,7 +299,7 @@ export default function ContourSeriesTemplate({
           {/* Visible, UI-Clean Semantic H1 for Google & Accessibility */}
           <div ref={subtitleRef} className="mt-4 sm:mt-6 space-y-1.5 opacity-0">
             <h1 className="text-[10px] sm:text-base font-semibold tracking-[0.13em] sm:tracking-[0.22em] uppercase text-white/90 drop-shadow-sm">
-              Contour Wall Panels <span className="mx-1 sm:mx-1.5 text-[var(--color-amber-400)]">·</span> 25mm Curved CPC
+              Contour Wall Panel Wholesale in India <span className="mx-1 sm:mx-1.5 text-[var(--color-amber-400)]">·</span> 25mm Curved CPC
             </h1>
             <p className="text-[11px] sm:text-sm font-light tracking-[0.2em] uppercase text-white/65">
               Curved. Architectural. Timeless.
@@ -622,7 +622,7 @@ export default function ContourSeriesTemplate({
                 <strong className="font-semibold text-stone-900 dark:text-white">Contour Wall Panels</strong> are next-generation <strong className="font-semibold text-stone-900 dark:text-white">25mm Calcium Polymer Composite (CPC)</strong> curved wall and ceiling panels engineered for luxury homes, TV unit backdrops, living room feature walls, bedroom headboards, and hotel lobbies across India. Unlike flat 9mm WPC louvers, a <strong className="font-semibold text-stone-900 dark:text-white">contour panel</strong> combines three interlocking curved widths—<strong className="font-semibold text-stone-900 dark:text-white">CL (253mm)</strong>, <strong className="font-semibold text-stone-900 dark:text-white">CM (152mm)</strong>, and <strong className="font-semibold text-stone-900 dark:text-white">CS (72mm)</strong>—in a full <strong className="font-semibold text-stone-900 dark:text-white">2900mm (9.5 ft)</strong> height.
               </p>
               <p>
-                Available in 6 signature architectural finishes (<strong className="font-semibold text-stone-900 dark:text-white">Contour Bronze Jute, Windsor Oak, Antique Gold, Silver Jute, Antique Copper, and Tuscan Brown</strong>), every panel is 100% waterproof against wall dampness (seelan), termite-proof, pre-finished, and backed by a 15-year structural warranty. WholesalerJi dispatches factory-direct Contour boxes nationwide across Delhi NCR, Gurgaon, Mumbai, Bengaluru, Hyderabad, Pune, Ahmedabad, Jaipur, Chandigarh, and Kolkata.
+                Available in 6 signature architectural finishes (<strong className="font-semibold text-stone-900 dark:text-white">Contour Bronze Jute, Windsor Oak, Antique Gold, Silver Jute, Antique Copper, and Tuscan Brown</strong>), every panel is 100% waterproof against wall dampness (seelan), termite-proof, pre-finished, and backed by a 15-year structural warranty. WholesalerJi dispatches factory-direct Contour boxes to dealers, distributors, builders and contractors across India — Mumbai, Bengaluru, Hyderabad, Pune, Ahmedabad, Jaipur, Chandigarh, Kolkata and all states — at wholesale rates (CS ₹600, CM ₹1,200, CL ₹1,800 per pc, MOQ 50 boxes).
               </p>
             </div>
           </div>
@@ -694,7 +694,8 @@ export default function ContourSeriesTemplate({
                   ['Box Packing & Coverage', '6 PCS / Box (2 CL + 2 CM + 2 CS) — 30 SQF Total Coverage'],
                   ['Curated Finishes (6)', 'Bronze Jute, Windsor Oak, Antique Gold, Silver Jute, Antique Copper, Tuscan Brown'],
                   ['Applications & Warranty', 'TV Units, Living Rooms, Bedrooms, Ceilings, Lobbies, Hotels · 15-Year Warranty'],
-                  ['Delivery Coverage', 'Pan-India Factory Dispatch (Delhi NCR, Mumbai, Bengaluru, Hyderabad, Pune, Jaipur & All States)'],
+                  ['Wholesale MOQ', '50 Boxes (6 PCS / Box — 30 SQF Coverage per Box)'],
+                  ['Delivery Coverage', 'Pan-India Factory Dispatch (Mumbai, Bengaluru, Hyderabad, Pune, Jaipur & All States)'],
                 ].map(([label, val]) => (
                   <tr key={label} className="hover:bg-stone-50 dark:hover:bg-stone-900/50 transition-colors">
                     <th className="py-4 px-5 sm:px-6 font-bold text-stone-900 dark:text-white w-2/5">
