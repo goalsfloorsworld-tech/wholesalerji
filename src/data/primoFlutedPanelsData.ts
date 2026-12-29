@@ -456,8 +456,8 @@ export const PRIMO_FLUTED_WALL_PANELS: PanelProduct[] = [
 export const PRIMO_FLUTED_FAQS: FAQItem[] = [
   {
     id: 'fluted-1',
-    question: 'What is the per piece wholesale rate of WPC fluted louvers in Gurgaon?',
-    answer: 'The wholesale factory rate for Primo Fluted WPC louvers is ₹599 per piece. Each panel covers approximately 9.5 square feet, making the effective cost very economical at roughly ₹63 per sq ft compared to market showroom rates. As the manufacturer, we offer bulk pricing tiers for distributors, dealers, and large-scale project orders across India.'
+    question: 'What is the fluted wall panel wholesale price per piece in India?',
+    answer: 'The wholesale rate for Primo Fluted WPC wall panels is ₹599 per piece (about ₹63 per sq ft; each panel covers approximately 9.5 sq ft). Wholesale MOQ is 50 boxes with mixed designs allowed, with pan-India dispatch for dealers, distributors, builders, contractors and architects.'
   },
   {
     id: 'fluted-2',
@@ -621,8 +621,8 @@ export const PRIMO_FLUTED_COMPARISON_DATA = [
   {
     metric: 'Wholesale Factory Pricing',
     advantage: 'Direct Mill Rate',
-    ordinary: '₹1,200 – ₹1,800 / piece in Gurgaon market showrooms after middleman margins',
-    fluted: '₹599 / piece direct mill rate with same-day NCR depot dispatch',
+    ordinary: '₹1,200 – ₹1,800 / piece in market showrooms after middleman margins',
+    fluted: '₹599 / piece wholesale rate, MOQ 50 boxes with mixed designs and pan-India dispatch',
   },
 ];
 
@@ -641,12 +641,12 @@ export const PRIMO_FLUTED_SISTER_COLLECTIONS = [
   {
     id: 'elite',
     name: 'Elite Panels',
-    subtitle: 'Italian Statuario & Metallic Mirror UV',
+    subtitle: 'Marble-Look PVC Wall Panels',
     specs: '5.0 MM Solid Core • 12 Marble Slabs',
     shades: '12 Marble Slabs',
     url: '/wall-panels/elite',
     image: '/images/def2qsxjg/f_auto,q_auto/v1790908763/GF-401_installed_image_in_hall.png',
-    altText: 'Elite UV High-Gloss Italian Statuario marble wall panels installed in living hall',
+    altText: 'Elite marble-look PVC wall panels installed in living hall — WholesalerJi wholesale India',
     tag: 'High-Gloss Marble',
   },
   {

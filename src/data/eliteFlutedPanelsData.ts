@@ -548,7 +548,7 @@ export const ELITE_FLUTED_BUYER_STEPS = [
     step: '06',
     title: 'Place Wholesale Order & Dispatch',
     description:
-      'Direct mill dispatch from Gurugram. Fast local delivery across Gurgaon & Delhi NCR within 2–24 hours, and palletized pan-India road freight within 48–72 hours.',
+      'Wholesale MOQ is 50 boxes with mixed designs allowed. Orders are dispatched pan-India; confirm the dispatch time for your city on WhatsApp before ordering.',
   },
 ];
 
@@ -569,7 +569,7 @@ export const ELITE_FLUTED_PERSONAS = [
     tagline: 'Direct Mill Rates & Rapid Job-Site Dispatch',
     description:
       'Eliminate middleman distributor margins with direct factory box-pack rates (₹599/pc). Share your site Bill of Quantities (BOQ) for instant square-footage take-off and scheduled site deliveries.',
-    perks: ['Wholesale Tiered Rates from 1 Box', 'Same-Day Gurgaon Dispatch', 'Job-Site Material Delivery'],
+    perks: ['Wholesale Rate ₹599/pc, MOQ 50 Boxes', 'Mixed Designs Allowed', 'Pan-India Dispatch'],
     ctaText: 'Share Project BOQ on WhatsApp',
     whatsappMessage: 'Hello WholesalerJi, I am a Contractor inquiring about bulk project pricing and delivery schedule for Elite Fluted Panels.',
   },
@@ -578,7 +578,7 @@ export const ELITE_FLUTED_PERSONAS = [
     role: 'Building Material Dealers & Stockists',
     tagline: 'Wholesale Distributorship & Display Racks',
     description:
-      'Expand your interior showroom catalog with fast-moving 9mm architectural fluted louvers. Attractive trade margins, low box-pack Minimum Order Quantities (MOQ), and showroom display stands provided.',
+      'Expand your interior showroom catalog with fast-moving 9mm architectural fluted louvers. Wholesale MOQ is 50 boxes with mixed designs allowed, with pan-India dispatch for dealers and distributors.',
     perks: ['Protected Dealer Margins', 'Compact Showroom Display Units', 'Pan-India Freight Logistics'],
     ctaText: 'Apply for Dealer Distributorship',
     whatsappMessage: 'Hello WholesalerJi, I am a building material dealer interested in wholesale stocking and display units for Elite Fluted Panels.',
@@ -600,9 +600,9 @@ export const ELITE_FLUTED_FAQS = [
   },
   {
     id: 'faq-3',
-    question: 'What is the wholesale price of Elite Fluted wall panels in Gurgaon and Delhi NCR?',
+    question: 'What is the fluted panel wholesale price per piece in India?',
     answer:
-      'Our direct mill wholesale price for Elite Fluted Panels is ₹599 per piece (inclusive of GST). This translates to approximately ₹63 per square foot. Compared to typical market prices of ₹1,100 to ₹1,400 per piece, buying directly through WholesalerJi saves contractors and property owners 45% to 55%.',
+      'The wholesale price of Elite Fluted WPC wall panels is ₹599 per piece, approximately ₹63 per sq ft. Wholesale MOQ is 50 boxes with mixed designs allowed, with pan-India dispatch for dealers, distributors, builders, contractors and architects.',
   },
   {
     id: 'faq-4',
@@ -638,7 +638,7 @@ export const ELITE_FLUTED_FAQS = [
     id: 'faq-9',
     question: 'How many panels do I need to cover a 10 ft × 10 ft room wall?',
     answer:
-      'A 10 ft wide × 10 ft high wall has an area of 100 square feet. Since each panel covers 300mm (approx. 1 foot) in width and 2950mm (approx. 9.68 feet) in height, exactly 10 panels placed side-by-side will cover the 10-foot width. Factoring in 10% wastage for door/window cuts, we recommend ordering 11 panels (or 1 box of 10 panels + 1 loose piece).',
+      'A 10 ft wide × 10 ft high wall has an area of 100 square feet. Since each panel covers 300mm (approx. 1 foot) in width and 2950mm (approx. 9.68 feet) in height, exactly 10 panels placed side-by-side will cover the 10-foot width. Factoring in 10% wastage for door/window cuts, plan for 11 panels for that wall. Wholesale orders start at MOQ 50 boxes with mixed designs allowed.',
   },
   {
     id: 'faq-10',
@@ -648,15 +648,15 @@ export const ELITE_FLUTED_FAQS = [
   },
   {
     id: 'faq-11',
-    question: 'Do you supply fluted wall panels across Gurgaon, Delhi NCR, and all of India?',
+    question: 'Do you supply fluted wall panels wholesale across India?',
     answer:
-      'Yes. Our central warehouse hub is located at Pro No 143, Village Nathupur, Aswar Mohalla, Gurugram, Haryana 122002. We offer same-day dispatch and local pickup across Gurgaon (DLF Phase 1–5, Golf Course Ext Road, Sohna Road, Dwarka Expressway) and 24-hour deliveries across Delhi, Noida, Greater Noida, and Faridabad. For pan-India clients, we ship palletized containerized road freight to Mumbai, Bengaluru, Hyderabad, Kolkata, and Chennai within 48 to 72 hours.',
+      'Yes. Elite Fluted WPC wall panels are supplied wholesale across India — including Mumbai, Delhi, Bengaluru, Hyderabad, Chennai, Kolkata, Ahmedabad, Pune and Jaipur — at ₹599 per piece with MOQ 50 boxes and mixed designs allowed. Send your city on WhatsApp to confirm dispatch time before ordering.',
   },
   {
     id: 'faq-12',
     question: 'How can architects, contractors, or dealers request samples and wholesale quotations?',
     answer:
-      'You can request a physical swatch sample box or an instant project quotation by clicking the "Request Sample" or "WhatsApp Quotation" button on this page, or by contacting our Gurugram technical sales desk directly via WhatsApp at +91 92174 00163. Share your wall dimensions or project BOQ for an instant estimate.',
+      'You can request a physical swatch sample box or an instant project quotation by clicking the "Request Sample" or "WhatsApp Quotation" button on this page, or by contacting our wholesale desk directly via WhatsApp at +91 92174 00163. Share your wall dimensions or project BOQ for an instant estimate.',
   },
 ];
 
@@ -673,7 +673,7 @@ export const ELITE_FLUTED_SISTER_COLLECTIONS = [
   },
   {
     id: 'elite-uv',
-    name: 'Elite UV High-Gloss Marble',
+    name: 'Elite Marble-Look PVC Panels',
     tagline: '12 Italian Marble & Metallic Cladding Panels',
     price: '₹549 / PC',
     thickness: '5 MM High-Gloss Sheet',
