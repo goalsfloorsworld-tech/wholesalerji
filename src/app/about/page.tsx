@@ -46,7 +46,7 @@ export default function AboutPage() {
           "url": "https://wholesalerji.com/images/def2qsxjg/f_auto,q_auto/v1791631443/Umesh_Kumar.jpg",
           "caption": "Umesh Kumar, Founder & Managing Director of WholesalerJi"
         },
-        "description": "Founded WholesalerJi to supply architectural panels directly from the Gurgaon factory to project sites and showrooms.",
+        "description": "Founded WholesalerJi to supply wall panels, SPC flooring and artificial grass in bulk to dealers, distributors, builders and contractors across India.",
         "worksFor": { "@id": "https://wholesalerji.com/#organization" }
       },
       {

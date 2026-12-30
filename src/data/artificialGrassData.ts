@@ -215,7 +215,7 @@ export const ARTIFICIAL_GRASS_DESIGNER: DesignerGrassProduct[] = [
     altText: 'GF-D-WAVE Wave Pattern designer artificial grass top-down texture shot showing fluid rhythmic ripple lines',
     recommendedSpaces: ['Poolside Decks', 'Long Terrace Walkways', 'Hotel Terrace Lounges', 'Rooftop Bar Flooring'],
     installedImage: '/images/def2qsxjg/f_auto,q_auto/v1792437621/wave_grass_at_garden_in_gurgaon.jpg',
-    installedImageAlt: 'GF-D-WAVE Wave Pattern designer grass installed at garden in Gurgaon',
+    installedImageAlt: 'GF-D-WAVE Wave Pattern designer artificial grass installed in a garden — artificial grass wholesale India, WholesalerJi',
   },
   {
     code: 'GF-D-HEXA',
