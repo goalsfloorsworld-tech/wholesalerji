@@ -352,13 +352,13 @@ const SISTER_COLLECTIONS = [
   {
     id: 'elite',
     name: 'Elite Panels',
-    subtitle: 'High-Gloss Italian Marble Slabs',
-    specs: '5mm Profile • Mirror UV Coating',
+    subtitle: 'High-Gloss Marble-Look PVC Wall Panels',
+    specs: 'Marble-Look PVC • High-Gloss Finish',
     shades: '12 Shades',
     url: '/wall-panels/elite',
     image: '/images/def2qsxjg/f_auto,q_auto/v1790908763/GF-401_installed_image_in_hall.png',
-    altText: 'Elite high-gloss Italian marble PVC wall panels installed in luxury living space',
-    tag: 'UV Marble Slabs',
+    altText: 'Elite high-gloss marble-look PVC wall panels installed in luxury living space',
+    tag: 'Marble-Look PVC',
   },
   {
     id: 'primo-fluted',

@@ -7,7 +7,7 @@ import { ALL_DESIGNS } from '@/data/designs/designCatalog';
 export const metadata: Metadata = {
   title: 'PVC Wall Panel Designs Wholesale — All Wall Panel, SPC & Grass Designs | WholesalerJi',
   description:
-    'Browse every WholesalerJi wholesale design with price and design code: PVC wall panel designs for living room and interior walls — Primo PVC ₹499/piece, Elite marble-look PVC ₹549, fluted WPC ₹599, contour, SPC flooring and artificial grass. MOQ 50 boxes on wall panels, bulk supply across India.',
+    'Browse every WholesalerJi wholesale design with price and design code: PVC wall panel designs for living room and interior walls — Primo PVC ₹499/piece, Elite marble-look PVC ₹549, fluted WPC ₹599, contour, Versasheet 5mm CPC ₹120/sq.ft, SPC flooring and artificial grass. MOQ 50 boxes on wall panels, bulk supply across India.',
   keywords: [
     'PVC wall panel design',
     'PVC wall panel designs for living room',
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'PVC Wall Panel Designs Wholesale in India | WholesalerJi',
     description:
-      'All wholesale wall panel designs with price and design code: Primo PVC ₹499/piece, Elite marble-look PVC ₹549, fluted WPC ₹599 and contour panels. MOQ 50 boxes, pan-India dispatch for dealers and distributors.',
+      'All wholesale wall panel designs with price and design code: Primo PVC ₹499/piece, Elite marble-look PVC ₹549, fluted WPC ₹599, contour and Versasheet 5mm CPC panels. MOQ 50 boxes, pan-India dispatch for dealers and distributors.',
     url: 'https://wholesalerji.com/designs',
     type: 'website',
     images: [
@@ -50,7 +50,7 @@ const schema = {
   '@type': 'CollectionPage',
   name: 'PVC Wall Panel Designs Wholesale — All Designs | WholesalerJi',
   description:
-    'Wholesale design catalog for dealers, distributors, builders and contractors across India: Primo PVC, Elite marble-look PVC, fluted WPC, contour wall panels, SPC flooring and artificial grass with price and design code.',
+    'Wholesale design catalog for dealers, distributors, builders and contractors across India: Primo PVC, Elite marble-look PVC, fluted WPC, contour wall panels, Versasheet 5mm CPC sheets, SPC flooring and artificial grass with price and design code.',
   url: 'https://wholesalerji.com/designs',
   provider: {
     '@type': 'Organization',

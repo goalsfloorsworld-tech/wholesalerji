@@ -209,7 +209,7 @@ export default function WallPanelsGalleryPage() {
               </Link>
             </div>
 
-            {/* Elite UV Marble */}
+            {/* Elite marble-look PVC */}
             <div className="group p-6 rounded-2xl bg-white dark:bg-stone-900 border border-stone-200/90 dark:border-stone-800 hover:border-amber-500/50 flex flex-col justify-between shadow-xs transition-all duration-300">
               <div>
                 <div className="flex items-center justify-between gap-3 mb-2.5">

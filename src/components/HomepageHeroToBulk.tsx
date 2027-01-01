@@ -54,7 +54,7 @@ const SLAT_PANEL_CODES = [
   'GF-306', // Pos 4 (index 3) - Honey Golden Oak (swapped with right 2nd)
   'GF-304', // Pos 5 (index 4) - Natural Burmese Teak Wood
   'GF-404', // Pos 6 (index 5) - Royal Gold Floral Filigree
-  'GF-401', // Pos 7 (index 6) - Calacatta Gold UV Marble (swapped with left 2nd)
+  'GF-401', // Pos 7 (index 6) - Calacatta Gold Marble-Look PVC (swapped with left 2nd)
   'GF-405', // Pos 8 (index 7) - Italian Statuario White Marble
   'GF-403', // Pos 9 (index 8) - Brushed Silver Metallic Luster (swapped with left 4th)
   'GF-407', // Pos 10 (index 9) - Golden Amber Onyx Translucent
@@ -275,7 +275,7 @@ function WhatsAppIcon() {
 const INSTALLED_BENTO_ITEMS = [
   {
     title: 'Corporate office lobby',
-    subtitle: 'Charcoal fluted feature wall',
+    subtitle: 'Dark fluted WPC feature wall',
     image: '/images/def2qsxjg/f_auto,q_auto/v1791125624/charcoal_fluted_office_insitu.jpg',
     gridClass: 'col-span-2 aspect-[16/10] sm:aspect-auto sm:min-h-[300px] lg:col-span-2 lg:row-span-2 lg:min-h-[390px]',
   },
@@ -368,7 +368,7 @@ export const PROOF_OF_WORK_REVIEWS: ProofOfWorkItem[] = [
     initials: 'AV',
     rating: 5,
     date: '2 days ago',
-    material: '12" Seamless Charcoal Fluted Louvers',
+    material: '12-inch Primo PVC Wall Panels',
     sitePhoto: '/images/def2qsxjg/f_auto,q_auto/v1790410859/review_1.jpg',
     siteTitle: 'Luxury Penthouse Living Room TV Wall',
     siteStats: '450 sq.ft • 2-Hour Factory Dispatch',
@@ -384,11 +384,11 @@ export const PROOF_OF_WORK_REVIEWS: ProofOfWorkItem[] = [
     initials: 'NK',
     rating: 5,
     date: '5 days ago',
-    material: 'Italian UV Marble & Charcoal Louvers',
+    material: 'Elite Marble-Look PVC & Elite Fluted WPC Panels',
     sitePhoto: '/images/def2qsxjg/f_auto,q_auto/v1790410887/review_2.jpg',
     siteTitle: 'High-Gloss Feature Wall & Console',
     siteStats: '620 sq.ft • Zero Visible Joints',
-    quote: 'We installed charcoal louvers on our living room TV wall. The finish is seamless with absolutely no visible joints. It looks incredibly premium and is very easy to clean. I am really happy with the final result.',
+    quote: 'We installed dark fluted panels on our living room TV wall. The finish is seamless with absolutely no visible joints. It looks incredibly premium and is very easy to clean. I am really happy with the final result.',
   },
   {
     id: 'pow-3',

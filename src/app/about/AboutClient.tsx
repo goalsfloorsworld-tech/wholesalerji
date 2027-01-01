@@ -133,13 +133,15 @@ export default function AboutClient() {
           start: "top 75%",
           once: true,
           onEnter: () => {
+            el.innerHTML = '0';
             gsap.to(el, {
               innerHTML: target,
               duration: 2.5,
               ease: "power3.out",
               snap: { innerHTML: 1 },
               onUpdate: function() {
-                el.innerHTML = String(Math.round(Number(this.targets()[0].innerHTML)) + suffix);
+                const v = Number(this.targets()[0].innerHTML);
+                el.innerHTML = String((target % 1 ? v.toFixed(1) : Math.round(v)) + suffix);
               }
             });
           }
@@ -413,17 +415,17 @@ export default function AboutClient() {
           
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 text-center divide-y sm:divide-y-0 sm:divide-x divide-white/10">
             <div className="pt-8 sm:pt-0">
-              <div className="text-4xl md:text-6xl font-black text-white mb-2 scale-num" data-target="500" data-suffix="+">0</div>
+              <div className="text-4xl md:text-6xl font-black text-white mb-2 scale-num" data-target="500" data-suffix="+">500+</div>
               <div className="text-xs md:text-sm font-bold text-amber-500 uppercase tracking-widest">Authorized Dealers</div>
             </div>
             <div className="pt-8 sm:pt-0">
               <div className="text-4xl md:text-6xl font-black text-white mb-2 flex justify-center items-center">
-                <span className="scale-num" data-target="2.5">0</span><span className="text-3xl md:text-5xl mt-1">M+</span>
+                <span className="scale-num" data-target="2.5">2.5</span><span className="text-3xl md:text-5xl mt-1">M+</span>
               </div>
               <div className="text-xs md:text-sm font-bold text-amber-500 uppercase tracking-widest">Sq. Ft. Delivered</div>
             </div>
             <div className="pt-8 sm:pt-0">
-              <div className="text-4xl md:text-6xl font-black text-white mb-2 scale-num" data-target="18">0</div>
+              <div className="text-4xl md:text-6xl font-black text-white mb-2 scale-num" data-target="18">18</div>
               <div className="text-xs md:text-sm font-bold text-amber-500 uppercase tracking-widest">States</div>
             </div>
             <div className="pt-8 sm:pt-0">
