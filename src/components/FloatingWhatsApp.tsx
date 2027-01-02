@@ -57,7 +57,7 @@ export default function FloatingWhatsApp({
     const effectiveMsg = pathname?.includes('primo')
       ? 'Hi WholesalerJi, I am inquiring about Primo Wall Panels wholesale rates.'
       : pathname?.includes('elite')
-      ? 'Hi WholesalerJi, I am inquiring about Elite UV High-Gloss Wall Panels wholesale rates.'
+      ? 'Hi WholesalerJi, I am inquiring about Elite marble-look PVC wall panels wholesale rates.'
       : defaultMessage;
 
     const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(effectiveMsg)}`;

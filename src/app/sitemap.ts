@@ -147,7 +147,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   };
 
   // Update this date whenever site pages change, so Google recrawls changed pages.
-  const siteLastModified = new Date('2027-01-01');
+  const siteLastModified = new Date('2027-01-02');
 
   const staticRoutes = [
     '',

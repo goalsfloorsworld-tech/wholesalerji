@@ -164,9 +164,9 @@ export default function AboutClient() {
 
   const [activeSegment, setActiveSegment] = useState(0);
   const serveSegments = [
-    { title: "CONTRACTORS", desc: "We provide premium architectural wall panels in bulk for major construction projects across Gurgaon, Delhi NCR, and Pan-India. We ensure consistent material availability, exact quantity fulfillment, and seamless logistics.", img: "/images/def2qsxjg/f_auto,q_auto/v1791125485/contractors.jpg" },
-    { title: "INTERIOR DESIGNERS", desc: "Elevate your spaces with luxury PVC, WPC, and Charcoal louvers. Whether designing modern homes in South Delhi, corporate offices in Gurugram, or spaces across India, we deliver the exact finishes and textures your vision demands.", img: "/images/def2qsxjg/f_auto,q_auto/v1791125482/designers.jpg" },
-    { title: "DEALERS & DISTRIBUTORS", desc: "Partner with us to stock the latest, high-demand wall paneling solutions. We supply competitive wholesale rates and reliable distribution networks from Delhi NCR to dealer showrooms all across India.", img: "/images/def2qsxjg/f_auto,q_auto/v1791125478/hero.jpg" },
+    { title: "CONTRACTORS", desc: "We provide premium architectural wall panels in bulk for major construction projects across India, with pan-India dispatch. We ensure consistent material availability, exact quantity fulfillment, and seamless logistics.", img: "/images/def2qsxjg/f_auto,q_auto/v1791125485/contractors.jpg" },
+    { title: "INTERIOR DESIGNERS", desc: "Elevate your spaces with luxury PVC panels, fluted WPC panels, and marble-look PVC finishes. Whether designing modern homes, corporate offices, or commercial spaces across India, we deliver the exact finishes and textures your vision demands.", img: "/images/def2qsxjg/f_auto,q_auto/v1791125482/designers.jpg" },
+    { title: "DEALERS & DISTRIBUTORS", desc: "Partner with us to stock the latest, high-demand wall paneling solutions. We supply competitive wholesale rates and reliable distribution to dealer showrooms all across India.", img: "/images/def2qsxjg/f_auto,q_auto/v1791125478/hero.jpg" },
     { title: "PROJECTS", desc: "From upscale residential renovations to massive commercial fit-outs anywhere in India, we deliver scalable sourcing solutions. Quality panels, wholesale pricing, and a supply chain built for large-scale requirements.", img: "/assets/home-image.jpg" }
   ];
 
@@ -480,7 +480,7 @@ export default function AboutClient() {
                   Founder
                 </p>
                 <blockquote className="text-sm font-semibold leading-relaxed text-stone-900 dark:text-white sm:text-xl lg:text-2xl">
-                  &ldquo;We started WholesalerJi with a simple goal: deliver directly from our Gurgaon factory to every site and showroom—without middlemen or extra dealer margins.&rdquo;
+                  &ldquo;We started WholesalerJi with a simple goal: deliver directly from our factory to every site and showroom across India—without middlemen or extra dealer margins.&rdquo;
                 </blockquote>
                 <p className="mt-3 text-xs leading-relaxed text-stone-600 dark:text-stone-300 sm:mt-5 sm:text-sm">
                   Direct factory supply gives contractors, designers and builders genuine products at fair prices.

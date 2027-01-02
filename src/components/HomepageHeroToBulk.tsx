@@ -82,9 +82,9 @@ const RANGES_DATA = [
   },
   {
     no: '03',
-    name: 'Elite UV Wall Panels',
+    name: 'Elite Marble-Look PVC Wall Panels',
     designsCount: '12 designs',
-    specs: 'GF-401 – GF-412 · High-gloss marble',
+    specs: 'GF-401 – GF-412 · High-gloss marble-look PVC',
     link: '/wall-panels/elite',
     installedImage:
       '/images/def2qsxjg/f_auto,q_auto/v1790401394/GF-401_Premium_Pvc_Panel_In_Gurgaon_installed_image.jpg',

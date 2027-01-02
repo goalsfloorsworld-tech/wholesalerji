@@ -178,8 +178,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (materialSlug === 'contour') {
     const ogImage = 'https://wholesalerji.com/images/dcezlxt8r/f_auto,q_auto/v1796216562/contour-windsor-oak-installed.jpg';
     return {
-      title: 'Contour Wall Panels India | 25mm Curved CPC Panels Price & Wholesale | WholesalerJi',
-      description: 'Buy Contour Wall Panels (25mm Curved CPC) across India at factory wholesale rates (CS ₹600, CM ₹1,200, CL ₹1,800, MOQ 50 boxes). Ideal for TV units, living rooms, ceilings & hotel lobbies. 6 finishes, 100% waterproof, 15-year warranty.',
+      title: 'Contour Wall Panel Price in India ₹600–₹1,800 | Wholesale Supplier | WholesalerJi',
+      description: 'Contour wall panel wholesale price in India: CS ₹600, CM ₹1,200, CL ₹1,800 per piece, box ₹7,200 (6 pc, 30 sq.ft), MOQ 50 boxes, pan-India dispatch. 25mm curved CPC, 6 finishes, waterproof, 15-year warranty.',
       keywords: [
         'contour panel',
         'contour wall panels',
@@ -195,6 +195,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         'contour wall panel for living room',
         'contour ceiling panels',
         'contour panel wholesale supplier india',
+        'contour wall panel price in india',
+        'curved wall panel price india',
+        'contour panel price per piece',
         'contour bronze jute',
         'contour windsor oak',
         'contour antique gold',
@@ -217,7 +220,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         },
       },
       openGraph: {
-        title: 'Contour Wall Panels India | 25mm Curved CPC Panels Wholesale | WholesalerJi',
+        title: 'Contour Wall Panel Price in India ₹600–₹1,800 | Wholesale | WholesalerJi',
         description: 'Next-gen 25mm Calcium Polymer Composite (CPC) curved architectural wall & ceiling panels in CL (253mm), CM (152mm), and CS (72mm). Pan-India wholesale dispatch.',
         images: [{ url: ogImage, width: 1200, height: 630, alt: 'Contour 25mm Curved CPC Wall Panels Collection India' }],
         type: 'website',
@@ -235,9 +238,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (materialSlug === 'versasheet') {
     const ogImage = 'https://wholesalerji.com/images/dcezlxt8r/f_auto,q_auto/VS-501-Installed.jpg';
     return {
-      title: 'Versasheet 5mm CPC Wall Panels India | 4x9.75ft Wholesale Price & 66 Finishes | WholesalerJi',
+      title: 'Versasheet Price in India ₹120/sq.ft | 5mm CPC Wall Panel Wholesale | WholesalerJi',
       description:
-        'Buy Versasheet 5mm Multilayer Laminated Calcium Polymer Composite (CPC) wall panels across India at factory wholesale rates (₹120/sq.ft · ₹110–₹160/sq.ft range). 2950×1220mm (38.75 sq.ft), direct-to-wall with VERSAglue, bends smoothly on curved walls, 100% waterproof, 25-year warranty.',
+        'Versasheet wholesale price in India: ₹120/sq.ft (₹4,650 per 2950×1220mm sheet, range ₹110–₹160/sq.ft), 66 finishes, MOQ 50 boxes mixed designs, pan-India dispatch for dealers and contractors. 5mm CPC, waterproof, 25-year warranty.',
       keywords: [
         'versasheet',
         'versasheet wall panel',
@@ -249,6 +252,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         'bendable wall panel sheet india',
         'versasheet vs plywood laminate',
         'versasheet wholesale supplier india',
+        'versa sheet',
+        'versasheet sheet price',
+        'cpc sheet price in india',
+        '5mm cpc wall sheet',
       ],
       alternates: {
         canonical: 'https://wholesalerji.com/wall-panels/versasheet',
@@ -265,7 +272,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         },
       },
       openGraph: {
-        title: 'Versasheet 5mm Laminated CPC Wall Panels | 66 Finishes Wholesale | WholesalerJi',
+        title: 'Versasheet Price in India ₹120/sq.ft | 66 Finishes Wholesale | WholesalerJi',
         description:
           'Seamless 2950×1220mm (38.75 sq.ft) 5mm CPC wall & ceiling panels. Zero plywood required—bends cleanly on curves, waterproof, Class B1 fire rated, 25-year warranty.',
         images: [{ url: ogImage, width: 1200, height: 630, alt: 'Versasheet 5mm Multilayer Laminated CPC Wall Panels Collection India' }],

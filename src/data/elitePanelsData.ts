@@ -733,8 +733,8 @@ export const ELITE_FAQS: FAQItem[] = [
   },
   {
     id: 'elite-3',
-    question: 'Are high-gloss UV panels a good alternative to real Italian marble?',
-    answer: 'Yes, they are an exceptional alternative. Elite UV panels cost about 85% less than real Italian marble like Calacatta or Statuario, weigh significantly less (2.8 kg vs 70+ kg for stone slabs), and eliminate the messy on-site grinding, water polishing, and chemical sealing process while delivering a crystalline 98% mirror-gloss appearance.'
+    question: 'Are marble-look PVC wall panels a good alternative to real Italian marble?',
+    answer: 'Yes, they are an exceptional alternative. Elite marble-look PVC panels cost about 85% less than real Italian marble like Calacatta or Statuario, weigh significantly less (2.8 kg vs 70+ kg for stone slabs), and eliminate the messy on-site grinding, water polishing, and chemical sealing process while delivering a crystalline 98% mirror-gloss appearance.'
   },
   {
     id: 'elite-4',
@@ -773,7 +773,7 @@ export const ELITE_FAQS: FAQItem[] = [
   },
   {
     id: 'elite-11',
-    question: 'Can I mount a heavy OLED TV directly onto a wall fitted with Elite UV panels?',
+    question: 'Can I mount a heavy OLED TV directly onto a wall fitted with Elite marble-look PVC panels?',
     answer: 'Yes. You simply drill through the PVC panel and anchor your heavy TV bracket directly into the solid brick or concrete masonry behind it. The panels act as aesthetic surface cladding and will not crack when drilled with standard masonry bits.'
   }
 ];

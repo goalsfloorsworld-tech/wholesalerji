@@ -63,11 +63,11 @@ const SERIES_DEFAULTS: Record<
     shades: ELITE_WALL_PANELS,
     roomScenes: ELITE_ROOM_SCENES,
     title: 'Elite Shade Showcase',
-    subtitle: '12 UV High-Gloss Architectural Finishes',
+    subtitle: '12 Marble-Look PVC High-Gloss Finishes',
     description:
-      '12 Italian Marble & Metallic panels. Experience in-situ ambient lighting and inspect the 300mm seamless interlock slab.',
+      '12 marble-look PVC & metallic panels. Experience in-situ ambient lighting and inspect the 300mm seamless interlock slab.',
     mrp: 1290,
-    seriesLabel: 'Elite UV High-Gloss Panels',
+    seriesLabel: 'Elite Marble-Look PVC Panels',
   },
   'primo-fluted': {
     shades: PRIMO_FLUTED_WALL_PANELS,

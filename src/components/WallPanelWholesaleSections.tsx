@@ -72,7 +72,7 @@ const FAQS = [
   },
   {
     q: 'What is the minimum order quantity (MOQ)?',
-    a: 'The minimum order is 1 box. A panel box holds 10 pieces and one box covers about 95 sq.ft. Dealers can also take mixed designs in one consignment.',
+    a: 'The minimum order quantity (MOQ) is 50 boxes, with mixed designs allowed in one consignment. A standard panel box holds 10 pieces and covers about 95 sq.ft; contour boxes hold 6 pieces covering 30 sq.ft.',
   },
   {
     q: 'Do you dispatch across India?',
@@ -118,7 +118,7 @@ export default function WallPanelWholesaleSections() {
           </h2>
           <p className="text-stone-400 max-w-3xl mb-10">
             Wholesale rate, box packing and coverage for every series in one place. Minimum
-            order is 1 box — pan-India dispatch for dealers, distributors, builders, contractors
+            order is 50 boxes (mixed designs allowed) — pan-India dispatch for dealers, distributors, builders, contractors
             and architects.
           </p>
           <div className="overflow-x-auto rounded-3xl border border-stone-800">

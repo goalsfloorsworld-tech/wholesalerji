@@ -256,7 +256,7 @@ export const CONTOUR_FAQS: FAQItem[] = [
   },
   {
     id: 'contour-faq-3',
-    question: 'How are Contour Panels packed in a wholesale box?',
+    question: 'What is the contour wall panel price in India and how are panels packed?',
     answer:
       'Each factory box contains 6 pieces—2 pieces each of CL, CM, and CS—covering a total of 30 sq.ft per box. Wholesale MOQ is 50 boxes for dealers, distributors, builders and contractors across India. You can also order individual profile widths for custom architectural layouts.',
     keyHighlight: '6 PCS / Box (2 CL + 2 CM + 2 CS = 30 SQF)',
