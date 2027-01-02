@@ -12,16 +12,22 @@ import DesignQuantityStepper from '@/components/designs/DesignQuantityStepper';
 import DesignCard from '@/components/designs/DesignCard';
 
 export function buildDesignMetadata(design: DesignEntry): Metadata {
-  const title = `${design.name} (${design.code}) ${design.materialLabel} Wholesale Price ₹${design.price}/${design.priceUnit} | WholesalerJi`;
-  const moqNote = design.parentHref.startsWith('/wall-panels/') ? ' MOQ 50 boxes, mixed designs allowed.' : '';
-  const description = `${design.name} ${design.code} — ${design.materialLabel.toLowerCase()} at wholesale price ₹${design.price} per ${design.priceUnit}. ${design.boxInfo}.${moqNote} Bulk supply for dealers, builders, contractors and architects with pan-India dispatch from WholesalerJi.`;
+  const title = `${design.name} (${design.code}) ₹${design.price}/${design.priceUnit} | WholesalerJi`;
+  const moqNote = design.parentHref.startsWith('/wall-panels/') ? ' MOQ 50 boxes.' : '';
+  const description = `${design.name} (${design.code}) — ${design.materialLabel.toLowerCase()} at ₹${design.price}/${design.priceUnit}. ${design.boxInfo}.${moqNote} Pan-India wholesale dispatch.`;
   const url = `https://wholesalerji.com${design.href}`;
   const image = design.installedImage || design.image;
 
   return {
     title,
     description,
-    alternates: { canonical: url },
+    alternates: {
+      canonical: url,
+      languages: {
+        'en-IN': url,
+        'x-default': url,
+      },
+    },
     robots: {
       index: true,
       follow: true,
@@ -31,6 +37,8 @@ export function buildDesignMetadata(design: DesignEntry): Metadata {
       title,
       description,
       url,
+      siteName: 'WholesalerJi',
+      locale: 'en_IN',
       type: 'website',
       images: [{ url: `https://wholesalerji.com${image}`, width: 1200, height: 630, alt: design.installedAlt }],
     },
@@ -58,18 +66,26 @@ export default function DesignDetailView({ design }: { design: DesignEntry }) {
     name: `${design.name} (${design.code})`,
     description: design.description,
     sku: design.code,
+    mpn: design.code,
     category: design.materialLabel,
     image: [design.installedImage, design.image]
       .filter(Boolean)
       .map((img) => `https://wholesalerji.com${img}`),
     brand: { '@type': 'Brand', name: 'WholesalerJi' },
+    manufacturer: { '@id': 'https://wholesalerji.com/#organization' },
     offers: {
       '@type': 'Offer',
       url,
       priceCurrency: 'INR',
       price: design.price,
+      priceValidUntil: '2027-12-31',
+      itemCondition: 'https://schema.org/NewCondition',
       availability: 'https://schema.org/InStock',
       seller: { '@type': 'Organization', name: 'WholesalerJi', telephone: '+919217400163' },
+      shippingDetails: {
+        '@type': 'OfferShippingDetails',
+        shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'IN' },
+      },
     },
   };
 

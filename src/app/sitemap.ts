@@ -26,12 +26,20 @@ export const revalidate = 0;
 // Module-level in-memory cache to handle transient WordPress API timeouts without manual file editing
 let cachedBlogEntries: MetadataRoute.Sitemap = [];
 
+interface WordPressSitemapPost {
+  slug: string;
+  modified?: string;
+  _embedded?: {
+    'wp:featuredmedia'?: { source_url?: string }[];
+  };
+}
+
 /**
  * Fetches all published posts from the WordPress REST API, handling pagination automatically.
  */
-async function fetchAllWordPressPosts(wpUrl: string): Promise<any[]> {
+async function fetchAllWordPressPosts(wpUrl: string): Promise<WordPressSitemapPost[]> {
   const perPage = 100;
-  const allPosts: any[] = [];
+  const allPosts: WordPressSitemapPost[] = [];
 
   const firstRes = await fetch(
     `${wpUrl}/wp-json/wp/v2/posts?per_page=${perPage}&page=1&_embed=wp:featuredmedia&_fields=slug,modified,_links,_embedded`,
@@ -168,28 +176,28 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     '/designs',
   ];
 
+  const highPriorityRoutes = new Set([
+    '/wall-panels',
+    '/wall-panels-gallery',
+    '/artificial-grass',
+    '/spc-flooring',
+    '/wall-panels/primo',
+    '/wall-panels/elite',
+    '/wall-panels/primo-fluted',
+    '/wall-panels/elite-fluted',
+    '/wall-panels/contour',
+    '/wall-panels/versasheet',
+    '/designs',
+    '/wall-panel-supplier-india',
+  ]);
+
   const staticEntries: MetadataRoute.Sitemap = staticRoutes.map((route) => ({
     url: `${baseUrl}${route}`,
     lastModified: siteLastModified,
     changeFrequency:
-      route === '' ||
-      route === '/wall-panels' ||
-      route === '/wall-panels-gallery' ||
-      route === '/artificial-grass' ||
-      route === '/spc-flooring' ||
-      route === '/wall-panels/versasheet'
-        ? 'weekly'
-        : 'monthly',
+      route === '' || highPriorityRoutes.has(route) ? 'weekly' : 'monthly',
     priority:
-      route === ''
-        ? 1.0
-        : route === '/wall-panels' ||
-          route === '/wall-panels-gallery' ||
-          route === '/artificial-grass' ||
-          route === '/spc-flooring' ||
-          route === '/wall-panels/versasheet'
-        ? 0.9
-        : 0.8,
+      route === '' ? 1.0 : highPriorityRoutes.has(route) ? 0.9 : 0.8,
     images: PAGE_IMAGES[route] || [],
   }));
 

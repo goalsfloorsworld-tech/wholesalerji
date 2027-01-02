@@ -7,9 +7,9 @@ import { toAbsoluteImageUrl } from '@/lib/imageUtils';
 import GalleryClient from './GalleryClient';
 
 export const metadata: Metadata = {
-  title: 'Wall Panel Designs & Installed Photos | Versasheet & PVC Wall Panel Gallery India | WholesalerJi',
+  title: 'Wall Panel Designs & Installed Photos India | WholesalerJi',
   description:
-    'Browse 124 real installed wall panel design photos — Versasheet 5mm CPC ₹120/sq.ft, Primo PVC ₹499/pc, Elite marble-look PVC ₹549/pc, Primo Fluted & Elite Fluted WPC ₹599/pc. Wholesale supply to dealers across India.',
+    'Browse 124 real installed wall panel photos — Versasheet 5mm CPC, Primo PVC, Elite marble PVC & Fluted WPC panels. Wholesale supply across India.',
   keywords: [
     'wall panel installed photos',
     'versasheet wall panel installed photos',
@@ -27,18 +27,22 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical: 'https://wholesalerji.com/wall-panels-gallery',
+    languages: {
+      'en-IN': 'https://wholesalerji.com/wall-panels-gallery',
+      'x-default': 'https://wholesalerji.com/wall-panels-gallery',
+    },
   },
   openGraph: {
-    title: 'Wall Panel Designs & Installed Photos Gallery | Versasheet, Fluted & PVC | WholesalerJi India',
+    title: 'Wall Panel Designs & Installed Photos Gallery | WholesalerJi India',
     description:
-      '124 real installed wall panel project photos across Versasheet 5mm CPC, Primo PVC, Elite marble-look PVC, Primo Fluted and Elite Fluted WPC panels, supplied wholesale across India.',
+      '124 real installed wall panel project photos across Versasheet 5mm CPC, Primo PVC, Elite marble-look PVC, Primo Fluted and Elite Fluted WPC panels across India.',
     url: 'https://wholesalerji.com/wall-panels-gallery',
     siteName: 'WholesalerJi',
     locale: 'en_IN',
     type: 'website',
     images: [
       {
-        url: ALL_GALLERY_ITEMS[0]?.imageUrl || 'https://wholesalerji.com/assets/wholesalerji-logo.jpeg',
+        url: ALL_GALLERY_ITEMS[0]?.imageUrl || 'https://wholesalerji.com/assets/wholesalerji-logo.png',
         width: 1200,
         height: 800,
         alt: 'WholesalerJi wall panel designs installed photos gallery India',
@@ -49,8 +53,8 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Wall Panel Designs & Installed Photos Gallery | WholesalerJi India',
     description:
-      'Browse real installed photos of PVC wall panels, marble-look PVC panels and WPC fluted panels from dealer and project sites across India.',
-    images: [ALL_GALLERY_ITEMS[0]?.imageUrl || 'https://wholesalerji.com/assets/wholesalerji-logo.jpeg'],
+      'Browse real installed photos of PVC wall panels, marble-look PVC panels and WPC fluted panels across India.',
+    images: [ALL_GALLERY_ITEMS[0]?.imageUrl || 'https://wholesalerji.com/assets/wholesalerji-logo.png'],
   },
 };
 
@@ -69,13 +73,13 @@ export default function WallPanelsGalleryPage() {
       '@type': 'Organization',
       name: 'WholesalerJi',
       url: baseUrl,
-      logo: `${baseUrl}/assets/wholesalerji-logo.jpeg`,
+      logo: `${baseUrl}/assets/wholesalerji-logo.png`,
       address: {
         '@type': 'PostalAddress',
-        streetAddress: 'WholesalerJi Central Warehouse, Sector 34',
+        streetAddress: 'Pro No 143, Village Nathupur, Aswar Mohalla',
         addressLocality: 'Gurugram',
         addressRegion: 'Haryana',
-        postalCode: '122004',
+        postalCode: '122002',
         addressCountry: 'IN',
       },
     },

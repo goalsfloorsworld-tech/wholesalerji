@@ -4,16 +4,24 @@ import Link from 'next/link';
 import Navbar from '@/components/Navbar';
 
 export const metadata: Metadata = {
-  title: 'Wall Panel Supplier in India — Wholesale Dealer & Distributor Guide | WholesalerJi',
+  title: 'Wall Panel Supplier in India | Dealer Guide | WholesalerJi',
   description:
-    'WholesalerJi is a wall panel wholesale supplier in India for dealers, distributors, builders, contractors and architects. PVC wall panels ₹499/piece, marble-look PVC ₹549, fluted WPC ₹599, MOQ 50 boxes, SPC flooring and artificial grass with GST invoice and pan-India dispatch.',
-  alternates: { canonical: 'https://wholesalerji.com/wall-panel-supplier-india' },
+    'WholesalerJi supplies PVC wall panels ₹499/pc, marble PVC ₹549, fluted WPC ₹599, Versasheet ₹120/sq.ft, SPC & grass across India with GST invoice.',
+  alternates: {
+    canonical: 'https://wholesalerji.com/wall-panel-supplier-india',
+    languages: {
+      'en-IN': 'https://wholesalerji.com/wall-panel-supplier-india',
+      'x-default': 'https://wholesalerji.com/wall-panel-supplier-india',
+    },
+  },
   robots: { index: true, follow: true },
   openGraph: {
     title: 'Wall Panel Supplier in India — Dealer & Distributor Guide | WholesalerJi',
     description:
-      'Wholesale wall panels, SPC flooring and artificial grass for dealers and distributors across India. Price, MOQ, dispatch and the dealer process on one page.',
+      'Wholesale wall panels, SPC flooring and artificial grass for dealers and distributors across India. Price, MOQ, dispatch and dealer process.',
     url: 'https://wholesalerji.com/wall-panel-supplier-india',
+    siteName: 'WholesalerJi',
+    locale: 'en_IN',
     type: 'website',
     images: [
       {
@@ -24,6 +32,13 @@ export const metadata: Metadata = {
       },
     ],
   },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Wall Panel Supplier in India | Dealer Guide | WholesalerJi',
+    description:
+      'Wholesale wall panels, SPC flooring and artificial grass across India with GST invoice and mixed-design consignments.',
+    images: ['https://wholesalerji.com/images/dcezlxt8r/f_auto,q_auto/v1776780203/Primo_GF-301_Pvc_Panel_Goals_Floors.png'],
+  },
 };
 
 const SERIES = [
@@ -32,6 +47,7 @@ const SERIES = [
   { name: 'Primo Fluted WPC Panels', href: '/wall-panels/primo-fluted', designs: '13', price: '₹599/piece', best: 'Fluted groove feature walls' },
   { name: 'Elite Fluted WPC Panels', href: '/wall-panels/elite-fluted', designs: '9', price: '₹599/piece', best: 'Premium fluted walls, offices' },
   { name: 'Contour Curved CPC Panels', href: '/wall-panels/contour', designs: '6', price: '₹600–₹1,800/piece', best: 'Curved architectural walls' },
+  { name: 'Versasheet 5mm CPC Sheets', href: '/wall-panels/versasheet', designs: '66', price: '₹120/sq.ft', best: 'Zero-plywood flat & curved walls' },
   { name: 'SPC Flooring', href: '/spc-flooring', designs: '15', price: '₹180/sq.ft', best: 'Waterproof project flooring' },
   { name: 'Artificial Grass', href: '/artificial-grass', designs: '8', price: 'From ₹45/sq.ft', best: 'Balcony, terrace, landscape' },
 ];

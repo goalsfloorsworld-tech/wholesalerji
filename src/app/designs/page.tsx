@@ -1,13 +1,14 @@
 import React from 'react';
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import Navbar from '@/components/Navbar';
 import DesignFilterGrid from '@/components/designs/DesignFilterGrid';
 import { ALL_DESIGNS } from '@/data/designs/designCatalog';
 
 export const metadata: Metadata = {
-  title: 'PVC Wall Panel Designs Wholesale — All Wall Panel, SPC & Grass Designs | WholesalerJi',
+  title: 'All Wholesale Wall Panel, SPC & Grass Designs | WholesalerJi',
   description:
-    'Browse every WholesalerJi wholesale design with price and design code: PVC wall panel designs for living room and interior walls — Primo PVC ₹499/piece, Elite marble-look PVC ₹549, fluted WPC ₹599, contour, Versasheet 5mm CPC ₹120/sq.ft, SPC flooring and artificial grass. MOQ 50 boxes on wall panels, bulk supply across India.',
+    'Browse 153 wholesale designs with prices & codes: Primo PVC ₹499, Elite marble PVC ₹549, Fluted WPC ₹599, Versasheet ₹120/sq.ft, SPC ₹180 & Grass ₹45/sq.ft.',
   keywords: [
     'PVC wall panel design',
     'PVC wall panel designs for living room',
@@ -19,7 +20,13 @@ export const metadata: Metadata = {
     'SPC flooring design wholesale',
     'artificial grass wholesale',
   ],
-  alternates: { canonical: 'https://wholesalerji.com/designs' },
+  alternates: {
+    canonical: 'https://wholesalerji.com/designs',
+    languages: {
+      'en-IN': 'https://wholesalerji.com/designs',
+      'x-default': 'https://wholesalerji.com/designs',
+    },
+  },
   robots: { index: true, follow: true },
   openGraph: {
     title: 'PVC Wall Panel Designs Wholesale in India | WholesalerJi',
@@ -66,8 +73,9 @@ const schema = {
       { '@type': 'ListItem', position: 3, name: 'Primo Fluted WPC Wall Panel Designs', url: 'https://wholesalerji.com/wall-panels/primo-fluted' },
       { '@type': 'ListItem', position: 4, name: 'Elite Fluted WPC Wall Panel Designs', url: 'https://wholesalerji.com/wall-panels/elite-fluted' },
       { '@type': 'ListItem', position: 5, name: 'Contour Wall Panel Designs', url: 'https://wholesalerji.com/wall-panels/contour' },
-      { '@type': 'ListItem', position: 6, name: 'SPC Flooring Designs', url: 'https://wholesalerji.com/spc-flooring' },
-      { '@type': 'ListItem', position: 7, name: 'Artificial Grass Designs', url: 'https://wholesalerji.com/artificial-grass' },
+      { '@type': 'ListItem', position: 6, name: 'Versasheet 5mm CPC Designs', url: 'https://wholesalerji.com/wall-panels/versasheet' },
+      { '@type': 'ListItem', position: 7, name: 'SPC Flooring Designs', url: 'https://wholesalerji.com/spc-flooring' },
+      { '@type': 'ListItem', position: 8, name: 'Artificial Grass Designs', url: 'https://wholesalerji.com/artificial-grass' },
     ],
   },
 };
@@ -101,13 +109,13 @@ export default function DesignsIndexPage() {
               Interior wall panel designs for living rooms, bedrooms and commercial walls, plus SPC
               flooring and artificial grass — open any design to see its price, box packing, MOQ and
               specifications. Browse by range:{' '}
-              <a href="/wall-panels/primo" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">Primo PVC wall panel designs</a>,{' '}
-              <a href="/wall-panels/elite" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">Elite marble-look PVC designs</a>,{' '}
-              <a href="/wall-panels/primo-fluted" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">fluted WPC panel designs</a>,{' '}
-              <a href="/wall-panels/contour" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">contour wall panel designs</a>,{' '}
-              <a href="/wall-panels/versasheet" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">Versasheet 5mm CPC</a>,{' '}
-              <a href="/spc-flooring" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">SPC flooring</a> and{' '}
-              <a href="/artificial-grass" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">artificial grass</a>.
+              <Link href="/wall-panels/primo" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">Primo PVC wall panel designs</Link>,{' '}
+              <Link href="/wall-panels/elite" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">Elite marble-look PVC designs</Link>,{' '}
+              <Link href="/wall-panels/primo-fluted" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">fluted WPC panel designs</Link>,{' '}
+              <Link href="/wall-panels/contour" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">contour wall panel designs</Link>,{' '}
+              <Link href="/wall-panels/versasheet" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">Versasheet 5mm CPC</Link>,{' '}
+              <Link href="/spc-flooring" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">SPC flooring</Link> and{' '}
+              <Link href="/artificial-grass" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">artificial grass</Link>.
               Wholesale supply for dealers, distributors, builders and contractors across India.
               WhatsApp:{' '}
               <a href="https://wa.me/919217400163" className="text-amber-600 dark:text-amber-500 font-semibold hover:underline">

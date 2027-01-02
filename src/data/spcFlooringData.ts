@@ -1,4 +1,5 @@
-import type { GenericShowcaseProduct } from '@/components/artificial-grass/GrassShowcase';
+import type { GenericShowcaseProduct } from '@/data/types';
+export type { GenericShowcaseProduct };
 
 export interface SpcSpecFactor {
   title: string;

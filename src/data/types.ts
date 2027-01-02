@@ -65,3 +65,24 @@ export interface FAQItem {
   gurgaonContext?: string;
   keyHighlight?: string;
 }
+
+export interface GenericShowcaseProduct {
+  code: string;
+  name: string;
+  price: number;
+  mrp?: number;
+  description: string;
+  image: string;
+  installedImage?: string;
+  altText?: string;
+  installedImageAlt?: string;
+  badge?: string;
+  specs?: { label: string; value: string }[];
+  category?: string;
+  pileHeight?: string;
+  density?: string;
+  stitches?: string;
+  dtex?: number;
+  backing?: string;
+  areaPerRoll?: string;
+}

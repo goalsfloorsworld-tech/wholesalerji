@@ -3,19 +3,23 @@ import Script from "next/script";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Wholesale Wall Panels, Artificial Grass & SPC Flooring | Manufacturer & Supplier India | WholesalerJi",
-  description: "Direct manufacturer and wholesale supplier of wall panels from ₹499/piece (MOQ 50 boxes), designer artificial grass and SPC flooring across India. Mill-direct pricing and pan-India dispatch for dealers, distributors, contractors, architects and builders.",
+  title: "Wholesale Wall Panels, SPC Flooring & Grass India | WholesalerJi",
+  description: "Wholesale wall panels from ₹499/pc, SPC flooring ₹180/sq.ft & artificial grass ₹45/sq.ft in India. MOQ 50 boxes, GST billing & pan-India dispatch.",
   metadataBase: new URL("https://wholesalerji.com"),
   alternates: {
     canonical: 'https://wholesalerji.com',
+    languages: {
+      'en-IN': 'https://wholesalerji.com',
+      'x-default': 'https://wholesalerji.com',
+    },
   },
   robots: {
     index: true,
     follow: true,
   },
   openGraph: {
-    title: "Wholesale Wall Panels, Artificial Grass & SPC Flooring | Manufacturer & Supplier India | WholesalerJi",
-    description: "Direct manufacturer and wholesale supplier of architectural wall panels, designer artificial grass, and rigid core SPC flooring across India. Mill-direct pricing and pan-India project dispatch.",
+    title: "Wholesale Wall Panels, SPC Flooring & Artificial Grass India | WholesalerJi",
+    description: "Direct manufacturer & wholesale supplier of architectural wall panels, designer artificial grass, and rigid core SPC flooring across India with pan-India dispatch.",
     url: "https://wholesalerji.com",
     siteName: "WholesalerJi",
     locale: "en_IN",
@@ -24,8 +28,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Wholesale Wall Panels, Artificial Grass & SPC Flooring | Manufacturer & Supplier India | WholesalerJi",
-    description: "Direct manufacturer and wholesale supplier across India. Mill-direct pricing and pan-India project dispatch for dealers, distributors, builders and contractors.",
+    title: "Wholesale Wall Panels, SPC Flooring & Grass India | WholesalerJi",
+    description: "Direct manufacturer and wholesale supplier across India for dealers, distributors, builders and contractors.",
     images: ["/assets/home-image.jpg"],
   },
   icons: {

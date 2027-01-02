@@ -32,11 +32,20 @@ export const metadata: Metadata = {
     siteName: 'WholesalerJi',
     locale: 'en_IN',
     type: 'website',
+    images: [
+      {
+        url: 'https://wholesalerji.com/assets/home-image.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'WholesalerJi Wall Panels, SPC Flooring & Artificial Grass Insights India',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Insights for Better Spaces | WholesalerJi Blog',
     description: 'Read the latest insights on architectural wall panels, interior design trends, commercial space solutions, and material selection.',
+    images: ['https://wholesalerji.com/assets/home-image.jpg'],
   },
 };
 
@@ -126,7 +135,7 @@ export default async function BlogPage({
 
             {/* Grid Posts */}
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-16 mb-16">
-              {gridPosts.map((post: any) => {
+              {gridPosts.map((post: { id: number; slug: string; date: string; title: { rendered: string }; excerpt: { rendered: string }; _embedded?: { 'wp:featuredmedia'?: { source_url?: string }[]; 'wp:term'?: { name?: string }[][] } }) => {
                 const imageUrl =
                   normalizeWordPressImageUrl(post._embedded?.['wp:featuredmedia']?.[0]?.source_url) ||
                   '/images/def2qsxjg/f_auto,q_auto/v1791125624/charcoal_fluted_office_insitu.jpg';

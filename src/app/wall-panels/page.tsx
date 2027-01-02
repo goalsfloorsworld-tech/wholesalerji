@@ -7,11 +7,15 @@ import WallPanelsExperience from '@/components/WallPanelsExperience';
 import WallPanelWholesaleSections from '@/components/WallPanelWholesaleSections';
 
 export const metadata: Metadata = {
-  title: 'Wall Panel Wholesale in India | PVC & Fluted Wall Panel Supplier | WholesalerJi',
+  title: 'Wall Panels Wholesale India | PVC, WPC & CPC | WholesalerJi',
   description:
-    'Wall panel wholesale supplier in India for dealers, distributors, builders and contractors. Primo PVC, Elite marble-look PVC, Primo/Elite fluted WPC and contour wall panels at factory wholesale rates from ₹499/piece, MOQ 50 boxes with mixed designs allowed, pan-India dispatch.',
+    'Wall panel wholesale in India: Primo PVC ₹499/pc, Elite marble PVC ₹549, Fluted WPC ₹599, Contour & Versasheet ₹120/sq.ft. MOQ 50 boxes, pan-India dispatch.',
   alternates: {
     canonical: 'https://wholesalerji.com/wall-panels',
+    languages: {
+      'en-IN': 'https://wholesalerji.com/wall-panels',
+      'x-default': 'https://wholesalerji.com/wall-panels',
+    },
   },
   robots: {
     index: true,

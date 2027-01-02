@@ -54,8 +54,20 @@ export default function FloatingWhatsApp({
       // Non-blocking tracking
     }
 
-    const effectiveMsg = pathname?.includes('primo')
-      ? 'Hi WholesalerJi, I am inquiring about Primo Wall Panels wholesale rates.'
+    const effectiveMsg = pathname?.includes('primo-fluted')
+      ? 'Hi WholesalerJi, I am inquiring about Primo Fluted WPC wall panels wholesale rates.'
+      : pathname?.includes('elite-fluted')
+      ? 'Hi WholesalerJi, I am inquiring about Elite Fluted WPC wall panels wholesale rates.'
+      : pathname?.includes('contour')
+      ? 'Hi WholesalerJi, I am inquiring about Contour 25mm curved CPC wall panels wholesale rates.'
+      : pathname?.includes('versasheet')
+      ? 'Hi WholesalerJi, I am inquiring about Versasheet 5mm CPC wall panels wholesale rates.'
+      : pathname?.includes('spc-flooring')
+      ? 'Hi WholesalerJi, I am inquiring about SPC Flooring wholesale rates.'
+      : pathname?.includes('artificial-grass')
+      ? 'Hi WholesalerJi, I am inquiring about Artificial Grass wholesale rates.'
+      : pathname?.includes('primo')
+      ? 'Hi WholesalerJi, I am inquiring about Primo PVC wall panels wholesale rates.'
       : pathname?.includes('elite')
       ? 'Hi WholesalerJi, I am inquiring about Elite marble-look PVC wall panels wholesale rates.'
       : defaultMessage;

@@ -4,9 +4,14 @@ import AboutClient from './AboutClient';
 
 export const metadata: Metadata = {
   title: 'About WholesalerJi | Wholesale Wall Panels & Project Supply',
-  description: 'Discover WholesalerJi, a wholesale wall-panel supplier serving contractors, dealers, designers and projects with PVC, WPC, fluted and decorative wall-panel solutions.',
+  description:
+    'Discover WholesalerJi, a B2B wholesale supplier in India serving dealers, contractors and architects with PVC, WPC fluted, CPC & SPC solutions.',
   alternates: {
     canonical: 'https://wholesalerji.com/about',
+    languages: {
+      'en-IN': 'https://wholesalerji.com/about',
+      'x-default': 'https://wholesalerji.com/about',
+    },
   },
   robots: {
     index: true,
@@ -14,11 +19,28 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'About WholesalerJi | Wholesale Wall Panels & Project Supply',
-    description: 'Discover WholesalerJi, a wholesale wall-panel supplier serving contractors, dealers, designers and projects with PVC, WPC, fluted and decorative wall-panel solutions.',
+    description:
+      'Discover WholesalerJi, a B2B wholesale supplier in India serving dealers, contractors and architects with PVC, WPC fluted, CPC & SPC solutions.',
     url: 'https://wholesalerji.com/about',
     siteName: 'WholesalerJi',
+    locale: 'en_IN',
     type: 'website',
-  }
+    images: [
+      {
+        url: 'https://wholesalerji.com/images/def2qsxjg/f_auto,q_auto/v1791631443/Umesh_Kumar.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'WholesalerJi leadership — wholesale wall panels, SPC flooring and artificial grass India',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'About WholesalerJi | Wholesale Wall Panels & Project Supply',
+    description:
+      'B2B wholesale wall panels, SPC flooring & artificial grass supplier serving dealers and contractors across India.',
+    images: ['https://wholesalerji.com/images/def2qsxjg/f_auto,q_auto/v1791631443/Umesh_Kumar.jpg'],
+  },
 };
 
 export default function AboutPage() {

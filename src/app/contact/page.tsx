@@ -4,23 +4,39 @@ import type { Metadata } from 'next';
 import ContactForm from '@/components/ContactForm';
 
 export const metadata: Metadata = {
-  title: 'Contact Support | WholesalerJi',
-  description: 'Get in touch with our commercial sales desk for B2B pricing, bulk quotes, and dealership queries.',
+  title: 'Contact WholesalerJi | Wholesale Desk & Depot India',
+  description:
+    'Contact WholesalerJi B2B wholesale desk in Gurugram, India for dealer pricing, bulk wall panel, SPC & artificial grass quotes (+91 92174 00163).',
   alternates: {
     canonical: 'https://wholesalerji.com/contact',
+    languages: {
+      'en-IN': 'https://wholesalerji.com/contact',
+      'x-default': 'https://wholesalerji.com/contact',
+    },
   },
   openGraph: {
-    title: 'Contact Support | WholesalerJi',
-    description: 'Get in touch with our commercial sales desk for B2B pricing, bulk quotes, and dealership queries.',
+    title: 'Contact WholesalerJi | Wholesale Desk & Depot India',
+    description:
+      'Contact WholesalerJi B2B wholesale desk in Gurugram, India for dealer pricing, bulk wall panel, SPC & artificial grass quotes.',
     url: 'https://wholesalerji.com/contact',
     siteName: 'WholesalerJi',
     locale: 'en_IN',
     type: 'website',
+    images: [
+      {
+        url: 'https://wholesalerji.com/assets/we-care-support.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'WholesalerJi B2B Wholesale Support Desk India',
+      },
+    ],
   },
   twitter: {
-    card: 'summary',
-    title: 'Contact Support | WholesalerJi',
-    description: 'Get in touch with our commercial sales desk for B2B pricing, bulk quotes, and dealership queries.',
+    card: 'summary_large_image',
+    title: 'Contact WholesalerJi | Wholesale Desk & Depot India',
+    description:
+      'Get in touch with WholesalerJi commercial sales desk for B2B pricing, bulk quotes, and dealership queries.',
+    images: ['https://wholesalerji.com/assets/we-care-support.jpg'],
   },
 };
 

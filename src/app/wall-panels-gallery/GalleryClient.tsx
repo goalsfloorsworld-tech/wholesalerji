@@ -235,7 +235,7 @@ export default function GalleryClient({ initialItems }: GalleryClientProps) {
                   </div>
                   <div className="flex justify-between py-1">
                     <span className="font-bold text-stone-900 dark:text-stone-100">Warehouse Supply</span>
-                    <span className="font-bold text-emerald-600 dark:text-emerald-400 text-right">Sector 34, Gurugram</span>
+                    <span className="font-bold text-emerald-600 dark:text-emerald-400 text-right">Nathupur, Gurugram 122002</span>
                   </div>
                 </div>
 
